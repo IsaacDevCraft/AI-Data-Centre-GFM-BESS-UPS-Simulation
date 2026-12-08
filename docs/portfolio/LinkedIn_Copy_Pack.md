@@ -8,11 +8,11 @@ I built a simulation-based study of grid-forming battery storage and online UPS 
 
 The Phase 3.1 campaign completed 122/122 configured regression checks, 53/53 numerical-refinement comparisons at 10, 5 and 2.5 µs PLECS electrical updates, and 360/360 module-level sag checks. A corrected one-cycle FFT reported 2.871–2.943% phase-voltage THD for one synthetic switching case, below the project's internal 5% target.
 
-The work also keeps the difficult findings visible. The earlier campus campaign retains 24 Phase 2.1 failure records; a separate expanded campaign contains 79 failed check rows. The PLECS UPS is not electrically coupled to the campus LV model, and therefore does not resolve those campus-voltage failures. The UPS model uses an assumed 20 mF DC link at 750 V; the separate earlier BESS model uses 60 mF at 1,250 V. Neither value is vendor-validated. These are simulation results, not hardware measurements or grid-code qualification.
+The work also keeps the difficult findings visible. The earlier campus campaign retains 24 Phase 2.1 failure records; a separate expanded Phase 2.2/2.3 campaign contains 79 failed check rows, including campus undervoltage and island-reclosure checks. The weak-grid MATLAB–Simulink waveform-agreement gate also remains failed. The PLECS UPS is not electrically coupled to the campus LV model, and therefore does not resolve those campus-voltage failures. The executed UPS model uses an assumed 20 mF DC link at 750 V; a separate Phase 2 BESS model uses 60 mF at 1,250 V. These are different converter configurations, and neither value is vendor-validated. These are simulation results, not hardware measurements or grid-code qualification.
 
 This project helped me develop practical experience in converter control, battery/DC-link dynamics, protection, numerical refinement and evidence-based model validation. I welcome technical feedback from power-systems, controls and data-centre infrastructure engineers.
 
-Project repository: **[insert public repository URL after review and upload]**
+Project repository: **https://github.com/IsaacDevCraft/AI-Data-Centre-GFM-BESS-UPS-Simulation**
 
 #GridForming #BatteryEnergyStorage #DataCentre #PowerSystems #MATLAB #Simulink #PLECS
 
@@ -32,8 +32,12 @@ Model-based study of grid-forming BESS control and online UPS ride-through for c
 
 ## Correction comment for the existing post
 
-Correction to the manuscript attached to my earlier post: it described the 20 mF UPS DC link and the 60 mF Phase 2 BESS DC link as a direct parameter conflict. They are separate converter configurations at 750 V and 1,250 V, respectively. The Phase 3.1 UPS simulations used 20 mF; the separate Phase 2 BESS model used 60 mF. Neither capacitor selection is vendor-validated. The corrected paper and source reconciliation will be included in the GitHub repository after publication.
+Correction to the manuscript attached to my earlier post: the executed Phase 3.1 UPS model uses 20 mF at 750 V. The 60 mF at 1,250 V value belongs to a separate Phase 2 BESS converter. They are different configurations, not a same-module conflict. Both capacitances are engineering assumptions; the UPS value still lacks vendor capacitor-bank evidence.
+
+The updated simulation study and configuration reconciliation are in the public project release: https://github.com/IsaacDevCraft/AI-Data-Centre-GFM-BESS-UPS-Simulation/releases/tag/v0.1.0-candidate
+
+The UPS remains a standalone PLECS module, not electrically coupled to the campus LV network. Campus failures and the weak-grid MATLAB–Simulink agreement gate remain unresolved. Simulation only; no hardware or grid-code validation.
 
 ## Publication status
 
-Project announcement published on LinkedIn on 8 December 2026 with an earlier five-page manuscript attached. This candidate contains the corrected [five-page IEEE-style simulation manuscript](IEEE_Style_GFM_BESS_Simulation_Study.pdf), which is a portfolio document and has not been submitted to or published by IEEE or peer reviewed. The six-slide carousel was not used. The correction comment above has not been posted. No repository URL was included in the original post; add a link only after the GitHub repository is publicly available. Keep the scope limitations with the result claims.
+Project announcement published on LinkedIn on 8 December 2026 with the earlier five-page manuscript attached. The post's first comment links to the public repository release. The correction comment above was subsequently posted and verified beneath the announcement. The main post still contains the older wording that calls the 20 mF/60 mF values an open discrepancy; the correction comment clarifies the configurations, but editing the original post would remove that inconsistency. The attached PDF is a portfolio document and has not been submitted to or published by IEEE or peer reviewed. The six-slide carousel was not used. Keep the scope limitations with the result claims.
