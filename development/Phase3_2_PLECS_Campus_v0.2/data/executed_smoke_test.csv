@@ -1,0 +1,13 @@
+metric,value,unit,classification
+stop_event,"ReachedStopTime (Reached stop time of 0.06)",text,executed Simulink metadata
+requested_stop_time,0.06,s,executed model setting
+final_time,0.06,s,executed output
+time_samples,631,count,executed output
+minimum_positive_time_increment,1.3877787807814457e-17,s,executed tout metric; numerical cause unresolved
+maximum_time_increment,0.00010000000000000003,s,executed tout metric
+increments_below_1e-12_s,18,count,executed tout metric; not a convergence result
+nonpositive_increments,0,count,executed tout metric
+error_diagnostics,0,count,executed SimulationMetadata
+warning_diagnostics,0,count,executed SimulationMetadata
+logged_output_names,tout,text,executed SimOutput inspection
+plecs_scope_numeric_export,not captured,text,limitation; qualitative waveform only

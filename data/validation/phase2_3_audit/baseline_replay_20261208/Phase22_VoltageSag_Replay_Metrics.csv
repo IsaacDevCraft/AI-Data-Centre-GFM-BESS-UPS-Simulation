@@ -1,0 +1,2 @@
+Scenario,Architecture,Controller,LoadSet,TimeStep_s,StartTime_s,EndTime_s,SampleCount,MinPCC_pu,MinLV_pu,PeakBESSCurrent_pu,PeakBESSReference_pu,MinSOC_pu,MaxSOC_pu,MinDClink_V,MaxDClink_V,PeakBatteryCurrent_A,MaxPowerResidual_MW,MaxDCResidual_MW,CriticalENS_MWh
+VoltageSag,D_Coordinated,Droop,Recomputed,0.00025,0,3.4,13601,0.610054191837167,0.603815551456846,1.11406713683436,1.1,0.5799116551249,0.58,1230.73000450235,1245.53206340337,16830.3440065352,5.07406616723216e-14,1.45119417993556e-12,0

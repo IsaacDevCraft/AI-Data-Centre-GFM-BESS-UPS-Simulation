@@ -1,0 +1,27 @@
+% Phase 2.3 focused island-transfer and reclosure validation.
+% Preserves the Phase 2.2 checkpoint and writes all new evidence separately.
+scriptPath=mfilename('fullpath'); matlabDir=fileparts(scriptPath); root=fileparts(matlabDir);
+addpath(matlabDir);
+baseFile=fullfile(root,'06_Results','Fresh_Integrated','phase22_integrated_all_250us_20261207_r1','Checkpoints','IslandReclose__D_Coordinated__EnhancedGFM__Recomputed.mat');
+outDir=fullfile(root,'06_Results','Phase23_Corrective_Candidate'); if ~exist(outDir,'dir'), mkdir(outDir); end
+S=load(baseFile,'tr','record','p','c','a','meta'); baseline=S.tr; baselineRecord=S.record; p=S.p; c=S.c; a=S.a; meta=S.meta;
+% Exact parameters and scenario are loaded from the retained checkpoint above.
+dt=250e-6;
+c.islandCompensationRamp_s=1/p.f_Hz;
+candidate=phase23_run_integrated_case(p,c,a,"D_Coordinated","EnhancedGFM","Recomputed",dt);
+baseSummary=phase23_island_summary(baseline,dt,"Phase2.2 baseline");
+candidateSummary=phase23_island_summary(candidate,dt,"Phase2.3 bumpless + aux shed");
+summary=[baseSummary;candidateSummary]; writetable(summary,fullfile(outDir,'Phase23_IslandReclosure_BeforeAfter_Metrics.csv'));
+keep={'Scenario','Controller','Load_Set','Time_s','Grid_Connected','Breaker_Requested_Close','PCC_Voltage_pu','LV_Voltage_pu','PCS_Current_pu','PCS_Reference_Current_pu','Gate_Blocked','Angle_Error_deg','Circuit_Closed_This_Step','UPS_Input_Breaker_Closed','UPS_DC_Link_V','UPS_Battery_Power_InLoop_MW','UPS_Integrated_Service_MW','UPS_Integrated_Unserved_MW','SOC','Battery_Power_MW','Battery_Current_A','DC_Link_V','Fault_On','Aux_Connected'};
+baselineOut=baseline(:,keep); candidateOut=candidate(:,keep); baselineOut.Run=repmat("Baseline",height(baselineOut),1); candidateOut.Run=repmat("Candidate",height(candidateOut),1); writetable([baselineOut;candidateOut],fullfile(outDir,'Phase23_IslandReclosure_BeforeAfter_Waveforms.csv'));
+save(fullfile(outDir,'Phase23_IslandReclosure_BeforeAfter.mat'),'baseline','candidate','baselineRecord','summary','p','c','a','meta','dt','-v7.3');
+fig=figure('Color','w','Position',[120 80 1400 1000]); tiledlayout(3,1,'TileSpacing','compact','Padding','compact');
+nexttile; plot(baseline.Time_s,baseline.PCC_Voltage_pu,'Color',[0.00 .35 .72],'LineWidth',1.0); hold on; plot(candidate.Time_s,candidate.PCC_Voltage_pu,'Color',[.85 .25 .10],'LineWidth',1.0); yline(0.7,'k--','0.70 pu screen'); xline(a.island_s,'k:','Utility tie opens'); grid on; ylabel('PCC voltage (pu)'); legend('Baseline','Candidate','Location','best'); title('Island transfer: PCC voltage');
+nexttile; plot(baseline.Time_s,baseline.PCS_Current_pu,'Color',[0.00 .35 .72],'LineWidth',1.0); hold on; plot(candidate.Time_s,candidate.PCS_Current_pu,'Color',[.85 .25 .10],'LineWidth',1.0); plot(baseline.Time_s,baseline.PCS_Reference_Current_pu,'Color',[.00 .35 .72],'LineStyle','--'); plot(candidate.Time_s,candidate.PCS_Reference_Current_pu,'Color',[.85 .25 .10],'LineStyle','--'); yline(p.tripAveraged_RMS_pu,'k--','RMS trip threshold'); xline(a.island_s,'k:'); grid on; ylabel('BESS current (pu)'); legend('Baseline measured','Candidate measured','Baseline reference','Candidate reference','Location','best'); title('Current transient and hard-trip threshold');
+nexttile; plot(baseline.Time_s,baseline.UPS_DC_Link_V,'Color',[0.00 .35 .72],'LineWidth',1.0); hold on; plot(candidate.Time_s,candidate.UPS_DC_Link_V,'Color',[.85 .25 .10],'LineWidth',1.0); yline(c.upsDCLink_V,'k--','Nominal'); yline(c.upsDCLink_V*0.8,'k:','80% nominal'); xline(a.island_s,'k:'); grid on; ylabel('UPS DC link (V)'); xlabel('Time (s)'); legend('Baseline','Candidate','Location','best'); title('UPS DC-link support');
+exportgraphics(fig,fullfile(outDir,'Phase23_IslandReclosure_BeforeAfter.png'),'Resolution',300); savefig(fig,fullfile(outDir,'Phase23_IslandReclosure_BeforeAfter.fig'));
+T=table(summary.Run,summary.Peak_BESS_Current_pu,summary.Peak_Current_Time_s,summary.Peak_Current_Reference_pu,summary.Min_PCC_V_pu,summary.Min_LV_V_pu,summary.LV_Under_070_ms,summary.Min_UPS_DC_V,summary.Critical_Unserved_kWh,summary.Tripped,summary.Safe_Reclose,summary.Unsafe_Reclose_Inhibited,'VariableNames',{'Run','Peak_BESS_Current_pu','Peak_Current_Time_s','Peak_Current_Reference_pu','Min_PCC_V_pu','Min_LV_V_pu','LV_Under_070_ms','Min_UPS_DC_V','Critical_Unserved_kWh','Tripped','Safe_Reclose','Unsafe_Reclose_Inhibited'}); disp(T);
+function S=phase23_island_summary(x,dt,label)
+[peakI,idxI]=max(abs(x.PCS_Current_pu),[],'omitnan'); [peakRef,~]=max(abs(x.PCS_Reference_Current_pu),[],'omitnan'); v=x.LV_Voltage_pu; v=v(isfinite(v)); lvUnder=sum(x.LV_Voltage_pu<0.70)*dt*1000; pcc=x.PCC_Voltage_pu; pcc=pcc(isfinite(pcc)); en=max(0,x.UPS_Integrated_Unserved_MW); enKWh=trapz(x.Time_s,en)*1000; r=find(x.Breaker_Requested_Close>0,1,'first'); if isempty(r),angleAtRequest=NaN;else,angleAtRequest=x.Angle_Error_deg(r);end; reqclose=any(x.Breaker_Requested_Close>0); closed=any(x.Circuit_Closed_This_Step>0); trip=any(x.Gate_Blocked>0); faultClear=~any(x.Fault_On>0); unsafeInhibit=reqclose && abs(angleAtRequest)>6 && ~closed;
+S=table(string(label),peakI,x.Time_s(idxI),peakRef,min(pcc),min(v),lvUnder,min(x.UPS_DC_Link_V),enKWh,trip,closed,unsafeInhibit,angleAtRequest,faultClear,'VariableNames',{'Run','Peak_BESS_Current_pu','Peak_Current_Time_s','Peak_Current_Reference_pu','Min_PCC_V_pu','Min_LV_V_pu','LV_Under_070_ms','Min_UPS_DC_V','Critical_Unserved_kWh','Tripped','Safe_Reclose','Unsafe_Reclose_Inhibited','Angle_Error_at_Close_Request_deg','Fault_Clear'});
+end

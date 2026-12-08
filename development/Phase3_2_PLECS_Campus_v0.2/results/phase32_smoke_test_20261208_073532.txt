@@ -1,0 +1,17 @@
+Phase 3.2 PLECS Blockset smoke-test run
+Model: models/Phase32_Campus_PLECS_Prototype.slx
+Stop event: ReachedStopTime (Reached stop time of 0.06)
+Requested stop time: 0.06 s
+Reached final time: 0.06 s
+Time samples: 631
+Time-step range: 1.38777878078e-17 to 0.0001 s
+Intervals below 1e-12 s: 18
+Nonpositive intervals: 0
+Error diagnostics: 0
+Warning diagnostics: 0
+Logged output names: tout
+Started UTC: 08-Dec-2026 06:35:31
+Finished UTC: 08-Dec-2026 06:35:32
+MATLAB release: 2024b
+MAT checkpoint: results/phase32_smoke_test_20261208_073532.mat
+Wrapper execution checkpoint only. The current model logs tout only and has no logged PLECS electrical channels; inspect the native PLECS Scope for the qualitative current waveform.

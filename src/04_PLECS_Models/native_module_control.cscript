@@ -1,0 +1,185 @@
+// Isaac Oguns — Phase 2 electrical-module controller.
+// Three-phase current regulation uses the bench's synchronized 50 Hz angle.
+// The campus models contain the separate PLL, droop and VSM controllers.
+@@Declarations
+#include <math.h>
+
+enum { ID_INT, IQ_INT, POLARIZATION, SOC, TRIP, DUTY_A, DUTY_B, DUTY_C, P_COMMAND,
+       HOLD_IA, HOLD_IB, HOLD_IC, HOLD_VDC, UV_TIMER, STATE_COUNT };
+enum { IA, IB, IC, DC_V, BAT_A, VA, VB, VC };
+enum { OUT_A_H, OUT_A_L, OUT_B_H, OUT_B_L, OUT_C_H, OUT_C_L,
+       AVG_VA, AVG_VB, AVG_VC, AVG_IDC, BAT_OCV, BREAKER,
+       OUT_SOC, OUT_TRIP, OUT_PCMD, UGA, UGB, UGC };
+
+#define FGRID 50.0
+#define FSW 8000.0
+#define WGRID (6.2831853071795864769 * FGRID)
+#define SQRT3 1.7320508075688772935
+#define SHIFT 2.0943951023931954923
+#define SQRT2 1.4142135623730950488
+#define VPH (660.0 * SQRT2 / SQRT3)
+#define IMAX (3.75e6 / (SQRT3 * 660.0) * SQRT2 * 1.10)
+#define ITRIP (3.75e6 / (SQRT3 * 660.0) * SQRT2 * 1.55)
+#define P_BAT_MAX 3.125e6
+#define VUV_TRIP_PU 0.20
+#define UV_TRIP_DELAY 0.002
+#define CHARGE_AH 5000.0
+#define R1 0.003
+#define TAU1 0.1
+#define LTOTAL (65e-6 + 0.06 * 660.0 * 660.0 / 3.75e6 / WGRID)
+#define RTOTAL (0.0009 + 0.008 * 660.0 * 660.0 / 3.75e6)
+#define WCTRL (6.2831853071795864769 * 375.0)
+#define KP (LTOTAL * WCTRL)
+#define KI (RTOTAL * WCTRL)
+#define TRACK (1.0 / WCTRL)
+
+static double limit(double value, double lo, double hi)
+{
+    return fmin(hi, fmax(lo, value));
+}
+
+static double ramp(double t, double start, double stop)
+{
+    return limit((t-start)/(stop-start), 0.0, 1.0);
+}
+
+static void bases(double t, double c[3], double s[3])
+{
+    for (int k = 0; k < 3; ++k) {
+        double angle = WGRID*t - SHIFT*k;
+        c[k] = cos(angle);
+        s[k] = sin(angle);
+    }
+}
+
+static double begin_power(double t, int study)
+{
+    if (study == 3) {
+        // Short switching-transient study: settle discharge, then reverse to charge.
+        return 1.50e6*ramp(t, 0.005, 0.015) - 2.75e6*ramp(t, 0.045, 0.055);
+    }
+    // The comparison exports +1.5 MW followed by -1.25 MW charge command.
+    return 1.50e6*ramp(t, 0.045, 0.085) - 2.75e6*ramp(t, 0.245, 0.285);
+}
+
+@@StartFcn
+for (int k = 0; k < STATE_COUNT; ++k) DiscState(k) = 0.0;
+DiscState(SOC) = 0.625;
+DiscState(HOLD_VDC) = 1250.0;
+double c[3], s[3];
+bases(0.0, c, s);
+for (int k = 0; k < 3; ++k) DiscState(DUTY_A+k) = 0.5 + VPH*c[k]/1250.0;
+
+@@OutputFcn
+const double t = CurrentTime;
+const double ts = ParamRealData(0, 0);
+const int switching = (int)ParamRealData(1, 0);
+const int study = (int)ParamRealData(2, 0);
+
+double c[3], s[3];
+bases(t, c, s);
+for (int k = 0; k < 3; ++k) {
+    double sag = (study==2 && t>=0.05 && t<0.09) ? 0.06 : 1.0;
+    Output(UGA+k) = sag * (20000.0 * SQRT2 / SQRT3) * c[k];
+}
+
+const double phase = t*FSW - floor(t*FSW);
+const double carrier = 1.0 - fabs(2.0*phase-1.0);
+// A small blanking band around each crossover removes gate overlap.
+const double blanking = 0.02;
+const double dutyMean = (DiscState(DUTY_A)+DiscState(DUTY_B)+DiscState(DUTY_C))/3.0;
+double pAc = 0.0;
+const int trip = DiscState(TRIP) > 0.5;
+double poleState[3];
+double meanPole = 0.0;
+for (int k = 0; k < 3; ++k) {
+    const double duty = DiscState(DUTY_A+k);
+    const int high = switching && !trip && (duty > carrier + blanking);
+    const int low = switching && !trip && (duty < carrier - blanking);
+    Output(2*k) = high;
+    Output(2*k+1) = low;
+    poleState[k] = high ? 1.0 : (low ? 0.0 : (DiscState(HOLD_IA+k)<0.0));
+    meanPole += poleState[k]/3.0;
+}
+for (int k = 0; k < 3; ++k) {
+    const double duty = DiscState(DUTY_A+k);
+    double state = switching==2 ? poleState[k]-meanPole : duty-dutyMean;
+    double vAvg = trip ? 0.0 : state*fmax(20.0,DiscState(HOLD_VDC));
+    Output(AVG_VA+k) = vAvg;
+    pAc += vAvg*DiscState(HOLD_IA+k);
+}
+// Averaged bridge transfers the last sampled AC power to the DC port.
+Output(AVG_IDC) = pAc/fmax(20.0,DiscState(HOLD_VDC));
+Output(BAT_OCV) = 1150.0 + 160.0*DiscState(SOC) - DiscState(POLARIZATION);
+Output(BREAKER) = !trip;
+Output(OUT_SOC) = DiscState(SOC);
+Output(OUT_TRIP) = trip;
+Output(OUT_PCMD) = DiscState(P_COMMAND);
+(void)ts;
+
+@@UpdateFcn
+const double t = CurrentTime;
+const double ts = ParamRealData(0, 0);
+const int switching = (int)ParamRealData(1, 0);
+const int study = (int)ParamRealData(2, 0);
+const double iBat = InputSignal(0,BAT_A);
+const double vdc = InputSignal(0,DC_V);
+
+for (int k = 0; k < 3; ++k) DiscState(HOLD_IA+k) = InputSignal(0,IA+k);
+DiscState(HOLD_VDC) = vdc;
+
+double c[3], s[3];
+bases(t + 0.5*ts, c, s);
+double id=0.0, iq=0.0, vd=0.0, vq=0.0;
+for (int k = 0; k < 3; ++k) {
+    id += (2.0/3.0)*InputSignal(0,IA+k)*c[k];
+    iq -= (2.0/3.0)*InputSignal(0,IA+k)*s[k];
+    vd += (2.0/3.0)*InputSignal(0,VA+k)*c[k]*(660.0/20000.0);
+    vq -= (2.0/3.0)*InputSignal(0,VA+k)*s[k]*(660.0/20000.0);
+}
+if (hypot(vd,vq) < VUV_TRIP_PU*VPH) {
+    DiscState(UV_TIMER) = fmin(UV_TRIP_DELAY,DiscState(UV_TIMER)+ts);
+} else {
+    DiscState(UV_TIMER) = 0.0;
+}
+
+DiscState(POLARIZATION) = exp(-ts/TAU1)*DiscState(POLARIZATION)
+                       + R1*(-expm1(-ts/TAU1))*iBat;
+DiscState(SOC) = limit(DiscState(SOC)-ts*iBat/(3600.0*CHARGE_AH), 0.0, 1.0);
+if (fabs(InputSignal(0,IA))>ITRIP || fabs(InputSignal(0,IB))>ITRIP || fabs(InputSignal(0,IC))>ITRIP ||
+    vdc<1000.0 || vdc>1450.0 || DiscState(UV_TIMER)>=UV_TRIP_DELAY) {
+    DiscState(TRIP) = 1.0;
+}
+if (DiscState(TRIP)>0.5) {
+    DiscState(ID_INT) = 0.0;
+    DiscState(IQ_INT) = 0.0;
+    DiscState(P_COMMAND) = 0.0;
+    return;
+}
+
+double pRequest = limit(begin_power(t, study), -P_BAT_MAX, P_BAT_MAX);
+if (DiscState(SOC)<=0.20) pRequest = fmin(pRequest,0.0);
+if (DiscState(SOC)>=0.90) pRequest = fmax(pRequest,0.0);
+DiscState(P_COMMAND) = pRequest;
+double idRequest = limit((2.0/3.0)*pRequest/fmax(0.30*VPH, vd), -IMAX, IMAX);
+double ed = idRequest-id;
+double eq = -iq;
+double rawD = vd-WGRID*LTOTAL*iq + KP*ed + DiscState(ID_INT);
+double rawQ = vq+WGRID*LTOTAL*id + KP*eq + DiscState(IQ_INT);
+double norm = hypot(rawD, rawQ);
+double scale = fmin(1.0, 0.95*fmax(20.0,vdc)/(SQRT3*fmax(1.0,norm)));
+double d = rawD*scale;
+double q = rawQ*scale;
+DiscState(ID_INT) += ts*(KI*ed+(d-rawD)/TRACK);
+DiscState(IQ_INT) += ts*(KI*eq+(q-rawQ)/TRACK);
+
+double ref[3];
+for (int k = 0; k < 3; ++k) {
+    ref[k] = d*c[k]-q*s[k];
+    if (switching) {
+        // First-order compensation for the programmed 2.5 us band.
+        ref[k] += limit(InputSignal(0,IA+k)/50.0,-1.0,1.0)*0.02*vdc;
+    }
+}
+double common = 0.5*(fmax(ref[0],fmax(ref[1],ref[2]))+fmin(ref[0],fmin(ref[1],ref[2])));
+for (int k = 0; k < 3; ++k) DiscState(DUTY_A+k) = limit(0.5+(ref[k]-common)/fmax(20.0,vdc),0.025,0.975);

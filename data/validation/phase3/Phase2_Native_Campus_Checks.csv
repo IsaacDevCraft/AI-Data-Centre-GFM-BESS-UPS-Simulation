@@ -1,0 +1,28 @@
+Scenario,Controller,Check,Value,Limit,Passed
+LineToLineFault,VSM,Native frequency Hz,7.105427357601e-15,2e-06,1
+LineToLineFault,VSM,Native AC balance MW,2.22790536019701e-14,1e-09,1
+LineToLineFault,VSM,Native PCS current pu,4.44089209850063e-16,1e-09,1
+LineToLineFault,VSM,Native SOC,0,1e-09,1
+LineToLineFault,VSM,Native DC-link voltage V,2.27373675443232e-13,1e-07,1
+LineToLineFault,VSM,Native battery current A,3.63797880709171e-10,2e-05,1
+LineToLineFault,VSM,Native cumulative critical ENS kWh,0,2e-08,1
+LineToLineFault,VSM,Native capacitor balance MW,1.41691998578608e-12,2e-06,1
+LineToLineFault,VSM,Native battery power MW,1.11910480882216e-12,2e-07,1
+IslandReclose,VSM,Native frequency Hz,2.8421709430404e-14,2e-06,1
+IslandReclose,VSM,Native AC balance MW,1.37667655053519e-14,1e-09,1
+IslandReclose,VSM,Native PCS current pu,3.33066907387547e-16,1e-09,1
+IslandReclose,VSM,Native SOC,0,1e-09,1
+IslandReclose,VSM,Native DC-link voltage V,2.27373675443232e-13,1e-07,1
+IslandReclose,VSM,Native battery current A,3.63797880709171e-10,2e-05,1
+IslandReclose,VSM,Native cumulative critical ENS kWh,0,2e-08,1
+IslandReclose,VSM,Native capacitor balance MW,3.03215347230434e-12,2e-06,1
+IslandReclose,VSM,Native battery power MW,1.49213974509621e-12,2e-07,1
+BatteryDispatch,Droop,Native frequency Hz,1.4210854715202e-14,2e-06,1
+BatteryDispatch,Droop,Native AC balance MW,1.466014809548e-14,1e-09,1
+BatteryDispatch,Droop,Native PCS current pu,3.33066907387547e-16,1e-09,1
+BatteryDispatch,Droop,Native SOC,0,1e-09,1
+BatteryDispatch,Droop,Native DC-link voltage V,2.27373675443232e-13,1e-07,1
+BatteryDispatch,Droop,Native battery current A,3.63797880709171e-10,2e-05,1
+BatteryDispatch,Droop,Native cumulative critical ENS kWh,0,2e-08,1
+BatteryDispatch,Droop,Native capacitor balance MW,1.33462890516967e-12,2e-06,1
+BatteryDispatch,Droop,Native battery power MW,1.12265752250096e-12,2e-07,1

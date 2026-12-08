@@ -1,0 +1,8 @@
+Evidence,Executed,Passed,Failed,Source_CSV
+Independent analytical design,10,10,0,Design_Checks.csv
+MATLAB campus physical and performance checks,792,768,24,Phase2_Averaged_Checks.csv
+MATLAB campus time-step convergence,126,126,0,Phase2_Averaged_Convergence.csv
+Native Simulink averaged VSC,64,64,0,Phase2_Native_VSC_Checks.csv
+Native Simulink campus signal and balance audit,27,27,0,Phase2_Native_Campus_Checks.csv
+Native PLECS averaged converter module,4,4,0,PLECS_Module_Averaged_Checks.csv
+Native PLECS switching transient and protection,10,10,0,PLECS_Module_Switching_Checks.csv

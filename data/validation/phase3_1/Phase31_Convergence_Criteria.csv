@@ -1,0 +1,9 @@
+Metric,Adjacent step-pair limit,Type,Rationale
+Critical-load fundamental voltage RMS,0.5%,relative,Project-specific voltage-regulation stability screen
+Critical-load total RMS voltage,0.5%,relative,Checks whole waveform magnitude as the PLECS physical discretization is refined
+Battery peak and RMS current,1.0%,relative,Checks protection and charge/discharge stress within tighter current margin
+DC-link minimum and maximum,0.5%,relative,Checks transient bus excursion stability
+Active power and integrated battery/grid/load energy,0.5%,relative,Checks energy transfer stability
+Voltage distortion residual metric,0.1 percentage point,absolute,Keep numerical metric change small relative to 5% project design target; not a standards THD claim
+DC-link normalized KCL energy residual,0.05 percentage point adjacent change and 0.20% absolute,absolute,Separates convergence of the conservation residual from its absolute accuracy
+All criteria apply to both 10-to-5 us and 5-to-2.5 us comparisons,Keep physical topology and component values fixed; controller Ts 20 us and Simulink RK4 step 2.5 us,project-specific,Two adjacent refinements are required before calling the outputs stable

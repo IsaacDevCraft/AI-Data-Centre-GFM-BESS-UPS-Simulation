@@ -1,0 +1,44 @@
+Parameter,Value,Unit,Classification,Source_or_Derivation,Boundary
+System frequency,50,Hz,Sourced,Bundesnetzagentur SMARD Continental Europe nominal,Common study reference
+Utility voltage,110,kV LL RMS,Source-informed assumption,Netze BW voltage overview,Equivalent upstream source
+Campus PCC voltage,20,kV LL RMS,Source-informed assumption,Netze BW technical connection information,Assumed campus distribution level
+Load service voltage,0.4,kV LL RMS,Engineering assumption,European low-voltage design nominal,Separate from 20 kV PCC
+PCS terminal voltage,0.66,kV LL RMS,Source-informed assumption,SMA Sunny Central Storage SCS 3800 UP AC voltage class,Illustrative module
+Whole facility peak,50,MW,Engineering assumption,European campus scale cf Vantage Frankfurt I,None of the scenario traces is measured
+Recomputed load operating PF,0.98,lagging,Transferred benchmark,Azizi Table 3,Scaled active and reactive load
+Printed load normalized Q/P,0.164473,ratio,Derived,0.243 / 1.47744,Competing impedance convention
+Nominal grid strength,10,SCR,Engineering assumption,Ssc/60 MVA,Includes aggregate upstream leakage
+Weak grid strength,2,SCR,Engineering assumption,Weak-grid sensitivity on PCS base,Aggregate Thevenin equivalent
+Grid X/R,10,ratio,Engineering assumption,Transferred balanced Phase 1 study ratio,Fault zero sequence open
+Primary transformer units,2 x 63,MVA,Engineering assumption,110/20 kV system concept,Transformer and network collapsed in PCC equivalent
+Primary transformer leakage,0.10,pu per unit,Engineering assumption,Model basis before parallel combination,Detailed tap/sequence data missing
+Primary transformer resistance,0.005,pu per unit,Engineering assumption,Model basis before parallel combination,Manufacturing tolerances open
+Service transformer units,4 x 16,MVA,Engineering assumption,20/0.4 kV aggregate concept,Proposed D/Yn engineering connection
+Service transformer X 60 MVA base,0.05625,pu,Derived,0.06 x 60/64,Leakage assumption
+Service transformer R 60 MVA base,0.006,pu,Engineering assumption,Aggregate series resistance,Low-frequency model
+PCS transformer units,16 x 4,MVA,Engineering assumption,Individual 20/0.66 kV PCS interface,Converter nameplate limit is 3.75 MVA
+PCS transformer X,0.06,pu on 3.75 MVA,Engineering assumption,Nominal module leakage adopted for design,Positive sequence
+PCS transformer R,0.008,pu on 3.75 MVA,Engineering assumption,Nominal module winding resistance,Temperature unavailable
+Converter modules,16,count,Engineering assumption,Equal module dispatch,Multimodule interactions omitted
+Converter apparent rating total,60,MVA,Derived,16 x 3.75 MVA,Independent of battery active cap
+Battery bidirectional power total,50,MW,Engineering assumption,16 x 3.125 MW,Short-time availability requires hardware data
+Battery nominal energy total,100,MWh,Engineering assumption,2 h at rated power before SOC reserves and losses,16 x 6.25 MWh
+Battery equivalent module capacity,5000,Ah,Derived,6.25 MWh divided by 1250 V nominal,OCV trace is synthetic
+Battery SOC bounds,0.20 / 0.90,fraction,Engineering assumption,Lower discharge and upper charge guards,No BMS verification
+OCV relation,1150 + 160 SOC,V,Engineering assumption,Linear illustrative one-RC pack curve,No measured OCV/SOC curve
+Module battery R0,0.010,ohm,Engineering assumption,One module pack equivalent,No HPPC battery tests
+Module battery R1,0.003,ohm,Engineering assumption,One module polarization equivalent,No HPPC battery tests
+Polarization time constant,0.10,s,Engineering assumption,One RC branch,No temperature/hysteresis model
+DC-link centre,1250,V,Source-informed assumption,Within cited 1500 V-class PCS operating range,No vendor operability claim
+DC-link UV/OV hypothesis,1000 / 1450,V,Engineering assumption,Illustrative electronic protection band,No measured detection delay or SOA
+DC-link capacitance per module,0.060,F,Engineering assumption,Transient energy sizing,ESR and temperature open
+Module coupling inductance,65,µH,Engineering assumption,Current ripple and modulation-headroom screen,Each phase
+Module coupling resistance,0.0009,ohm,Engineering assumption,Each phase winding loss,No thermal fit
+Switching frequency,8000,Hz,Engineering assumption,Short transient and harmonic validation,No semiconductor loss map
+Current-reference bound,1.10,pu RMS,Engineering assumption,Converter current circle,Separate from fault intervention threshold
+Averaged RMS trip hypothesis,1.35,pu RMS,Engineering assumption,Reduced system state trip comparison,Separate from phase instantaneous threshold
+Module phase trip threshold,1.55 rated phase peak,pu peak,Engineering assumption,Independent transient threshold,No SOA or gate-driver validation
+Module continuous current bandwidth,250,Hz,Engineering assumption,RL plant with feedforward before discrete validation,Coarse outer loops model distinct bandwidths
+Trip benchmark LV voltage/duration,0.70 / 0.020,pu / s,Paper-derived study criterion,Azizi section 4.3,Local protection and European code open
+Independent MV PCC study target,0.72,pu,Paper-derived study criterion,Azizi section 4.1.2,Separate from LV benchmark
+Example historical clearing,0.100,s,Retained comparison,Phase 1 original fault timing,No tested actual breaker requirement

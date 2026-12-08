@@ -1,0 +1,13 @@
+Category,RunCount,CheckCount,Pass,Fail,NotEvaluated,Status,Result,Evidence
+Fresh five-case Phase 3 regression,5,122,122,0,0,"PASS",122/122 configured checks passed in fresh rerun.,08_Phase3_Results/Phase3_PLECS_UPS_Development/phase31_regression_base_rerun/UPS_Campaign_Checks.csv
+PLECS numerical refinement,3,53,53,0,0,"PASS",53 comparisons passed at PLECS updates 10/5/2.5 us.,17_Phase3_1_Validation/Phase31_Convergence_Comparison.csv
+Extended sag native runner,15,360,360,0,0,"PASS",15 cases; 360 per-case runner checks passed.,17_Phase3_1_Validation/Phase31_Extended_Campaign_Status.csv
+Extended sag trace analysis,15,180,150,0,30,"PASS with campus scope exclusion",150 module-level PASS; 0 FAIL; 30 NOT EVALUATED (current-saturation observability and campus boundary).,17_Phase3_1_Validation/Phase31_Extended_Disturbance_Checks.csv
+AC inverter current saturation observability,15,15,0,0,15,"NOT EVALUATED",No explicit AC current-clamp/saturation state is logged; phase peak and hard trip are checked separately.,Phase31_Extended_Disturbance_Checks.csv; current saturation ScopeNote
+Campus LV criterion in UPS-only cases,15,15,0,0,15,"NOT EVALUATED",No campus LV node; 20 ms criterion cannot be inferred from module output.,Phase31_Extended_Disturbance_Checks.csv; campus ScopeNote
+Phase 2 retained campus failures,24,24,0,24,0,"RETAINED FAILURES",All 24 original Phase 2 failure rows remain unchanged; no UPS mitigation verified.,14_Results/Phase2_Failed_Checks.csv; Phase31_Phase2_Failure_Investigation_Matrix.csv
+Switching FFT harmonic THD,1,3,3,0,0,"WITHIN PROJECT TARGET",FFT over one coherent 50 Hz cycle; harmonics 2-50; project comparison only.,17_Phase3_1_Validation/Phase31_FFT_THD_Results.csv
+Switching DC-link energy ledger,1,1,1,0,0,"PASS: below original 2% DC-port residual screen",67.534462 J; 0.135016% integrated absolute DC-port energy; 0.275241% external input.,17_Phase3_1_Validation/Phase31_Switching_Energy_Ledger.csv
+Averaged DC-link energy ledger,3,3,3,0,0,"PASS: below 0.20% DC-port residual screen",Averaged 10/5/2.5 us energy residuals are 5.093-5.099 J.,17_Phase3_1_Validation/Phase31_Energy_Ledger.csv
+DC-link capacitance source reconciliation,1,1,0,0,1,"OPEN DISCREPANCY",Native C-script uses 20 mF; inherited parameter register says 60 mF.,17_Phase3_1_Validation/Phase31_Parameter_Source_Audit.csv
+Exploratory generic-model control runs,2,48,34,14,0,"REVIEW; preserved, excluded from final campaign",Two exploratory review runs each pass 17/24 and flag 7/24. Flags include precharge/readiness and absolute voltage/power values compared with deviation limits; retained and excluded from accepted evidence.,08_Phase3_Results/Phase3_PLECS_UPS_Development/phase31_control_check*

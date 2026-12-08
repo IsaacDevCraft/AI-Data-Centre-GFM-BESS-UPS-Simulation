@@ -1,0 +1,9 @@
+Check,Value,Limit,Passed
+starts from dead bus below 0.10 pu,0,0.1,1
+BESS active power within rating,47.8251178850267,50,1
+BESS current below 1.10 pu reference ceiling,0.797085298083779,1.1,1
+BESS SOC above configured floor,0.499592615210791,0.2,1
+UPS SOC above configured floor,0.898913040066061,0.2,1
+campus voltage reaches 0.99 pu,0.999999999999999,0.99,1
+voltage-stability permissive precedes critical pickup,1,1,1
+critical load restored after voltage permissive,1,1,1

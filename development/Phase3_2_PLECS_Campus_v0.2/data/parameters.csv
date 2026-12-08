@@ -1,0 +1,12 @@
+parameter,value,unit,status,provenance_or_note
+frequency,50,Hz,assumed smoke-test setpoint,Chosen for European 50 Hz wiring test; not a site specification
+line_to_line_rms_equivalent,400,V RMS,calculated equivalent,Derived from phase peak setting; no campus bus was implemented
+phase_peak_setting,326.5986,V peak,model input,Equivalent to sqrt(2)*400/sqrt(3)
+phase_to_neutral_rms_equivalent,230.9400848,V RMS,calculated,326.5986/sqrt(2)
+load_resistance,0.16,ohm,assumed smoke-test value,Single phase-to-neutral branch; not a campus load parameter
+phase_current_peak_ideal,2041.24125,A peak,analytical calculation,326.5986/0.16; not a PLECS numeric export
+phase_current_rms_ideal,1443.37553,A RMS,analytical calculation,230.9400848/0.16; not a PLECS numeric export
+single_phase_real_power_ideal,333333.267,W,analytical calculation,Vrms^2/R; not a PLECS numeric export
+single_phase_reactive_power_ideal,0,var,analytical calculation,Ideal resistor only
+simulation_stop_time,0.06,s,smoke-test setting,Three 50 Hz cycles
+wrapper_solver,ode23tb,solver,observed model setting,Variable-step Simulink solver; does not establish PLECS discrete-step convergence

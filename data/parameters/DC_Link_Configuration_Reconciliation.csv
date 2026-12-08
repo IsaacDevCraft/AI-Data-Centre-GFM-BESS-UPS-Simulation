@@ -1,0 +1,3 @@
+Configuration,DC_link_reference_V,DC_link_capacitance_F,Nominal_stored_energy_J,Model_source,Classification,Status
+Phase 2 GFM BESS module,1250,0.060,46875,src/03_MATLAB/phase2_parameters.m; src/04_PLECS_Models/build_native_schematic.py,Engineering assumption; separate 3.75 MVA module design,Value preserved in Phase 2 model
+Phase 3.1 online UPS bench,750,0.020,5625,src/04_PLECS_Models/phase3_ups_control.cscript; data/validation/phase3_1/Phase31_Energy_Ledger.csv,Executed simulation value; engineering assumption without vendor capacitor-bank specification,Value used by all reported Phase 3.1 UPS runs

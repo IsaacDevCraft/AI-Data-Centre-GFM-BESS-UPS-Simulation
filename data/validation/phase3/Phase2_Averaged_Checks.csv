@@ -1,0 +1,793 @@
+Scenario,Controller,Load_Set,Check,Value,Limit,Passed
+Steady,GFL,Recomputed,Finite electrical channels,0,0,1
+Steady,GFL,Recomputed,AC nodal active power balance (MW),1.15792792021452e-15,1e-08,1
+Steady,GFL,Recomputed,DC capacitor power balance (MW),1.19329908798704e-12,1e-07,1
+Steady,GFL,Recomputed,Battery SOC ampere-hour ledger,5.87095476400901e-17,1e-09,1
+Steady,GFL,Recomputed,SOC below minimum,0,1e-10,1
+Steady,GFL,Recomputed,SOC above maximum,0,1e-10,1
+Steady,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+Steady,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+Steady,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+Steady,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+Steady,Droop,Recomputed,Finite electrical channels,0,0,1
+Steady,Droop,Recomputed,AC nodal active power balance (MW),1.21647483752874e-14,1e-08,1
+Steady,Droop,Recomputed,DC capacitor power balance (MW),1.18957379768858e-12,1e-07,1
+Steady,Droop,Recomputed,Battery SOC ampere-hour ledger,5.86824425857779e-17,1e-09,1
+Steady,Droop,Recomputed,SOC below minimum,0,1e-10,1
+Steady,Droop,Recomputed,SOC above maximum,0,1e-10,1
+Steady,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+Steady,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+Steady,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+Steady,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+Steady,VSM,Recomputed,Finite electrical channels,0,0,1
+Steady,VSM,Recomputed,AC nodal active power balance (MW),1.21647483752874e-14,1e-08,1
+Steady,VSM,Recomputed,DC capacitor power balance (MW),1.18957379768858e-12,1e-07,1
+Steady,VSM,Recomputed,Battery SOC ampere-hour ledger,5.86824425857779e-17,1e-09,1
+Steady,VSM,Recomputed,SOC below minimum,0,1e-10,1
+Steady,VSM,Recomputed,SOC above maximum,0,1e-10,1
+Steady,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+Steady,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+Steady,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+Steady,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+Steady,GFL,Published_Eq19,Finite electrical channels,0,0,1
+Steady,GFL,Published_Eq19,AC nodal active power balance (MW),1.74860126378462e-14,1e-08,1
+Steady,GFL,Published_Eq19,DC capacitor power balance (MW),1.2831339812891e-12,1e-07,1
+Steady,GFL,Published_Eq19,Battery SOC ampere-hour ledger,1.01709005800865e-15,1e-09,1
+Steady,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+Steady,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+Steady,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+Steady,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+Steady,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+Steady,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+Steady,Droop,Published_Eq19,Finite electrical channels,0,0,1
+Steady,Droop,Published_Eq19,AC nodal active power balance (MW),2.41473507855972e-14,1e-08,1
+Steady,Droop,Published_Eq19,DC capacitor power balance (MW),1.30921101337833e-12,1e-07,1
+Steady,Droop,Published_Eq19,Battery SOC ampere-hour ledger,1.016859665047e-15,1e-09,1
+Steady,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+Steady,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+Steady,Droop,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+Steady,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+Steady,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+Steady,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+Steady,VSM,Published_Eq19,Finite electrical channels,0,0,1
+Steady,VSM,Published_Eq19,AC nodal active power balance (MW),2.41473507855972e-14,1e-08,1
+Steady,VSM,Published_Eq19,DC capacitor power balance (MW),1.30921101337833e-12,1e-07,1
+Steady,VSM,Published_Eq19,Battery SOC ampere-hour ledger,1.016859665047e-15,1e-09,1
+Steady,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+Steady,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+Steady,VSM,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+Steady,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+Steady,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+Steady,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LoadStepUp,GFL,Recomputed,Finite electrical channels,0,0,1
+LoadStepUp,GFL,Recomputed,AC nodal active power balance (MW),5.76622083414691e-14,1e-08,1
+LoadStepUp,GFL,Recomputed,DC capacitor power balance (MW),1.25777483006573e-12,1e-07,1
+LoadStepUp,GFL,Recomputed,Battery SOC ampere-hour ledger,5.19874941706799e-17,1e-09,1
+LoadStepUp,GFL,Recomputed,SOC below minimum,0,1e-10,1
+LoadStepUp,GFL,Recomputed,SOC above maximum,0,1e-10,1
+LoadStepUp,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepUp,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LoadStepUp,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LoadStepUp,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LoadStepUp,Droop,Recomputed,Finite electrical channels,0,0,1
+LoadStepUp,Droop,Recomputed,AC nodal active power balance (MW),6.80185074930506e-14,1e-08,1
+LoadStepUp,Droop,Recomputed,DC capacitor power balance (MW),1.41813993081996e-12,1e-07,1
+LoadStepUp,Droop,Recomputed,Battery SOC ampere-hour ledger,6.4384939437237e-15,1e-09,1
+LoadStepUp,Droop,Recomputed,SOC below minimum,0,1e-10,1
+LoadStepUp,Droop,Recomputed,SOC above maximum,0,1e-10,1
+LoadStepUp,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepUp,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LoadStepUp,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LoadStepUp,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LoadStepUp,VSM,Recomputed,Finite electrical channels,0,0,1
+LoadStepUp,VSM,Recomputed,AC nodal active power balance (MW),5.88591675398931e-14,1e-08,1
+LoadStepUp,VSM,Recomputed,DC capacitor power balance (MW),1.34056608658284e-12,1e-07,1
+LoadStepUp,VSM,Recomputed,Battery SOC ampere-hour ledger,2.43091679598406e-16,1e-09,1
+LoadStepUp,VSM,Recomputed,SOC below minimum,0,1e-10,1
+LoadStepUp,VSM,Recomputed,SOC above maximum,0,1e-10,1
+LoadStepUp,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepUp,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LoadStepUp,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LoadStepUp,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LoadStepUp,GFL,Published_Eq19,Finite electrical channels,0,0,1
+LoadStepUp,GFL,Published_Eq19,AC nodal active power balance (MW),7.95197241387768e-14,1e-08,1
+LoadStepUp,GFL,Published_Eq19,DC capacitor power balance (MW),1.31679482340274e-12,1e-07,1
+LoadStepUp,GFL,Published_Eq19,Battery SOC ampere-hour ledger,9.79373374933312e-16,1e-09,1
+LoadStepUp,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+LoadStepUp,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+LoadStepUp,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepUp,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+LoadStepUp,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+LoadStepUp,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LoadStepUp,Droop,Published_Eq19,Finite electrical channels,0,0,1
+LoadStepUp,Droop,Published_Eq19,AC nodal active power balance (MW),9.22178999829271e-14,1e-08,1
+LoadStepUp,Droop,Published_Eq19,DC capacitor power balance (MW),1.35774803311506e-12,1e-07,1
+LoadStepUp,Droop,Published_Eq19,Battery SOC ampere-hour ledger,3.29484974460198e-15,1e-09,1
+LoadStepUp,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+LoadStepUp,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+LoadStepUp,Droop,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepUp,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+LoadStepUp,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+LoadStepUp,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LoadStepUp,VSM,Published_Eq19,Finite electrical channels,0,0,1
+LoadStepUp,VSM,Published_Eq19,AC nodal active power balance (MW),1.06373243546898e-13,1e-08,1
+LoadStepUp,VSM,Published_Eq19,DC capacitor power balance (MW),1.41690543387085e-12,1e-07,1
+LoadStepUp,VSM,Published_Eq19,Battery SOC ampere-hour ledger,2.55344519400208e-15,1e-09,1
+LoadStepUp,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+LoadStepUp,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+LoadStepUp,VSM,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepUp,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+LoadStepUp,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+LoadStepUp,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LoadStepDown,GFL,Recomputed,Finite electrical channels,0,0,1
+LoadStepDown,GFL,Recomputed,AC nodal active power balance (MW),4.38061045771043e-14,1e-08,1
+LoadStepDown,GFL,Recomputed,DC capacitor power balance (MW),1.34009086405484e-12,1e-07,1
+LoadStepDown,GFL,Recomputed,Battery SOC ampere-hour ledger,1.67436052002368e-15,1e-09,1
+LoadStepDown,GFL,Recomputed,SOC below minimum,0,1e-10,1
+LoadStepDown,GFL,Recomputed,SOC above maximum,0,1e-10,1
+LoadStepDown,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepDown,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LoadStepDown,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LoadStepDown,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LoadStepDown,Droop,Recomputed,Finite electrical channels,0,0,1
+LoadStepDown,Droop,Recomputed,AC nodal active power balance (MW),4.19846449273287e-14,1e-08,1
+LoadStepDown,Droop,Recomputed,DC capacitor power balance (MW),1.32258719531819e-12,1e-07,1
+LoadStepDown,Droop,Recomputed,Battery SOC ampere-hour ledger,2.38090797077817e-15,1e-09,1
+LoadStepDown,Droop,Recomputed,SOC below minimum,0,1e-10,1
+LoadStepDown,Droop,Recomputed,SOC above maximum,0,1e-10,1
+LoadStepDown,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepDown,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LoadStepDown,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LoadStepDown,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LoadStepDown,VSM,Recomputed,Finite electrical channels,0,0,1
+LoadStepDown,VSM,Recomputed,AC nodal active power balance (MW),4.4951022071249e-14,1e-08,1
+LoadStepDown,VSM,Recomputed,DC capacitor power balance (MW),1.43102079164237e-12,1e-07,1
+LoadStepDown,VSM,Recomputed,Battery SOC ampere-hour ledger,1.28694797874029e-16,1e-09,1
+LoadStepDown,VSM,Recomputed,SOC below minimum,0,1e-10,1
+LoadStepDown,VSM,Recomputed,SOC above maximum,0,1e-10,1
+LoadStepDown,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LoadStepDown,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LoadStepDown,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LoadStepDown,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+FrequencyDip,GFL,Recomputed,Finite electrical channels,0,0,1
+FrequencyDip,GFL,Recomputed,AC nodal active power balance (MW),1.40473570275912e-13,1e-08,1
+FrequencyDip,GFL,Recomputed,DC capacitor power balance (MW),1.25813349249881e-12,1e-07,1
+FrequencyDip,GFL,Recomputed,Battery SOC ampere-hour ledger,3.39307846142917e-15,1e-09,1
+FrequencyDip,GFL,Recomputed,SOC below minimum,0,1e-10,1
+FrequencyDip,GFL,Recomputed,SOC above maximum,0,1e-10,1
+FrequencyDip,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+FrequencyDip,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+FrequencyDip,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+FrequencyDip,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+FrequencyDip,Droop,Recomputed,Finite electrical channels,0,0,1
+FrequencyDip,Droop,Recomputed,AC nodal active power balance (MW),1.53470985919668e-13,1e-08,1
+FrequencyDip,Droop,Recomputed,DC capacitor power balance (MW),1.39191524795024e-12,1e-07,1
+FrequencyDip,Droop,Recomputed,Battery SOC ampere-hour ledger,6.73376285287297e-15,1e-09,1
+FrequencyDip,Droop,Recomputed,SOC below minimum,0,1e-10,1
+FrequencyDip,Droop,Recomputed,SOC above maximum,0,1e-10,1
+FrequencyDip,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+FrequencyDip,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+FrequencyDip,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+FrequencyDip,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+FrequencyDip,VSM,Recomputed,Finite electrical channels,0,0,1
+FrequencyDip,VSM,Recomputed,AC nodal active power balance (MW),1.28438926161323e-13,1e-08,1
+FrequencyDip,VSM,Recomputed,DC capacitor power balance (MW),1.16805313155055e-12,1e-07,1
+FrequencyDip,VSM,Recomputed,Battery SOC ampere-hour ledger,1.11702910376293e-14,1e-09,1
+FrequencyDip,VSM,Recomputed,SOC below minimum,0,1e-10,1
+FrequencyDip,VSM,Recomputed,SOC above maximum,0,1e-10,1
+FrequencyDip,VSM,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+FrequencyDip,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+FrequencyDip,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+FrequencyDip,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+VoltageSag,GFL,Recomputed,Finite electrical channels,0,0,1
+VoltageSag,GFL,Recomputed,AC nodal active power balance (MW),4.8164597310496e-14,1e-08,1
+VoltageSag,GFL,Recomputed,DC capacitor power balance (MW),1.313825918281e-12,1e-07,1
+VoltageSag,GFL,Recomputed,Battery SOC ampere-hour ledger,5.40922016380174e-16,1e-09,1
+VoltageSag,GFL,Recomputed,SOC below minimum,0,1e-10,1
+VoltageSag,GFL,Recomputed,SOC above maximum,0,1e-10,1
+VoltageSag,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+VoltageSag,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+VoltageSag,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+VoltageSag,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+VoltageSag,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),130,20,0
+VoltageSag,Droop,Recomputed,Finite electrical channels,0,0,1
+VoltageSag,Droop,Recomputed,AC nodal active power balance (MW),5.37851013726609e-14,1e-08,1
+VoltageSag,Droop,Recomputed,DC capacitor power balance (MW),1.4949540343423e-12,1e-07,1
+VoltageSag,Droop,Recomputed,Battery SOC ampere-hour ledger,1.15907988502278e-15,1e-09,1
+VoltageSag,Droop,Recomputed,SOC below minimum,0,1e-10,1
+VoltageSag,Droop,Recomputed,SOC above maximum,0,1e-10,1
+VoltageSag,Droop,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+VoltageSag,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+VoltageSag,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+VoltageSag,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+VoltageSag,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),104.75,20,0
+VoltageSag,VSM,Recomputed,Finite electrical channels,0,0,1
+VoltageSag,VSM,Recomputed,AC nodal active power balance (MW),6.26321911001426e-14,1e-08,1
+VoltageSag,VSM,Recomputed,DC capacitor power balance (MW),1.29705586005002e-12,1e-07,1
+VoltageSag,VSM,Recomputed,Battery SOC ampere-hour ledger,4.34615993367971e-16,1e-09,1
+VoltageSag,VSM,Recomputed,SOC below minimum,0,1e-10,1
+VoltageSag,VSM,Recomputed,SOC above maximum,0,1e-10,1
+VoltageSag,VSM,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+VoltageSag,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+VoltageSag,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+VoltageSag,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+VoltageSag,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),104.5,20,0
+WeakGrid,GFL,Recomputed,Finite electrical channels,0,0,1
+WeakGrid,GFL,Recomputed,AC nodal active power balance (MW),4.17894885362813e-14,1e-08,1
+WeakGrid,GFL,Recomputed,DC capacitor power balance (MW),1.33400537283279e-12,1e-07,1
+WeakGrid,GFL,Recomputed,Battery SOC ampere-hour ledger,1.78096469863331e-15,1e-09,1
+WeakGrid,GFL,Recomputed,SOC below minimum,0,1e-10,1
+WeakGrid,GFL,Recomputed,SOC above maximum,0,1e-10,1
+WeakGrid,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+WeakGrid,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+WeakGrid,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+WeakGrid,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+WeakGrid,Droop,Recomputed,Finite electrical channels,0,0,1
+WeakGrid,Droop,Recomputed,AC nodal active power balance (MW),4.05925293378573e-14,1e-08,1
+WeakGrid,Droop,Recomputed,DC capacitor power balance (MW),1.3711178326048e-12,1e-07,1
+WeakGrid,Droop,Recomputed,Battery SOC ampere-hour ledger,5.90631330735919e-15,1e-09,1
+WeakGrid,Droop,Recomputed,SOC below minimum,0,1e-10,1
+WeakGrid,Droop,Recomputed,SOC above maximum,0,1e-10,1
+WeakGrid,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+WeakGrid,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+WeakGrid,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+WeakGrid,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+WeakGrid,VSM,Recomputed,Finite electrical channels,0,0,1
+WeakGrid,VSM,Recomputed,AC nodal active power balance (MW),4.32986979603811e-14,1e-08,1
+WeakGrid,VSM,Recomputed,DC capacitor power balance (MW),1.44383523092984e-12,1e-07,1
+WeakGrid,VSM,Recomputed,Battery SOC ampere-hour ledger,3.66080863539731e-16,1e-09,1
+WeakGrid,VSM,Recomputed,SOC below minimum,0,1e-10,1
+WeakGrid,VSM,Recomputed,SOC above maximum,0,1e-10,1
+WeakGrid,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+WeakGrid,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+WeakGrid,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+WeakGrid,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+WeakGrid,GFL,Published_Eq19,Finite electrical channels,0,0,1
+WeakGrid,GFL,Published_Eq19,AC nodal active power balance (MW),6.05765437811101e-14,1e-08,1
+WeakGrid,GFL,Published_Eq19,DC capacitor power balance (MW),1.35845381343813e-12,1e-07,1
+WeakGrid,GFL,Published_Eq19,Battery SOC ampere-hour ledger,9.15581629609696e-16,1e-09,1
+WeakGrid,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+WeakGrid,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+WeakGrid,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+WeakGrid,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+WeakGrid,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+WeakGrid,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+WeakGrid,Droop,Published_Eq19,Finite electrical channels,0,0,1
+WeakGrid,Droop,Published_Eq19,AC nodal active power balance (MW),6.33867958121925e-14,1e-08,1
+WeakGrid,Droop,Published_Eq19,DC capacitor power balance (MW),1.3884264156161e-12,1e-07,1
+WeakGrid,Droop,Published_Eq19,Battery SOC ampere-hour ledger,3.66202836284135e-16,1e-09,1
+WeakGrid,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+WeakGrid,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+WeakGrid,Droop,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+WeakGrid,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+WeakGrid,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+WeakGrid,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+WeakGrid,VSM,Published_Eq19,Finite electrical channels,0,0,1
+WeakGrid,VSM,Published_Eq19,AC nodal active power balance (MW),7.02563007770607e-14,1e-08,1
+WeakGrid,VSM,Published_Eq19,DC capacitor power balance (MW),1.39257099363022e-12,1e-07,1
+WeakGrid,VSM,Published_Eq19,Battery SOC ampere-hour ledger,1.62161408433226e-15,1e-09,1
+WeakGrid,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+WeakGrid,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+WeakGrid,VSM,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+WeakGrid,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+WeakGrid,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+WeakGrid,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,GFL,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault,GFL,Recomputed,AC nodal active power balance (MW),7.61109925084824e-14,1e-08,1
+ThreePhaseFault,GFL,Recomputed,DC capacitor power balance (MW),1.26202940009534e-12,1e-07,1
+ThreePhaseFault,GFL,Recomputed,Battery SOC ampere-hour ledger,2.15157210624317e-15,1e-09,1
+ThreePhaseFault,GFL,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault,GFL,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,0
+ThreePhaseFault,Droop,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault,Droop,Recomputed,AC nodal active power balance (MW),7.83227649403528e-14,1e-08,1
+ThreePhaseFault,Droop,Recomputed,DC capacitor power balance (MW),1.46450522464647e-12,1e-07,1
+ThreePhaseFault,Droop,Recomputed,Battery SOC ampere-hour ledger,5.83354978905826e-16,1e-09,1
+ThreePhaseFault,Droop,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault,Droop,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault,Droop,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+ThreePhaseFault,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,0
+ThreePhaseFault,VSM,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault,VSM,Recomputed,AC nodal active power balance (MW),1.0096090630185e-13,1e-08,1
+ThreePhaseFault,VSM,Recomputed,DC capacitor power balance (MW),1.38991163112223e-12,1e-07,1
+ThreePhaseFault,VSM,Recomputed,Battery SOC ampere-hour ledger,2.72508795043369e-15,1e-09,1
+ThreePhaseFault,VSM,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault,VSM,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault,VSM,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+ThreePhaseFault,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,0
+ThreePhaseFault,GFL,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault,GFL,Published_Eq19,AC nodal active power balance (MW),8.03003497029664e-14,1e-08,1
+ThreePhaseFault,GFL,Published_Eq19,DC capacitor power balance (MW),1.32454853307706e-12,1e-07,1
+ThreePhaseFault,GFL,Published_Eq19,Battery SOC ampere-hour ledger,2.18157740136671e-15,1e-09,1
+ThreePhaseFault,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,GFL,Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,0
+ThreePhaseFault,Droop,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault,Droop,Published_Eq19,AC nodal active power balance (MW),9.67455282552265e-14,1e-08,1
+ThreePhaseFault,Droop,Published_Eq19,DC capacitor power balance (MW),1.39791518449783e-12,1e-07,1
+ThreePhaseFault,Droop,Published_Eq19,Battery SOC ampere-hour ledger,3.40992425268416e-15,1e-09,1
+ThreePhaseFault,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault,Droop,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+ThreePhaseFault,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,Droop,Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,0
+ThreePhaseFault,VSM,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault,VSM,Published_Eq19,AC nodal active power balance (MW),8.0404433111525e-14,1e-08,1
+ThreePhaseFault,VSM,Published_Eq19,DC capacitor power balance (MW),1.29782984004123e-12,1e-07,1
+ThreePhaseFault,VSM,Published_Eq19,Battery SOC ampere-hour ledger,5.87502052215583e-17,1e-09,1
+ThreePhaseFault,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault,VSM,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+ThreePhaseFault,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault,VSM,Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,0
+LineToLineFault,GFL,Recomputed,Finite electrical channels,0,0,1
+LineToLineFault,GFL,Recomputed,AC nodal active power balance (MW),7.27152713042578e-14,1e-08,1
+LineToLineFault,GFL,Recomputed,DC capacitor power balance (MW),1.31846694273463e-12,1e-07,1
+LineToLineFault,GFL,Recomputed,Battery SOC ampere-hour ledger,1.90345243906986e-15,1e-09,1
+LineToLineFault,GFL,Recomputed,SOC below minimum,0,1e-10,1
+LineToLineFault,GFL,Recomputed,SOC above maximum,0,1e-10,1
+LineToLineFault,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LineToLineFault,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LineToLineFault,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LineToLineFault,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LineToLineFault,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,0
+LineToLineFault,Droop,Recomputed,Finite electrical channels,0,0,1
+LineToLineFault,Droop,Recomputed,AC nodal active power balance (MW),9.82287168271867e-14,1e-08,1
+LineToLineFault,Droop,Recomputed,DC capacitor power balance (MW),1.37000779432128e-12,1e-07,1
+LineToLineFault,Droop,Recomputed,Battery SOC ampere-hour ledger,4.68421417106069e-15,1e-09,1
+LineToLineFault,Droop,Recomputed,SOC below minimum,0,1e-10,1
+LineToLineFault,Droop,Recomputed,SOC above maximum,0,1e-10,1
+LineToLineFault,Droop,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+LineToLineFault,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LineToLineFault,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LineToLineFault,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LineToLineFault,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,0
+LineToLineFault,VSM,Recomputed,Finite electrical channels,0,0,1
+LineToLineFault,VSM,Recomputed,AC nodal active power balance (MW),8.57647286522933e-14,1e-08,1
+LineToLineFault,VSM,Recomputed,DC capacitor power balance (MW),1.33477442432195e-12,1e-07,1
+LineToLineFault,VSM,Recomputed,Battery SOC ampere-hour ledger,1.13595927369453e-15,1e-09,1
+LineToLineFault,VSM,Recomputed,SOC below minimum,0,1e-10,1
+LineToLineFault,VSM,Recomputed,SOC above maximum,0,1e-10,1
+LineToLineFault,VSM,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+LineToLineFault,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LineToLineFault,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LineToLineFault,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LineToLineFault,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,0
+LineToLineFault,GFL,Published_Eq19,Finite electrical channels,0,0,1
+LineToLineFault,GFL,Published_Eq19,AC nodal active power balance (MW),8.42555192281935e-14,1e-08,1
+LineToLineFault,GFL,Published_Eq19,DC capacitor power balance (MW),1.23999948709042e-12,1e-07,1
+LineToLineFault,GFL,Published_Eq19,Battery SOC ampere-hour ledger,1.2392837407324e-15,1e-09,1
+LineToLineFault,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+LineToLineFault,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+LineToLineFault,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+LineToLineFault,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+LineToLineFault,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+LineToLineFault,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LineToLineFault,GFL,Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,0
+LineToLineFault,Droop,Published_Eq19,Finite electrical channels,0,0,1
+LineToLineFault,Droop,Published_Eq19,AC nodal active power balance (MW),9.33628174770718e-14,1e-08,1
+LineToLineFault,Droop,Published_Eq19,DC capacitor power balance (MW),1.35495247377548e-12,1e-07,1
+LineToLineFault,Droop,Published_Eq19,Battery SOC ampere-hour ledger,2.35006241897096e-15,1e-09,1
+LineToLineFault,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+LineToLineFault,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+LineToLineFault,Droop,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+LineToLineFault,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+LineToLineFault,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+LineToLineFault,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LineToLineFault,Droop,Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,0
+LineToLineFault,VSM,Published_Eq19,Finite electrical channels,0,0,1
+LineToLineFault,VSM,Published_Eq19,AC nodal active power balance (MW),9.04484820374307e-14,1e-08,1
+LineToLineFault,VSM,Published_Eq19,DC capacitor power balance (MW),1.35981463245116e-12,1e-07,1
+LineToLineFault,VSM,Published_Eq19,Battery SOC ampere-hour ledger,2.47555882043615e-15,1e-09,1
+LineToLineFault,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+LineToLineFault,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+LineToLineFault,VSM,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+LineToLineFault,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+LineToLineFault,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+LineToLineFault,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+LineToLineFault,VSM,Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,0
+IslandReclose,GFL,Recomputed,Finite electrical channels,0,0,1
+IslandReclose,GFL,Recomputed,AC nodal active power balance (MW),4.92314522482218e-14,1e-08,1
+IslandReclose,GFL,Recomputed,DC capacitor power balance (MW),1.24222519115591e-12,1e-07,1
+IslandReclose,GFL,Recomputed,Battery SOC ampere-hour ledger,1.73284102995483e-14,1e-09,1
+IslandReclose,GFL,Recomputed,SOC below minimum,0,1e-10,1
+IslandReclose,GFL,Recomputed,SOC above maximum,0,1e-10,1
+IslandReclose,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+IslandReclose,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+IslandReclose,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+IslandReclose,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+IslandReclose,GFL,Recomputed,Supervised reconnection missing,0,0,1
+IslandReclose,Droop,Recomputed,Finite electrical channels,0,0,1
+IslandReclose,Droop,Recomputed,AC nodal active power balance (MW),6.29964830300977e-14,1e-08,1
+IslandReclose,Droop,Recomputed,DC capacitor power balance (MW),1.8971932149725e-12,1e-07,1
+IslandReclose,Droop,Recomputed,Battery SOC ampere-hour ledger,7.38157365093306e-15,1e-09,1
+IslandReclose,Droop,Recomputed,SOC below minimum,0,1e-10,1
+IslandReclose,Droop,Recomputed,SOC above maximum,0,1e-10,1
+IslandReclose,Droop,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+IslandReclose,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+IslandReclose,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+IslandReclose,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+IslandReclose,Droop,Recomputed,Supervised reconnection missing,0,0,1
+IslandReclose,VSM,Recomputed,Finite electrical channels,0,0,1
+IslandReclose,VSM,Recomputed,AC nodal active power balance (MW),5.58407486916934e-14,1e-08,1
+IslandReclose,VSM,Recomputed,DC capacitor power balance (MW),1.94222013760736e-12,1e-07,1
+IslandReclose,VSM,Recomputed,Battery SOC ampere-hour ledger,1.32397348293067e-15,1e-09,1
+IslandReclose,VSM,Recomputed,SOC below minimum,0,1e-10,1
+IslandReclose,VSM,Recomputed,SOC above maximum,0,1e-10,1
+IslandReclose,VSM,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+IslandReclose,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+IslandReclose,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+IslandReclose,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+IslandReclose,VSM,Recomputed,Supervised reconnection missing,0,0,1
+IslandReclose,GFL,Published_Eq19,Finite electrical channels,0,0,1
+IslandReclose,GFL,Published_Eq19,AC nodal active power balance (MW),8.18095591270662e-14,1e-08,1
+IslandReclose,GFL,Published_Eq19,DC capacitor power balance (MW),1.44073836594316e-12,1e-07,1
+IslandReclose,GFL,Published_Eq19,Battery SOC ampere-hour ledger,1.65784269992586e-14,1e-09,1
+IslandReclose,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+IslandReclose,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+IslandReclose,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+IslandReclose,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+IslandReclose,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+IslandReclose,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+IslandReclose,GFL,Published_Eq19,Supervised reconnection missing,0,0,1
+IslandReclose,Droop,Published_Eq19,Finite electrical channels,0,0,1
+IslandReclose,Droop,Published_Eq19,AC nodal active power balance (MW),4.56926163572291e-14,1e-08,1
+IslandReclose,Droop,Published_Eq19,DC capacitor power balance (MW),1.42778415934686e-12,1e-07,1
+IslandReclose,Droop,Published_Eq19,Battery SOC ampere-hour ledger,4.07931067397671e-15,1e-09,1
+IslandReclose,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+IslandReclose,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+IslandReclose,Droop,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+IslandReclose,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+IslandReclose,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+IslandReclose,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+IslandReclose,Droop,Published_Eq19,Supervised reconnection missing,1,0,0
+IslandReclose,VSM,Published_Eq19,Finite electrical channels,0,0,1
+IslandReclose,VSM,Published_Eq19,AC nodal active power balance (MW),4.12170297892089e-14,1e-08,1
+IslandReclose,VSM,Published_Eq19,DC capacitor power balance (MW),1.36062030975381e-12,1e-07,1
+IslandReclose,VSM,Published_Eq19,Battery SOC ampere-hour ledger,6.66567495644088e-16,1e-09,1
+IslandReclose,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+IslandReclose,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+IslandReclose,VSM,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+IslandReclose,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+IslandReclose,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+IslandReclose,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+IslandReclose,VSM,Published_Eq19,Supervised reconnection missing,1,0,0
+BatteryDispatch,GFL,Recomputed,Finite electrical channels,0,0,1
+BatteryDispatch,GFL,Recomputed,AC nodal active power balance (MW),5.37200492423118e-14,1e-08,1
+BatteryDispatch,GFL,Recomputed,DC capacitor power balance (MW),1.39585790748242e-12,1e-07,1
+BatteryDispatch,GFL,Recomputed,Battery SOC ampere-hour ledger,5.17241008054017e-15,1e-09,1
+BatteryDispatch,GFL,Recomputed,SOC below minimum,0,1e-10,1
+BatteryDispatch,GFL,Recomputed,SOC above maximum,0,1e-10,1
+BatteryDispatch,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+BatteryDispatch,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+BatteryDispatch,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+BatteryDispatch,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+BatteryDispatch,Droop,Recomputed,Finite electrical channels,0,0,1
+BatteryDispatch,Droop,Recomputed,AC nodal active power balance (MW),6.39462441331951e-14,1e-08,1
+BatteryDispatch,Droop,Recomputed,DC capacitor power balance (MW),1.28136343846563e-12,1e-07,1
+BatteryDispatch,Droop,Recomputed,Battery SOC ampere-hour ledger,1.56396163381034e-15,1e-09,1
+BatteryDispatch,Droop,Recomputed,SOC below minimum,0,1e-10,1
+BatteryDispatch,Droop,Recomputed,SOC above maximum,0,1e-10,1
+BatteryDispatch,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+BatteryDispatch,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+BatteryDispatch,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+BatteryDispatch,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+BatteryDispatch,VSM,Recomputed,Finite electrical channels,0,0,1
+BatteryDispatch,VSM,Recomputed,AC nodal active power balance (MW),6.55465265397837e-14,1e-08,1
+BatteryDispatch,VSM,Recomputed,DC capacitor power balance (MW),1.39139592647552e-12,1e-07,1
+BatteryDispatch,VSM,Recomputed,Battery SOC ampere-hour ledger,2.4507102618955e-15,1e-09,1
+BatteryDispatch,VSM,Recomputed,SOC below minimum,0,1e-10,1
+BatteryDispatch,VSM,Recomputed,SOC above maximum,0,1e-10,1
+BatteryDispatch,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+BatteryDispatch,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+BatteryDispatch,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+BatteryDispatch,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+CurrentSaturation,GFL,Recomputed,Finite electrical channels,0,0,1
+CurrentSaturation,GFL,Recomputed,AC nodal active power balance (MW),3.06135325423007e-14,1e-08,1
+CurrentSaturation,GFL,Recomputed,DC capacitor power balance (MW),1.37587630888447e-12,1e-07,1
+CurrentSaturation,GFL,Recomputed,Battery SOC ampere-hour ledger,1.08534058476661e-15,1e-09,1
+CurrentSaturation,GFL,Recomputed,SOC below minimum,0,1e-10,1
+CurrentSaturation,GFL,Recomputed,SOC above maximum,0,1e-10,1
+CurrentSaturation,GFL,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+CurrentSaturation,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+CurrentSaturation,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+CurrentSaturation,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+CurrentSaturation,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),162.5,20,0
+CurrentSaturation,Droop,Recomputed,Finite electrical channels,0,0,1
+CurrentSaturation,Droop,Recomputed,AC nodal active power balance (MW),3.84588194624058e-14,1e-08,1
+CurrentSaturation,Droop,Recomputed,DC capacitor power balance (MW),1.36592967692195e-12,1e-07,1
+CurrentSaturation,Droop,Recomputed,Battery SOC ampere-hour ledger,3.54683188201477e-15,1e-09,1
+CurrentSaturation,Droop,Recomputed,SOC below minimum,0,1e-10,1
+CurrentSaturation,Droop,Recomputed,SOC above maximum,0,1e-10,1
+CurrentSaturation,Droop,Recomputed,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+CurrentSaturation,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+CurrentSaturation,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+CurrentSaturation,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+CurrentSaturation,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),12.75,20,1
+CurrentSaturation,VSM,Recomputed,Finite electrical channels,0,0,1
+CurrentSaturation,VSM,Recomputed,AC nodal active power balance (MW),3.55965257270441e-14,1e-08,1
+CurrentSaturation,VSM,Recomputed,DC capacitor power balance (MW),1.32709101308137e-12,1e-07,1
+CurrentSaturation,VSM,Recomputed,Battery SOC ampere-hour ledger,2.4473153538429e-16,1e-09,1
+CurrentSaturation,VSM,Recomputed,SOC below minimum,0,1e-10,1
+CurrentSaturation,VSM,Recomputed,SOC above maximum,0,1e-10,1
+CurrentSaturation,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+CurrentSaturation,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+CurrentSaturation,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+CurrentSaturation,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+CurrentSaturation,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),12.25,20,1
+LowSOC,GFL,Recomputed,Finite electrical channels,0,0,1
+LowSOC,GFL,Recomputed,AC nodal active power balance (MW),5.59838633784615e-14,1e-08,1
+LowSOC,GFL,Recomputed,DC capacitor power balance (MW),1.42876342579257e-12,1e-07,1
+LowSOC,GFL,Recomputed,Battery SOC ampere-hour ledger,7.04365493882364e-16,1e-09,1
+LowSOC,GFL,Recomputed,SOC below minimum,0,1e-10,1
+LowSOC,GFL,Recomputed,SOC above maximum,0,1e-10,1
+LowSOC,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LowSOC,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LowSOC,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LowSOC,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LowSOC,Droop,Recomputed,Finite electrical channels,0,0,1
+LowSOC,Droop,Recomputed,AC nodal active power balance (MW),5.31475904952394e-14,1e-08,1
+LowSOC,Droop,Recomputed,DC capacitor power balance (MW),1.2709056136373e-12,1e-07,1
+LowSOC,Droop,Recomputed,Battery SOC ampere-hour ledger,1.6923379472962e-15,1e-09,1
+LowSOC,Droop,Recomputed,SOC below minimum,0,1e-10,1
+LowSOC,Droop,Recomputed,SOC above maximum,0,1e-10,1
+LowSOC,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LowSOC,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LowSOC,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LowSOC,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+LowSOC,VSM,Recomputed,Finite electrical channels,0,0,1
+LowSOC,VSM,Recomputed,AC nodal active power balance (MW),5.40062786158479e-14,1e-08,1
+LowSOC,VSM,Recomputed,DC capacitor power balance (MW),1.48051822179696e-12,1e-07,1
+LowSOC,VSM,Recomputed,Battery SOC ampere-hour ledger,1.64164471946893e-15,1e-09,1
+LowSOC,VSM,Recomputed,SOC below minimum,0,1e-10,1
+LowSOC,VSM,Recomputed,SOC above maximum,0,1e-10,1
+LowSOC,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+LowSOC,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+LowSOC,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+LowSOC,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+HighSOC,GFL,Recomputed,Finite electrical channels,0,0,1
+HighSOC,GFL,Recomputed,AC nodal active power balance (MW),5.04804531509251e-14,1e-08,1
+HighSOC,GFL,Recomputed,DC capacitor power balance (MW),1.38604536914499e-12,1e-07,1
+HighSOC,GFL,Recomputed,Battery SOC ampere-hour ledger,8.34950869294665e-16,1e-09,1
+HighSOC,GFL,Recomputed,SOC below minimum,0,1e-10,1
+HighSOC,GFL,Recomputed,SOC above maximum,0,1e-10,1
+HighSOC,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+HighSOC,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+HighSOC,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+HighSOC,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+HighSOC,Droop,Recomputed,Finite electrical channels,0,0,1
+HighSOC,Droop,Recomputed,AC nodal active power balance (MW),5.87290632791948e-14,1e-08,1
+HighSOC,Droop,Recomputed,DC capacitor power balance (MW),1.44413206726313e-12,1e-07,1
+HighSOC,Droop,Recomputed,Battery SOC ampere-hour ledger,3.82361514412316e-15,1e-09,1
+HighSOC,Droop,Recomputed,SOC below minimum,0,1e-10,1
+HighSOC,Droop,Recomputed,SOC above maximum,0,1e-10,1
+HighSOC,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+HighSOC,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+HighSOC,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+HighSOC,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+HighSOC,VSM,Recomputed,Finite electrical channels,0,0,1
+HighSOC,VSM,Recomputed,AC nodal active power balance (MW),6.04464395204118e-14,1e-08,1
+HighSOC,VSM,Recomputed,DC capacitor power balance (MW),1.38398627314018e-12,1e-07,1
+HighSOC,VSM,Recomputed,Battery SOC ampere-hour ledger,1.60011299999915e-15,1e-09,1
+HighSOC,VSM,Recomputed,SOC below minimum,0,1e-10,1
+HighSOC,VSM,Recomputed,SOC above maximum,0,1e-10,1
+HighSOC,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+HighSOC,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+HighSOC,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+HighSOC,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,GFL,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_16ms,GFL,Recomputed,AC nodal active power balance (MW),7.61109925084824e-14,1e-08,1
+ThreePhaseFault_16ms,GFL,Recomputed,DC capacitor power balance (MW),1.36296912245371e-12,1e-07,1
+ThreePhaseFault_16ms,GFL,Recomputed,Battery SOC ampere-hour ledger,1.5405293143575e-15,1e-09,1
+ThreePhaseFault_16ms,GFL,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_16ms,GFL,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_16ms,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_16ms,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_16ms,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_16ms,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),16,20,1
+ThreePhaseFault_16ms,Droop,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_16ms,Droop,Recomputed,AC nodal active power balance (MW),7.18305623315096e-14,1e-08,1
+ThreePhaseFault_16ms,Droop,Recomputed,DC capacitor power balance (MW),1.42703902383801e-12,1e-07,1
+ThreePhaseFault_16ms,Droop,Recomputed,Battery SOC ampere-hour ledger,1.82568803824834e-15,1e-09,1
+ThreePhaseFault_16ms,Droop,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_16ms,Droop,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_16ms,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_16ms,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_16ms,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_16ms,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),16,20,1
+ThreePhaseFault_16ms,VSM,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_16ms,VSM,Recomputed,AC nodal active power balance (MW),5.98739807733395e-14,1e-08,1
+ThreePhaseFault_16ms,VSM,Recomputed,DC capacitor power balance (MW),1.30674925458152e-12,1e-07,1
+ThreePhaseFault_16ms,VSM,Recomputed,Battery SOC ampere-hour ledger,1.71622427640877e-16,1e-09,1
+ThreePhaseFault_16ms,VSM,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_16ms,VSM,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_16ms,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_16ms,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_16ms,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_16ms,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),16,20,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,AC nodal active power balance (MW),6.50521303491303e-14,1e-08,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,DC capacitor power balance (MW),1.26822222856759e-12,1e-07,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,Battery SOC ampere-hour ledger,9.20460539385881e-16,1e-09,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,GFL,Published_Eq19,LV sag duration beneath 0.70 pu (ms),16,20,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,AC nodal active power balance (MW),6.65613397732301e-14,1e-08,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,DC capacitor power balance (MW),1.35969457915053e-12,1e-07,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,Battery SOC ampere-hour ledger,1.69379484396548e-15,1e-09,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,Droop,Published_Eq19,LV sag duration beneath 0.70 pu (ms),16,20,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,AC nodal active power balance (MW),7.7412035115465e-14,1e-08,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,DC capacitor power balance (MW),1.48246181197464e-12,1e-07,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,Battery SOC ampere-hour ledger,3.12440638682368e-15,1e-09,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_16ms,VSM,Published_Eq19,LV sag duration beneath 0.70 pu (ms),16,20,1
+ThreePhaseFault_20ms,GFL,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_20ms,GFL,Recomputed,AC nodal active power balance (MW),7.61109925084824e-14,1e-08,1
+ThreePhaseFault_20ms,GFL,Recomputed,DC capacitor power balance (MW),1.19190263347946e-12,1e-07,1
+ThreePhaseFault_20ms,GFL,Recomputed,Battery SOC ampere-hour ledger,2.04499503268785e-15,1e-09,1
+ThreePhaseFault_20ms,GFL,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_20ms,GFL,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_20ms,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_20ms,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_20ms,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_20ms,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_20ms,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),20,20,1
+ThreePhaseFault_20ms,Droop,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_20ms,Droop,Recomputed,AC nodal active power balance (MW),7.59548673956445e-14,1e-08,1
+ThreePhaseFault_20ms,Droop,Recomputed,DC capacitor power balance (MW),1.36729795485735e-12,1e-07,1
+ThreePhaseFault_20ms,Droop,Recomputed,Battery SOC ampere-hour ledger,2.2540156590159e-15,1e-09,1
+ThreePhaseFault_20ms,Droop,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_20ms,Droop,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_20ms,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_20ms,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_20ms,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_20ms,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_20ms,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),20,20,1
+ThreePhaseFault_20ms,VSM,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_20ms,VSM,Recomputed,AC nodal active power balance (MW),5.98739807733395e-14,1e-08,1
+ThreePhaseFault_20ms,VSM,Recomputed,DC capacitor power balance (MW),1.36659946292639e-12,1e-07,1
+ThreePhaseFault_20ms,VSM,Recomputed,Battery SOC ampere-hour ledger,1.87673363178167e-15,1e-09,1
+ThreePhaseFault_20ms,VSM,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_20ms,VSM,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_20ms,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_20ms,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_20ms,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_20ms,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_20ms,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),20,20,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,AC nodal active power balance (MW),6.31526081429357e-14,1e-08,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,DC capacitor power balance (MW),1.302141628301e-12,1e-07,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,Battery SOC ampere-hour ledger,1.84302172048095e-15,1e-09,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_20ms,GFL,Published_Eq19,LV sag duration beneath 0.70 pu (ms),20,20,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,AC nodal active power balance (MW),6.78103406759334e-14,1e-08,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,DC capacitor power balance (MW),1.40832867145946e-12,1e-07,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,Battery SOC ampere-hour ledger,9.30353884209811e-16,1e-09,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_20ms,Droop,Published_Eq19,LV sag duration beneath 0.70 pu (ms),20,20,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,AC nodal active power balance (MW),7.7412035115465e-14,1e-08,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,DC capacitor power balance (MW),1.23140853247605e-12,1e-07,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,Battery SOC ampere-hour ledger,4.08462326462189e-15,1e-09,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_20ms,VSM,Published_Eq19,LV sag duration beneath 0.70 pu (ms),20,20,1
+ThreePhaseFault_24ms,GFL,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_24ms,GFL,Recomputed,AC nodal active power balance (MW),7.61109925084824e-14,1e-08,1
+ThreePhaseFault_24ms,GFL,Recomputed,DC capacitor power balance (MW),1.32594982460432e-12,1e-07,1
+ThreePhaseFault_24ms,GFL,Recomputed,Battery SOC ampere-hour ledger,8.68988041247132e-17,1e-09,1
+ThreePhaseFault_24ms,GFL,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_24ms,GFL,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_24ms,GFL,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_24ms,GFL,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_24ms,GFL,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_24ms,GFL,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_24ms,GFL,Recomputed,LV sag duration beneath 0.70 pu (ms),24,20,0
+ThreePhaseFault_24ms,Droop,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_24ms,Droop,Recomputed,AC nodal active power balance (MW),7.59548673956445e-14,1e-08,1
+ThreePhaseFault_24ms,Droop,Recomputed,DC capacitor power balance (MW),1.46421189128887e-12,1e-07,1
+ThreePhaseFault_24ms,Droop,Recomputed,Battery SOC ampere-hour ledger,4.0316193309145e-15,1e-09,1
+ThreePhaseFault_24ms,Droop,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_24ms,Droop,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_24ms,Droop,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_24ms,Droop,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_24ms,Droop,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_24ms,Droop,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_24ms,Droop,Recomputed,LV sag duration beneath 0.70 pu (ms),24,20,0
+ThreePhaseFault_24ms,VSM,Recomputed,Finite electrical channels,0,0,1
+ThreePhaseFault_24ms,VSM,Recomputed,AC nodal active power balance (MW),5.98739807733395e-14,1e-08,1
+ThreePhaseFault_24ms,VSM,Recomputed,DC capacitor power balance (MW),1.29311229102314e-12,1e-07,1
+ThreePhaseFault_24ms,VSM,Recomputed,Battery SOC ampere-hour ledger,2.68420675226741e-15,1e-09,1
+ThreePhaseFault_24ms,VSM,Recomputed,SOC below minimum,0,1e-10,1
+ThreePhaseFault_24ms,VSM,Recomputed,SOC above maximum,0,1e-10,1
+ThreePhaseFault_24ms,VSM,Recomputed,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_24ms,VSM,Recomputed,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_24ms,VSM,Recomputed,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_24ms,VSM,Recomputed,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_24ms,VSM,Recomputed,LV sag duration beneath 0.70 pu (ms),24,20,0
+ThreePhaseFault_24ms,GFL,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,AC nodal active power balance (MW),6.38551711507063e-14,1e-08,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,DC capacitor power balance (MW),1.22375055866542e-12,1e-07,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,Battery SOC ampere-hour ledger,3.51891367607327e-16,1e-09,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_24ms,GFL,Published_Eq19,LV sag duration beneath 0.70 pu (ms),24,20,0
+ThreePhaseFault_24ms,Droop,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,AC nodal active power balance (MW),6.04464395204118e-14,1e-08,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,DC capacitor power balance (MW),1.30901662487304e-12,1e-07,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,Battery SOC ampere-hour ledger,9.00877137645362e-16,1e-09,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,Current-reference excess (pu RMS),2.22044604925031e-16,1e-09,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_24ms,Droop,Published_Eq19,LV sag duration beneath 0.70 pu (ms),24,20,0
+ThreePhaseFault_24ms,VSM,Published_Eq19,Finite electrical channels,0,0,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,AC nodal active power balance (MW),7.7412035115465e-14,1e-08,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,DC capacitor power balance (MW),1.37535971589386e-12,1e-07,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,Battery SOC ampere-hour ledger,4.2832287738305e-15,1e-09,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,SOC below minimum,0,1e-10,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,SOC above maximum,0,1e-10,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,Current-reference excess (pu RMS),0,1e-09,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,Unblocked step following an RMS current trip,0,0,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,Unblocked step following a DC-link trip,0,0,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,Battery terminal power excess (MW),0,0.01,1
+ThreePhaseFault_24ms,VSM,Published_Eq19,LV sag duration beneath 0.70 pu (ms),24,20,0

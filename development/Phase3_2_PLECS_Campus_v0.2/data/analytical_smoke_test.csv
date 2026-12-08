@@ -1,0 +1,7 @@
+quantity,value,unit,method,status
+V_phase_peak,326.5986,V,source parameter,analytical reference
+V_phase_rms,230.940084786,V,Vpeak/sqrt(2),calculated not simulated
+I_phase_peak,2041.24125,A,Vpeak/R,calculated not simulated
+I_phase_rms,1443.375529913,A,Vrms/R,calculated not simulated
+P_single_phase,333333.267256,W,Vrms^2/R,calculated not simulated
+Q_single_phase,0,var,ideal resistive branch,calculated not simulated

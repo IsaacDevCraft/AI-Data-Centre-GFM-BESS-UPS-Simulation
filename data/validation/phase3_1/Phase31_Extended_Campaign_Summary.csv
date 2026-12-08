@@ -1,0 +1,2 @@
+Campaign,CompletedCases,RunnerChecks,PassedChecks,FailedChecks,TraceFiles,CampusLevelDisposition
+Extended UPS module sag campaign,15,360,360,0,15,Campus LV 0.70 pu/20 ms criterion remains NOT_EVALUATED: no campus bus is present.

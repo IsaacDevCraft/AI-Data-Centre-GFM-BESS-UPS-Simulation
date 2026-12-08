@@ -1,0 +1,65 @@
+Case,Check,Value,Limit,Passed
+50 us normal,PCC voltage vs exact dq solution pu,6.66133814775094e-16,2e-08,1
+50 us normal,Terminal active power vs exact dq solution MW,1.33226762955019e-15,2e-08,1
+50 us normal,Terminal reactive power vs exact dq solution MVAr,6.66133814775094e-16,2e-08,1
+50 us normal,Current magnitude vs exact dq solution pu,3.33066907387547e-16,2e-08,1
+50 us normal,Current components vs exact dq solution A,9.09494701772928e-13,0.0002,1
+50 us normal,DC-link vs ECM reference V,2.27373675443232e-13,2e-05,1
+50 us normal,SOC vs Coulomb-counting reference,0,5e-10,1
+50 us normal,Battery current vs ECM reference A,2.06910044653341e-11,0.002,1
+50 us normal,Bridge power vs exact dq solution MW,1.77635683940025e-15,2e-08,1
+50 us normal,Trip sequence vs functional reference,0,0,1
+50 us normal,AC inductor power identity W,1.43404577102046e-09,1e-05,1
+50 us normal,DC capacitor power identity W,5.07498043589294e-10,1e-05,1
+50 us normal,Measured current peak above phase trip pu,0,0,1
+50 us normal,Battery SOC outside range,0,0,1
+50 us normal,Reference current limit exercised,0,0,1
+50 us normal,Voltage modulation limit exercised,0,0,1
+50 us normal,No unexpected trip,0,0,1
+50 us normal,DC voltage low threshold excursion V,0,0,1
+50 us normal,DC voltage high threshold excursion V,0,0,1
+50 us normal,Charge power reaches negative request,0,0,1
+50 us normal,Discharge power reaches positive request,0,0,1
+25 us normal,PCC voltage vs exact dq solution pu,6.66133814775094e-16,2e-08,1
+25 us normal,Terminal active power vs exact dq solution MW,2.66453525910038e-15,2e-08,1
+25 us normal,Terminal reactive power vs exact dq solution MVAr,8.88178419700125e-16,2e-08,1
+25 us normal,Current magnitude vs exact dq solution pu,4.44089209850063e-16,2e-08,1
+25 us normal,Current components vs exact dq solution A,1.36424205265939e-12,0.0002,1
+25 us normal,DC-link vs ECM reference V,4.54747350886464e-13,2e-05,1
+25 us normal,SOC vs Coulomb-counting reference,0,5e-10,1
+25 us normal,Battery current vs ECM reference A,2.20552465179935e-11,0.002,1
+25 us normal,Bridge power vs exact dq solution MW,3.99680288865056e-15,2e-08,1
+25 us normal,Trip sequence vs functional reference,0,0,1
+25 us normal,AC inductor power identity W,1.27147359307855e-09,1e-05,1
+25 us normal,DC capacitor power identity W,4.98403096571565e-10,1e-05,1
+25 us normal,Measured current peak above phase trip pu,0,0,1
+25 us normal,Battery SOC outside range,0,0,1
+25 us normal,Reference current limit exercised,0,0,1
+25 us normal,Voltage modulation limit exercised,0,0,1
+25 us normal,No unexpected trip,0,0,1
+25 us normal,DC voltage low threshold excursion V,0,0,1
+25 us normal,DC voltage high threshold excursion V,0,0,1
+25 us normal,Charge power reaches negative request,0,0,1
+25 us normal,Discharge power reaches positive request,0,0,1
+50 us sensor-injected protection,PCC voltage vs exact dq solution pu,6.66133814775094e-16,2e-08,1
+50 us sensor-injected protection,Terminal active power vs exact dq solution MW,1.33226762955019e-15,2e-08,1
+50 us sensor-injected protection,Terminal reactive power vs exact dq solution MVAr,6.66133814775094e-16,2e-08,1
+50 us sensor-injected protection,Current magnitude vs exact dq solution pu,3.33066907387547e-16,2e-08,1
+50 us sensor-injected protection,Current components vs exact dq solution A,4.54747350886464e-13,0.0002,1
+50 us sensor-injected protection,DC-link vs ECM reference V,2.27373675443232e-13,2e-05,1
+50 us sensor-injected protection,SOC vs Coulomb-counting reference,0,5e-10,1
+50 us sensor-injected protection,Battery current vs ECM reference A,2.06910044653341e-11,0.002,1
+50 us sensor-injected protection,Bridge power vs exact dq solution MW,1.77635683940025e-15,2e-08,1
+50 us sensor-injected protection,Trip sequence vs functional reference,0,0,1
+50 us sensor-injected protection,AC inductor power identity W,1.43404577102046e-09,1e-05,1
+50 us sensor-injected protection,DC capacitor power identity W,5.07498043589294e-10,1e-05,1
+50 us sensor-injected protection,Measured current peak above phase trip pu,0,0,1
+50 us sensor-injected protection,Battery SOC outside range,0,0,1
+50 us sensor-injected protection,Reference current limit exercised,0,0,1
+50 us sensor-injected protection,Voltage modulation limit exercised,0,0,1
+50 us sensor-injected protection,Injected overcurrent event trip time s,5.55111512312578e-17,5.01e-05,1
+50 us sensor-injected protection,Trip remains latched,0,0,1
+50 us sensor-injected protection,Current at end of controlled shutdown pu,0.015939453704017,0.04,1
+Time-step refinement,Refinement current waveform pu,0.00927472088514417,0.12,1
+Time-step refinement,Refinement DC-link waveform V,0.393540953600223,8,1
+Time-step refinement,Refinement SOC waveform,3.42332014957591e-08,2e-05,1

@@ -1,0 +1,181 @@
+CaseID,Check,MeasuredValue,Limit,Verdict,ScopeNote
+EXT_015ms_20pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Battery discharge current <= 450 A,373.730203658618,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Battery discharge power <= 300 kW,258608.018406634,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_20pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_015ms_20pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_015ms_50pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Battery discharge current <= 450 A,373.728328540031,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Battery discharge power <= 300 kW,258608.034548234,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_50pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_015ms_50pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_015ms_70pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Battery discharge current <= 450 A,373.727072156363,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Battery discharge power <= 300 kW,258608.035815398,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_015ms_70pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_015ms_70pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_020ms_20pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Battery discharge current <= 450 A,373.730203658618,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Battery discharge power <= 300 kW,258608.018406634,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_20pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_020ms_20pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_020ms_50pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Battery discharge current <= 450 A,373.728328540031,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Battery discharge power <= 300 kW,258608.034548234,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_50pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_020ms_50pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_020ms_70pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Battery discharge current <= 450 A,373.727072156363,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Battery discharge power <= 300 kW,258608.035815398,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_020ms_70pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_020ms_70pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_024ms_20pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Battery discharge current <= 450 A,373.730203658618,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Battery discharge power <= 300 kW,258608.018406634,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_20pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_024ms_20pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_024ms_50pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Battery discharge current <= 450 A,373.728328540031,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Battery discharge power <= 300 kW,258608.034548234,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_50pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_024ms_50pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_024ms_70pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Battery discharge current <= 450 A,373.727072156363,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Battery discharge power <= 300 kW,258608.035815398,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_024ms_70pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_024ms_70pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_050ms_20pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Battery discharge current <= 450 A,373.758597964278,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Battery discharge power <= 300 kW,258611.845665702,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_20pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_050ms_20pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_050ms_50pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Battery discharge current <= 450 A,373.756893415152,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Battery discharge power <= 300 kW,258611.860649534,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_50pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_050ms_50pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_050ms_70pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Battery discharge current <= 450 A,373.755752460014,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Battery discharge power <= 300 kW,258611.861825685,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_050ms_70pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_050ms_70pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_100ms_20pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Battery discharge current <= 450 A,373.75899914427,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Battery discharge power <= 300 kW,258611.845665702,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_20pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_100ms_20pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_100ms_50pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Battery discharge current <= 450 A,373.757321914353,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Battery discharge power <= 300 kW,258611.860649534,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_50pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_100ms_50pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.
+EXT_100ms_70pct,Finite raw trace,1,1,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Module critical bus below 0.70 pu < 20 ms,0,20,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Battery discharge current <= 450 A,373.756200004564,450,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Battery charging current <= 60 A,35.677879714577,60,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Battery discharge power <= 300 kW,258611.861825685,300000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Battery charge power <= 25 kW,24999.9744040767,25000,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,DC-link remains in 560-880 V window,-122.468730614563,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,SOC remains in 0.20-0.90 range,-0.099995278409449,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Output phase current remains below protection threshold,513.98845582578,790.981062773735,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,No protection trip,0,0,PASS,UPS module output only; not a campus LV bus measurement
+EXT_100ms_70pct,Continuous AC inverter current saturation state,NaN,NaN,NOT_EVALUATED,No AC current saturation flag or continuous inverter current clamp is exposed; the measured phase current and hard trip are checked separately.
+EXT_100ms_70pct,Campus LV 0.70 pu / 20 ms screen,NaN,NaN,NOT_EVALUATED,No campus LV node exists in this module test; campus-level criterion cannot be evaluated.

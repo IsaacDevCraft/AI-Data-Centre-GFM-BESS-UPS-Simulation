@@ -1,0 +1,8 @@
+plecslib/ Demos
+plecslib/Circuit
+plecslib/Components
+plecslib/Extras
+plecslib/PlecsIcon
+plecslib/Probe
+plecslib/Scope
+plecslib/XY Plot

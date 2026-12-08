@@ -1,0 +1,541 @@
+Architecture,Scenario,Controller,Load_Set,Check,Value,Limit,Passed
+Online_UPS,LoadStepUp,GFL,Recomputed,BESS battery power within 50 MW,9.02403438204043,50,1
+Online_UPS,LoadStepUp,GFL,Recomputed,BESS current reference within 1.10 pu,0.15438153552497,1.1,1
+Online_UPS,LoadStepUp,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.154381536032944,1.35,1
+Online_UPS,LoadStepUp,GFL,Recomputed,UPS battery power within N-1 MW limit,4.16894010175567,44.55,1
+Online_UPS,LoadStepUp,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepUp,GFL,Recomputed,UPS inverter within N-1 MW limit,41.55,44.55,1
+Online_UPS,LoadStepUp,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepUp,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,LoadStepUp,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LoadStepUp,Droop,Recomputed,BESS battery power within 50 MW,13.841229178087,50,1
+Online_UPS,LoadStepUp,Droop,Recomputed,BESS current reference within 1.10 pu,0.235610023157268,1.1,1
+Online_UPS,LoadStepUp,Droop,Recomputed,BESS RMS current below 1.35 pu trip,0.236429798955437,1.35,1
+Online_UPS,LoadStepUp,Droop,Recomputed,UPS battery power within N-1 MW limit,3.71236067275191,44.55,1
+Online_UPS,LoadStepUp,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepUp,Droop,Recomputed,UPS inverter within N-1 MW limit,41.55,44.55,1
+Online_UPS,LoadStepUp,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepUp,Droop,Recomputed,UPS energy ledger balance per step,8.87981537479448e-16,1e-09,1
+Online_UPS,LoadStepUp,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LoadStepUp,VSM,Recomputed,BESS battery power within 50 MW,16.3333622634444,50,1
+Online_UPS,LoadStepUp,VSM,Recomputed,BESS current reference within 1.10 pu,0.278509492641639,1.1,1
+Online_UPS,LoadStepUp,VSM,Recomputed,BESS RMS current below 1.35 pu trip,0.279103872861707,1.35,1
+Online_UPS,LoadStepUp,VSM,Recomputed,UPS battery power within N-1 MW limit,3.7359334388721,44.55,1
+Online_UPS,LoadStepUp,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepUp,VSM,Recomputed,UPS inverter within N-1 MW limit,41.55,44.55,1
+Online_UPS,LoadStepUp,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepUp,VSM,Recomputed,UPS energy ledger balance per step,8.88155761568786e-16,1e-09,1
+Online_UPS,LoadStepUp,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,BESS battery power within 50 MW,16.3673055860225,50,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,0.279066779685873,1.1,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,0.279663976050777,1.35,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,3.78911888524032,44.55,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,41.55,44.55,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88100876480782e-16,1e-09,1
+Online_UPS,LoadStepUp,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LoadStepDown,GFL,Recomputed,BESS battery power within 50 MW,9.02605988507867,50,1
+Online_UPS,LoadStepDown,GFL,Recomputed,BESS current reference within 1.10 pu,0.153801555628812,1.1,1
+Online_UPS,LoadStepDown,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.153868093680866,1.35,1
+Online_UPS,LoadStepDown,GFL,Recomputed,UPS battery power within N-1 MW limit,2.6096181406342,44.55,1
+Online_UPS,LoadStepDown,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepDown,GFL,Recomputed,UPS inverter within N-1 MW limit,34.32,44.55,1
+Online_UPS,LoadStepDown,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepDown,GFL,Recomputed,UPS energy ledger balance per step,8.88145438354742e-16,1e-09,1
+Online_UPS,LoadStepDown,GFL,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,LoadStepDown,Droop,Recomputed,BESS battery power within 50 MW,12.5321939766806,50,1
+Online_UPS,LoadStepDown,Droop,Recomputed,BESS current reference within 1.10 pu,0.225447968458781,1.1,1
+Online_UPS,LoadStepDown,Droop,Recomputed,BESS RMS current below 1.35 pu trip,0.226317174272663,1.35,1
+Online_UPS,LoadStepDown,Droop,Recomputed,UPS battery power within N-1 MW limit,2.62646288057653,44.55,1
+Online_UPS,LoadStepDown,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepDown,Droop,Recomputed,UPS inverter within N-1 MW limit,34.32,44.55,1
+Online_UPS,LoadStepDown,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepDown,Droop,Recomputed,UPS energy ledger balance per step,8.88110948231921e-16,1e-09,1
+Online_UPS,LoadStepDown,Droop,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,LoadStepDown,VSM,Recomputed,BESS battery power within 50 MW,18.4125453518666,50,1
+Online_UPS,LoadStepDown,VSM,Recomputed,BESS current reference within 1.10 pu,0.324799816624789,1.1,1
+Online_UPS,LoadStepDown,VSM,Recomputed,BESS RMS current below 1.35 pu trip,0.325552172493409,1.35,1
+Online_UPS,LoadStepDown,VSM,Recomputed,UPS battery power within N-1 MW limit,2.62754755731866,44.55,1
+Online_UPS,LoadStepDown,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepDown,VSM,Recomputed,UPS inverter within N-1 MW limit,34.32,44.55,1
+Online_UPS,LoadStepDown,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepDown,VSM,Recomputed,UPS energy ledger balance per step,8.88125559550261e-16,1e-09,1
+Online_UPS,LoadStepDown,VSM,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,BESS battery power within 50 MW,33.1028191481017,50,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,0.551516513351901,1.1,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,0.552697736262177,1.35,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,2.61429263600986,44.55,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,34.32,44.55,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88161809913425e-16,1e-09,1
+Online_UPS,LoadStepDown,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,FrequencyDip,GFL,Recomputed,BESS battery power within 50 MW,9.02202093040422,50,1
+Online_UPS,FrequencyDip,GFL,Recomputed,BESS current reference within 1.10 pu,0.152673492925781,1.1,1
+Online_UPS,FrequencyDip,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.152673528577533,1.35,1
+Online_UPS,FrequencyDip,GFL,Recomputed,UPS battery power within N-1 MW limit,1.42003529685192,44.55,1
+Online_UPS,FrequencyDip,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,FrequencyDip,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,FrequencyDip,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,FrequencyDip,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,FrequencyDip,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,FrequencyDip,Droop,Recomputed,BESS battery power within 50 MW,49.7181981464691,50,1
+Online_UPS,FrequencyDip,Droop,Recomputed,BESS current reference within 1.10 pu,0.851207192663955,1.1,1
+Online_UPS,FrequencyDip,Droop,Recomputed,BESS RMS current below 1.35 pu trip,0.855030896294098,1.35,1
+Online_UPS,FrequencyDip,Droop,Recomputed,UPS battery power within N-1 MW limit,1.88010692690278,44.55,1
+Online_UPS,FrequencyDip,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,FrequencyDip,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,FrequencyDip,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,FrequencyDip,Droop,Recomputed,UPS energy ledger balance per step,8.88160036438192e-16,1e-09,1
+Online_UPS,FrequencyDip,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,FrequencyDip,VSM,Recomputed,BESS battery power within 50 MW,49.9999993167738,50,1
+Online_UPS,FrequencyDip,VSM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,FrequencyDip,VSM,Recomputed,BESS RMS current below 1.35 pu trip,1.10444586790714,1.35,1
+Online_UPS,FrequencyDip,VSM,Recomputed,UPS battery power within N-1 MW limit,4.26043555786396,44.55,1
+Online_UPS,FrequencyDip,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,FrequencyDip,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,FrequencyDip,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,FrequencyDip,VSM,Recomputed,UPS energy ledger balance per step,8.88143956047084e-16,1e-09,1
+Online_UPS,FrequencyDip,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,BESS battery power within 50 MW,49.8215947650891,50,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,0.823084619932388,1.1,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,0.82931641914908,1.35,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,1.41545080727009,44.55,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88145186891835e-16,1e-09,1
+Online_UPS,FrequencyDip,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,VoltageSag,GFL,Recomputed,BESS battery power within 50 MW,11.5821881127242,50,1
+Online_UPS,VoltageSag,GFL,Recomputed,BESS current reference within 1.10 pu,0.821687696699867,1.1,1
+Online_UPS,VoltageSag,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.62643573083508,1.35,1
+Online_UPS,VoltageSag,GFL,Recomputed,UPS battery power within N-1 MW limit,16.6029537575764,44.55,1
+Online_UPS,VoltageSag,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,VoltageSag,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,VoltageSag,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,VoltageSag,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,VoltageSag,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,VoltageSag,Droop,Recomputed,BESS battery power within 50 MW,26.6949800387427,50,1
+Online_UPS,VoltageSag,Droop,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,VoltageSag,Droop,Recomputed,BESS RMS current below 1.35 pu trip,1.11398015816778,1.35,1
+Online_UPS,VoltageSag,Droop,Recomputed,UPS battery power within N-1 MW limit,16.6038907441224,44.55,1
+Online_UPS,VoltageSag,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,VoltageSag,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,VoltageSag,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,VoltageSag,Droop,Recomputed,UPS energy ledger balance per step,8.88012268893565e-16,1e-09,1
+Online_UPS,VoltageSag,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,VoltageSag,VSM,Recomputed,BESS battery power within 50 MW,23.3563858595092,50,1
+Online_UPS,VoltageSag,VSM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,VoltageSag,VSM,Recomputed,BESS RMS current below 1.35 pu trip,1.11388479048281,1.35,1
+Online_UPS,VoltageSag,VSM,Recomputed,UPS battery power within N-1 MW limit,16.6036495175951,44.55,1
+Online_UPS,VoltageSag,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,VoltageSag,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,VoltageSag,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,VoltageSag,VSM,Recomputed,UPS energy ledger balance per step,8.8802660227922e-16,1e-09,1
+Online_UPS,VoltageSag,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,BESS battery power within 50 MW,20.0317304312434,50,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,1.11061096670525,1.35,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,16.6030311111567,44.55,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88169353800612e-16,1e-09,1
+Online_UPS,VoltageSag,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,BESS battery power within 50 MW,14.6096464605898,50,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,BESS current reference within 1.10 pu,0.763521317990537,1.1,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.640487046054412,1.35,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,UPS battery power within N-1 MW limit,16.1220930484162,44.55,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,ThreePhaseFault,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,BESS battery power within 50 MW,38.9828684950039,50,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,BESS RMS current below 1.35 pu trip,1.11473655960499,1.35,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,UPS battery power within N-1 MW limit,16.1227057152481,44.55,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,UPS energy ledger balance per step,8.88125559550261e-16,1e-09,1
+Online_UPS,ThreePhaseFault,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,BESS battery power within 50 MW,39.1139747247469,50,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,BESS RMS current below 1.35 pu trip,1.114770151484,1.35,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,UPS battery power within N-1 MW limit,16.1225410805564,44.55,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,UPS energy ledger balance per step,8.881482176816e-16,1e-09,1
+Online_UPS,ThreePhaseFault,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,BESS battery power within 50 MW,41.0563668492552,50,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,1.11411150984984,1.35,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,16.1221403738683,44.55,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88158779123661e-16,1e-09,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,BESS battery power within 50 MW,14.6120439478952,50,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,BESS current reference within 1.10 pu,0.766823139861176,1.1,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,BESS RMS current below 1.35 pu trip,0.643366810043192,1.35,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,UPS battery power within N-1 MW limit,16.1530757246669,44.55,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,UPS energy ledger balance per step,8.88141414948242e-16,1e-09,1
+Online_UPS,ThreePhaseFault,GFL,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,BESS battery power within 50 MW,39.4968614568871,50,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,BESS RMS current below 1.35 pu trip,1.11500192156961,1.35,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,UPS battery power within N-1 MW limit,16.2698962566173,44.55,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,UPS energy ledger balance per step,8.88169340565722e-16,1e-09,1
+Online_UPS,ThreePhaseFault,Droop,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,BESS battery power within 50 MW,38.0787397305764,50,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,BESS RMS current below 1.35 pu trip,1.11480945677317,1.35,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,UPS battery power within N-1 MW limit,16.2409298857463,44.55,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,UPS energy ledger balance per step,8.88117737730388e-16,1e-09,1
+Online_UPS,ThreePhaseFault,VSM,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,BESS battery power within 50 MW,49.9073376531739,50,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,BESS RMS current below 1.35 pu trip,1.10904774779865,1.35,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,UPS battery power within N-1 MW limit,16.1604948054949,44.55,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,UPS energy ledger balance per step,8.88066386357961e-16,1e-09,1
+Online_UPS,ThreePhaseFault,EnhancedGFM,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,GFL,Recomputed,BESS battery power within 50 MW,11.231060014765,50,1
+Online_UPS,LineToLineFault,GFL,Recomputed,BESS current reference within 1.10 pu,0.580661515065808,1.1,1
+Online_UPS,LineToLineFault,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.496999770491525,1.35,1
+Online_UPS,LineToLineFault,GFL,Recomputed,UPS battery power within N-1 MW limit,11.860972826911,44.55,1
+Online_UPS,LineToLineFault,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,LineToLineFault,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,Droop,Recomputed,BESS battery power within 50 MW,34.6051637224752,50,1
+Online_UPS,LineToLineFault,Droop,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,LineToLineFault,Droop,Recomputed,BESS RMS current below 1.35 pu trip,1.14978033984501,1.35,1
+Online_UPS,LineToLineFault,Droop,Recomputed,UPS battery power within N-1 MW limit,11.8618463702606,44.55,1
+Online_UPS,LineToLineFault,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,Droop,Recomputed,UPS energy ledger balance per step,8.88094086982314e-16,1e-09,1
+Online_UPS,LineToLineFault,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,VSM,Recomputed,BESS battery power within 50 MW,33.4161699803691,50,1
+Online_UPS,LineToLineFault,VSM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,LineToLineFault,VSM,Recomputed,BESS RMS current below 1.35 pu trip,1.13963328851506,1.35,1
+Online_UPS,LineToLineFault,VSM,Recomputed,UPS battery power within N-1 MW limit,11.8616116348037,44.55,1
+Online_UPS,LineToLineFault,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,VSM,Recomputed,UPS energy ledger balance per step,8.88158540895644e-16,1e-09,1
+Online_UPS,LineToLineFault,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,BESS battery power within 50 MW,36.0917953555238,50,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,1.09675530725664,1.35,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,11.8610402997026,44.55,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88100876480782e-16,1e-09,1
+Online_UPS,LineToLineFault,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,BESS battery power within 50 MW,11.2293875016406,50,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,BESS current reference within 1.10 pu,0.58183176619576,1.1,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,BESS RMS current below 1.35 pu trip,0.498074983088714,1.35,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,UPS battery power within N-1 MW limit,11.8872975505805,44.55,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,UPS energy ledger balance per step,8.88141414948242e-16,1e-09,1
+Online_UPS,LineToLineFault,GFL,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,BESS battery power within 50 MW,33.3449528190222,50,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,BESS RMS current below 1.35 pu trip,1.14128021309236,1.35,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,UPS battery power within N-1 MW limit,12.0540691506966,44.55,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,UPS energy ledger balance per step,8.881774138485e-16,1e-09,1
+Online_UPS,LineToLineFault,Droop,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,BESS battery power within 50 MW,31.0418601330634,50,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,BESS RMS current below 1.35 pu trip,1.13376274831908,1.35,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,UPS battery power within N-1 MW limit,12.0127173420307,44.55,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,UPS energy ledger balance per step,8.88161558450519e-16,1e-09,1
+Online_UPS,LineToLineFault,VSM,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,BESS battery power within 50 MW,49.8596680403143,50,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,BESS current reference within 1.10 pu,1.07333991341519,1.1,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,BESS RMS current below 1.35 pu trip,1.07765798400376,1.35,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,UPS battery power within N-1 MW limit,11.8978879350277,44.55,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,UPS energy ledger balance per step,8.88166839171549e-16,1e-09,1
+Online_UPS,LineToLineFault,EnhancedGFM,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,IslandReclose,GFL,Recomputed,BESS battery power within 50 MW,9.07780522499718,50,1
+Online_UPS,IslandReclose,GFL,Recomputed,BESS current reference within 1.10 pu,0.153746544085762,1.1,1
+Online_UPS,IslandReclose,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.155021035032127,1.35,1
+Online_UPS,IslandReclose,GFL,Recomputed,UPS battery power within N-1 MW limit,36.0456852791878,44.55,1
+Online_UPS,IslandReclose,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,GFL,Recomputed,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,IslandReclose,GFL,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,Droop,Recomputed,BESS battery power within 50 MW,49.583041732531,50,1
+Online_UPS,IslandReclose,Droop,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,IslandReclose,Droop,Recomputed,BESS RMS current below 1.35 pu trip,0.830377330719035,1.35,1
+Online_UPS,IslandReclose,Droop,Recomputed,UPS battery power within N-1 MW limit,24.3003850841449,44.55,1
+Online_UPS,IslandReclose,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,Droop,Recomputed,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,Droop,Recomputed,UPS energy ledger balance per step,8.88075716955271e-16,1e-09,1
+Online_UPS,IslandReclose,Droop,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,VSM,Recomputed,BESS battery power within 50 MW,49.5817056331031,50,1
+Online_UPS,IslandReclose,VSM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,IslandReclose,VSM,Recomputed,BESS RMS current below 1.35 pu trip,0.837883853111617,1.35,1
+Online_UPS,IslandReclose,VSM,Recomputed,UPS battery power within N-1 MW limit,24.309221664902,44.55,1
+Online_UPS,IslandReclose,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,VSM,Recomputed,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,VSM,Recomputed,UPS energy ledger balance per step,8.8802660227922e-16,1e-09,1
+Online_UPS,IslandReclose,VSM,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,BESS battery power within 50 MW,49.5817135428254,50,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,0.829367563134919,1.35,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,24.3042969168463,44.55,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88177943244092e-16,1e-09,1
+Online_UPS,IslandReclose,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,BESS battery power within 50 MW,9.09925249059387,50,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,BESS current reference within 1.10 pu,0.153852152075396,1.1,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,BESS RMS current below 1.35 pu trip,0.154799691781167,1.35,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,UPS battery power within N-1 MW limit,36.0456852791878,44.55,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,UPS energy ledger balance per step,8.88141414948242e-16,1e-09,1
+Online_UPS,IslandReclose,GFL,Published_Eq19,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,BESS battery power within 50 MW,47.3640994652052,50,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,BESS RMS current below 1.35 pu trip,0.814342557687228,1.35,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,UPS battery power within N-1 MW limit,24.5327095756117,44.55,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,UPS energy ledger balance per step,8.88169340565722e-16,1e-09,1
+Online_UPS,IslandReclose,Droop,Published_Eq19,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,BESS battery power within 50 MW,47.3169074019596,50,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,BESS RMS current below 1.35 pu trip,0.813508690622416,1.35,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,UPS battery power within N-1 MW limit,25.5523617169364,44.55,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,UPS energy ledger balance per step,8.88049035417432e-16,1e-09,1
+Online_UPS,IslandReclose,VSM,Published_Eq19,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,BESS battery power within 50 MW,47.3168302612979,50,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,BESS RMS current below 1.35 pu trip,0.813507327392005,1.35,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,UPS battery power within N-1 MW limit,25.1409526764768,44.55,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,UPS inverter within N-1 MW limit,35.505,44.55,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,UPS energy ledger balance per step,8.88170372887126e-16,1e-09,1
+Online_UPS,IslandReclose,EnhancedGFM,Published_Eq19,UPS critical load not shed while within reserve,3.5527136788005e-15,0.01,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,BESS battery power within 50 MW,44.5723603029568,50,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,BESS RMS current below 1.35 pu trip,1.11013779008423,1.35,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,UPS battery power within N-1 MW limit,20.9333456873214,44.55,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,UPS energy ledger balance per step,8.88177678546296e-16,1e-09,1
+Online_UPS,CurrentSaturation,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,BESS battery power within 50 MW,49.4658472851221,50,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,BESS current reference within 1.10 pu,1.09855586017288,1.1,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,BESS RMS current below 1.35 pu trip,1.09947468727794,1.35,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,UPS battery power within N-1 MW limit,21.1372066367353,44.55,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,UPS energy ledger balance per step,8.88116215718061e-16,1e-09,1
+Online_UPS,CurrentSaturation,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,BESS battery power within 50 MW,49.7208609617956,50,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,BESS current reference within 1.10 pu,0.960338916236225,1.1,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,BESS RMS current below 1.35 pu trip,0.960896689375839,1.35,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,UPS battery power within N-1 MW limit,21.1377879099216,44.55,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,UPS energy ledger balance per step,8.88173655139797e-16,1e-09,1
+Online_UPS,CurrentSaturation,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,BESS battery power within 50 MW,50,50,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,1.33605679978126,1.35,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,22.0656260664025,44.55,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.87957608798688e-16,1e-09,1
+Online_UPS,CurrentSaturation,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LowSOC,GFL,Recomputed,BESS battery power within 50 MW,9.02201478169635,50,1
+Online_UPS,LowSOC,GFL,Recomputed,BESS current reference within 1.10 pu,0.152657849651683,1.1,1
+Online_UPS,LowSOC,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.15266702719236,1.35,1
+Online_UPS,LowSOC,GFL,Recomputed,UPS battery power within N-1 MW limit,1.52162396146378,44.55,1
+Online_UPS,LowSOC,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LowSOC,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LowSOC,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LowSOC,GFL,Recomputed,UPS energy ledger balance per step,8.88079978589787e-16,1e-09,1
+Online_UPS,LowSOC,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LowSOC,Droop,Recomputed,BESS battery power within 50 MW,9.04149959488511,50,1
+Online_UPS,LowSOC,Droop,Recomputed,BESS current reference within 1.10 pu,0.152989359260078,1.1,1
+Online_UPS,LowSOC,Droop,Recomputed,BESS RMS current below 1.35 pu trip,0.152993871556516,1.35,1
+Online_UPS,LowSOC,Droop,Recomputed,UPS battery power within N-1 MW limit,1.42129374188509,44.55,1
+Online_UPS,LowSOC,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LowSOC,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LowSOC,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LowSOC,Droop,Recomputed,UPS energy ledger balance per step,8.88095079599049e-16,1e-09,1
+Online_UPS,LowSOC,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LowSOC,VSM,Recomputed,BESS battery power within 50 MW,9.07250596015938,50,1
+Online_UPS,LowSOC,VSM,Recomputed,BESS current reference within 1.10 pu,0.153513563524002,1.1,1
+Online_UPS,LowSOC,VSM,Recomputed,BESS RMS current below 1.35 pu trip,0.153517538144179,1.35,1
+Online_UPS,LowSOC,VSM,Recomputed,UPS battery power within N-1 MW limit,1.45241982455835,44.55,1
+Online_UPS,LowSOC,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LowSOC,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LowSOC,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LowSOC,VSM,Recomputed,UPS energy ledger balance per step,8.88126049241183e-16,1e-09,1
+Online_UPS,LowSOC,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,BESS battery power within 50 MW,9.07152120109648,50,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,0.153488861268705,1.1,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,0.153492657622887,1.35,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,1.47077420277425,44.55,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88150719075772e-16,1e-09,1
+Online_UPS,LowSOC,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,HighSOC,GFL,Recomputed,BESS battery power within 50 MW,19.6347442783069,50,1
+Online_UPS,HighSOC,GFL,Recomputed,BESS current reference within 1.10 pu,0.333589018999901,1.1,1
+Online_UPS,HighSOC,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.338156748762322,1.35,1
+Online_UPS,HighSOC,GFL,Recomputed,UPS battery power within N-1 MW limit,1.80903046570958,44.55,1
+Online_UPS,HighSOC,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,HighSOC,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,HighSOC,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,HighSOC,GFL,Recomputed,UPS energy ledger balance per step,8.88122780223402e-16,1e-09,1
+Online_UPS,HighSOC,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,HighSOC,Droop,Recomputed,BESS battery power within 50 MW,19.0833519799992,50,1
+Online_UPS,HighSOC,Droop,Recomputed,BESS current reference within 1.10 pu,0.338661582021274,1.1,1
+Online_UPS,HighSOC,Droop,Recomputed,BESS RMS current below 1.35 pu trip,0.340238535346139,1.35,1
+Online_UPS,HighSOC,Droop,Recomputed,UPS battery power within N-1 MW limit,1.52748129387697,44.55,1
+Online_UPS,HighSOC,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,HighSOC,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,HighSOC,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,HighSOC,Droop,Recomputed,UPS energy ledger balance per step,8.8814619274346e-16,1e-09,1
+Online_UPS,HighSOC,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,HighSOC,VSM,Recomputed,BESS battery power within 50 MW,18.5154174543224,50,1
+Online_UPS,HighSOC,VSM,Recomputed,BESS current reference within 1.10 pu,0.32425366127468,1.1,1
+Online_UPS,HighSOC,VSM,Recomputed,BESS RMS current below 1.35 pu trip,0.326628175752714,1.35,1
+Online_UPS,HighSOC,VSM,Recomputed,UPS battery power within N-1 MW limit,1.52770642897298,44.55,1
+Online_UPS,HighSOC,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,HighSOC,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,HighSOC,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,HighSOC,VSM,Recomputed,UPS energy ledger balance per step,8.88066386357961e-16,1e-09,1
+Online_UPS,HighSOC,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,BESS battery power within 50 MW,18.5223352406692,50,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,0.3241165788344,1.1,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,0.326529364756534,1.35,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,1.55070926693029,44.55,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88118253891091e-16,1e-09,1
+Online_UPS,HighSOC,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,BESS battery power within 50 MW,14.6096464605898,50,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,BESS current reference within 1.10 pu,0.763521317990537,1.1,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,BESS RMS current below 1.35 pu trip,0.640487046054412,1.35,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,UPS battery power within N-1 MW limit,16.1220930484162,44.55,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,UPS energy ledger balance per step,8.88069668610632e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,BESS battery power within 50 MW,38.9828684950039,50,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,BESS RMS current below 1.35 pu trip,1.11473655960499,1.35,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,UPS battery power within N-1 MW limit,16.1227057152481,44.55,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,UPS energy ledger balance per step,8.87724012993703e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,BESS battery power within 50 MW,39.1139747247469,50,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,BESS RMS current below 1.35 pu trip,1.114770151484,1.35,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,UPS battery power within N-1 MW limit,16.1225410805564,44.55,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,UPS energy ledger balance per step,8.88150467612866e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,BESS battery power within 50 MW,39.0359263653822,50,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,BESS RMS current below 1.35 pu trip,1.11411150984984,1.35,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,UPS battery power within N-1 MW limit,16.1221403738683,44.55,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,UPS energy ledger balance per step,8.88100876480782e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Recomputed,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,BESS battery power within 50 MW,14.6120439478952,50,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,BESS current reference within 1.10 pu,0.766823139861176,1.1,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,BESS RMS current below 1.35 pu trip,0.643366810043192,1.35,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,UPS battery power within N-1 MW limit,16.1530757246669,44.55,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,UPS energy ledger balance per step,8.88141414948242e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,GFL,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,BESS battery power within 50 MW,39.4968614568871,50,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,BESS RMS current below 1.35 pu trip,1.11500192156961,1.35,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,UPS battery power within N-1 MW limit,16.2698962566173,44.55,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,UPS energy ledger balance per step,8.88169340565722e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,Droop,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,BESS battery power within 50 MW,38.0787397305764,50,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,BESS current reference within 1.10 pu,1.1,1.1,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,BESS RMS current below 1.35 pu trip,1.11480945677317,1.35,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,UPS battery power within N-1 MW limit,16.2409298857463,44.55,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,UPS energy ledger balance per step,8.88082996144661e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,VSM,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,BESS battery power within 50 MW,40.3412450035471,50,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,BESS current reference within 1.10 pu,1.06147209385527,1.1,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,BESS RMS current below 1.35 pu trip,1.0687397138678,1.35,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,UPS battery power within N-1 MW limit,16.1604948054949,44.55,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,UPS SOC within limits,0,0,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,UPS inverter within N-1 MW limit,25.74,44.55,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,UPS DC power balance,0,1e-06,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,UPS energy ledger balance per step,8.88088541563488e-16,1e-09,1
+Online_UPS,ThreePhaseFault_24ms,EnhancedGFM,Published_Eq19,UPS critical load not shed while within reserve,0,0.01,1

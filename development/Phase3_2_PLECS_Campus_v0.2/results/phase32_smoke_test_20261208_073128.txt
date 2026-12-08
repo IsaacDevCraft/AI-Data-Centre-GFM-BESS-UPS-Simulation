@@ -1,0 +1,8 @@
+Phase 3.2 PLECS Blockset smoke-test run
+Model: models/Phase32_Campus_PLECS_Prototype.slx
+Stop time: 0.06 s
+Started UTC: 08-Dec-2026 06:31:27
+Finished UTC: 08-Dec-2026 06:31:28
+MATLAB release: 2024b
+MAT checkpoint: results/phase32_smoke_test_20261208_073128.mat
+Wrapper execution checkpoint only. The current model has no logged PLECS output channels; inspect the native PLECS Scope for the qualitative circuit waveform.

@@ -1,0 +1,14 @@
+id,requirement,status,observed_result,scope_or_limitation
+P32-01,Embedded PLECS circuit opens and runs,PASS_smoke_test,Corrected one-branch schematic displayed current waveform,Not a campus network
+P32-02,Ammeter signal reaches native PLECS Scope,PASS_smoke_test,Corrected measurement-port connection displayed waveform,Numeric Scope export not captured
+P32-03,Simulink wrapper simulation,PASS_smoke_test,0.06 s; reached StopTime, 0 execution errors/0 warnings; 631 points; 18 positive dt below 1e-12 s; minimum 1.39e-17 s,tout only; native PLECS Scope not numerically exported
+P32-04,Initial measurement wiring,FAIL_retained,Scope signal attached to electrical node; terminal diagnostic and unused ammeter,Corrected later; original failure retained
+P32-05,Analytical RMS/peak branch check,PASS_analytical,Values in analytical_smoke_test.csv,Not a numerical simulation check
+P32-06,Balanced three-phase feeder,NOT_IMPLEMENTED,,Only one phase-to-neutral load branch
+P32-07,Transformer and distribution impedance,NOT_IMPLEMENTED,,No campus equipment topology
+P32-08,BESS battery and DC link,NOT_IMPLEMENTED,,No battery or converter
+P32-09,UPS and critical IT loads,NOT_IMPLEMENTED,,No integrated UPS/campus path
+P32-10,GFM control and islanding,NOT_IMPLEMENTED,,No control or breaker model
+P32-11,Fault ride-through and 0.70 pu/20 ms criterion,NOT_TESTED,,No valid campus measurement point
+P32-12,Energy balance and converter protections,NOT_APPLICABLE,,No DC link, battery or converter
+P32-13,MATLAB/Simulink-PLECS waveform agreement,NOT_TESTED,,No numeric output export from PLECS Scope

@@ -1,0 +1,25 @@
+Evidence,Case,Check,Value,Limit,Source_CSV
+MATLAB campus physical and performance checks,VoltageSag GFL Recomputed,LV sag duration beneath 0.70 pu (ms),130,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,VoltageSag Droop Recomputed,LV sag duration beneath 0.70 pu (ms),104.75,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,VoltageSag VSM Recomputed,LV sag duration beneath 0.70 pu (ms),104.5,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault GFL Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault Droop Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault VSM Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault GFL Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault Droop Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault VSM Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,LineToLineFault GFL Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,LineToLineFault Droop Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,LineToLineFault VSM Recomputed,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,LineToLineFault GFL Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,LineToLineFault Droop Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,LineToLineFault VSM Published_Eq19,LV sag duration beneath 0.70 pu (ms),100,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,IslandReclose Droop Published_Eq19,Supervised reconnection missing,1,0,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,IslandReclose VSM Published_Eq19,Supervised reconnection missing,1,0,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,CurrentSaturation GFL Recomputed,LV sag duration beneath 0.70 pu (ms),162.5,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault_24ms GFL Recomputed,LV sag duration beneath 0.70 pu (ms),24,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault_24ms Droop Recomputed,LV sag duration beneath 0.70 pu (ms),24,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault_24ms VSM Recomputed,LV sag duration beneath 0.70 pu (ms),24,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault_24ms GFL Published_Eq19,LV sag duration beneath 0.70 pu (ms),24,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault_24ms Droop Published_Eq19,LV sag duration beneath 0.70 pu (ms),24,20,Phase2_Averaged_Checks.csv
+MATLAB campus physical and performance checks,ThreePhaseFault_24ms VSM Published_Eq19,LV sag duration beneath 0.70 pu (ms),24,20,Phase2_Averaged_Checks.csv

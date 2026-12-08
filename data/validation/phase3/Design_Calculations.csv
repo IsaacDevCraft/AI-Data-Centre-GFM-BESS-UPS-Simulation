@@ -1,0 +1,23 @@
+Quantity,Value,Unit
+"Original reactor at 60 Hz / 34.5 kV on 100 MVA",0.237549539023803,pu
+"Same reactor at 50 Hz on original bases",0.197957949186502,pu
+"Same physical reactor on new campus bases",0.353429173528852,pu
+"50 Hz reactor for original ohms",9,mH
+"50 Hz reactor for original pu on new bases",5.04095778197857,mH
+"Illustrative original shunt capacitor",20,µF
+"Same physical capacitor X on original base at 50 Hz",13.3715558153241,pu
+"Capacitor yielding original X pu on new bases",42.849,µF
+"New module coupling filter X",0.175795043460173,pu
+"50 Hz cycle",20,ms
+"Three-phase bridge required rated-pf line RMS command",706.671374434752,V RMS
+"Linear min-max PWM line RMS at nominal DC",883.883476483184,V RMS
+"Linear min-max PWM line RMS at DC-low threshold",707.106781186547,V RMS
+"Worst-case local triangular coupling ripple",600.961538461539,A pp
+"Cdc energy at nominal voltage",46.875,kJ
+"Cdc drop from 1 ms rated mismatch",42.38527115088,V
+"Ideal 80% to 20% reserve at rated AC P",1.176,h
+"Nominal DC module R0 loss at rated power, first-order",62.5,kW
+"Module current proportional gain",0.136949761241668,V/A
+"Module current integral gain",2.87342630467937,V/(A s)
+"Parallel utility transformer X on PCS base",0.0476190476190476,pu
+"Total utility interface nominal SCR X on PCS base",0.0995037190209989,pu

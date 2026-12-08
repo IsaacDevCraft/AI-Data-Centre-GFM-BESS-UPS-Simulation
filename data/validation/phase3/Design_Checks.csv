@@ -1,0 +1,11 @@
+Check,Residual,Limit,Passed
+Nominal frequency centre is 50 Hz,0,1e-10,1
+Recomputed active power matches 50 MW,0,1e-10,1
+Recomputed lagging power factor matches 0.98,0,1e-10,1
+Phase 1 printed impedance discrepancy preserved,0,1e-10,1
+Fixed per-unit reactor transposition round trip,0,1e-10,1
+Fixed per-unit capacitor transposition round trip,0,1e-10,1
+Rated-pf command within nominal DC modulation capability,0,1e-10,1
+Current trip is above 1.10 pu phase reference plus half nominal ripple,0,1e-10,1
+Two utility transformers fit within the nominal SCR leakage budget,0,1e-10,1
+One cycle at 50 Hz leaves zero margin to a 20 ms sag benchmark,0,1e-10,1

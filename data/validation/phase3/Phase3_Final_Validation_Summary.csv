@@ -1,0 +1,7 @@
+"Test_Group","Rows","Passed","Failed","Artifact","Notes"
+"Preserved Phase 2 averaged campus checks","792","768","24","14_Results/Phase2_Averaged_Checks.csv","Retained baseline; no thresholds changed; SHA256 4C2D7031B7A734BDC0C2A15710E56E147DE766096B39A887FD1D642317ECFB26"
+"Phase 3 UPS/control checks","540","540","0","08_Phase3_Results/Phase3_UPS_Enhanced_Checks.csv","Averaged model; not a replacement for Phase 2 voltage screen"
+"Native Simulink UPS trace agreement","4","4","0","08_Phase3_Results/Phase3_Native_Simulink_UPS_Audit.csv","Maximum absolute difference tolerance 1e-8"
+"Black-start supervisory checks","8","8","0","08_Phase3_Results/Phase3_BlackStart_Checks.csv","Averaged-model envelope; not site or hardware validation"
+"Island topology/time-step replays","16","","","08_Phase3_Results/Phase3_Island_Topology_Correction.csv; Phase3_Island_Topology_Convergence.csv","Eight controller/load combinations at 250 and 125 microseconds; published-load Droop remains safely inhibited"
+"Main architecture comparison campaign","105","","","08_Phase3_Results/Phase3_Original_Architecture_Metrics.csv; Phase3_UPS_Enhanced_Metrics.csv","45 original architecture + 60 online UPS architecture runs; campaign execution count, not a binary pass count"

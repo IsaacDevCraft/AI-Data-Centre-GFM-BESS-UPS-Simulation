@@ -1,0 +1,33 @@
+Parameter,Value,Unit,Classification,Source_or_Derivation,Limit_or_Caveat
+UPS topology,Online double conversion VFI,architecture,Manufacturer-document-supported selection,Legrand UPS Technical Guide section 3.3,Reduced-order averaged campus model; no switching bypass model
+UPS nominal capacity,48,MVA,Engineering assumption,16 x 3 MVA modular aggregate,No vendor product selected
+UPS N-1 capacity,45,MVA,Calculated,48 MVA less one 3 MVA module,One module unavailable; not a vendor guarantee
+UPS N-1 active power,44.55,MW,Calculated,45 MVA x assumed 0.99 pu rated PF,Load current and power-factor limits represented by envelope
+UPS battery energy,11,MWh,Engineering design assumption,10 min at 41.55 MW; SOC 0.90 to 0.20; eta discharge 0.98; inverter eta 0.985,Fresh-battery basis; no aging or temperature derating
+UPS battery power,44.55,MW,Calculated,Equal to N-1 active power capability,Independent of Phase 2 50 MW BESS
+UPS initial SOC,0.90,pu,Engineering assumption,Phase 3 initial state,Separate from the campus BESS SOC
+UPS SOC minimum and maximum,0.20 / 0.90,pu,Engineering assumption,Study guard values,No chemistry-specific cell model
+UPS rectifier efficiency,0.985,pu,Engineering assumption,Aggregate AC/DC conversion,Replace with vendor efficiency map when selected
+UPS inverter efficiency,0.985,pu,Engineering assumption,Aggregate DC/AC conversion,Replace with vendor efficiency map when selected
+UPS battery discharge efficiency,0.98,pu,Inherited model hypothesis,Phase 2 battery assumption,Not a sourced battery warranty value
+UPS battery charge efficiency,0.98,pu,Inherited model hypothesis,Phase 2 battery assumption,Not a sourced battery warranty value
+UPS rectifier reconnection ramp,0.20,s,Engineering assumption,Soft-start after synchronized reclosure,Requires vendor/input-filter validation
+Essential share of UPS critical load,0.10,pu,Engineering assumption,Control/network essential load split,Synthetic load classification
+GPU share of UPS critical load,0.90,pu,Engineering assumption,Interruptible AI compute share,Synthetic GPU load; not measured
+UPS output service envelope,1 pu when essential load is supplied,pu,Reduced-order model,Online inverter topology and available power,Not an EMT output-voltage transient or THD result
+Adaptive virtual impedance threshold,0.80 x Imax,pu,Engineering assumption,Phase 3 GFM sensitivity parameter,Stability study required for other grids
+Adaptive virtual impedance maximum,0.08 + j0.18,pu,Engineering assumption,On existing 60 MVA base,No semiconductor or transformer values changed
+Adaptive virtual impedance filter time,0.010,s,Engineering assumption,First-order smoothing,Not vendor/controller tuning data
+Enhanced reactive priority voltage,0.95,pu,Engineering assumption,Enhanced-GFM activation threshold,Not a grid-code setting
+Enhanced reactive support slope,1.65,pu current per pu voltage,Inherited Phase 2 design value,Phase 2 control setting,No grid-code compliance claim
+Enhanced outer-loop anti-windup time,0.008,s,Engineering assumption,Back-calculation tracking time,Compared with unchanged 20 ms baseline tracking
+Campus BESS rating,50,MW,Preserved Phase 2 parameter,Phase 2 v0.3.1 validated design basis,Hard terminal-power limit unchanged
+Campus converter rating,60,MVA,Preserved Phase 2 parameter,Phase 2 v0.3.1 validated design basis,No rating increase
+Campus current-reference ceiling,1.10,pu RMS,Preserved Phase 2 parameter,Phase 2 v0.3.1 validated design basis,No current-limit increase
+Campus RMS trip,1.35,pu RMS,Preserved Phase 2 parameter,Phase 2 v0.3.1 averaged protection assumption,Semiconductor-level switching protection remains in inherited PLECS bench
+Reclose voltage mismatch window,0.10,pu,Preserved Phase 2 permissive,Phase 2 synchronizer,Not relaxed
+Reclose frequency mismatch window,0.15,Hz,Preserved Phase 2 permissive,Phase 2 synchronizer,Not relaxed
+Reclose phase-angle window,6,deg,Preserved Phase 2 permissive,Phase 2 synchronizer,Not relaxed
+Reclose dwell,0.080,s,Preserved Phase 2 permissive,Phase 2 synchronizer,Not relaxed
+Black-start voltage ramp,0.60,s,Engineering assumption,Reduced-order startup sequence,Transformer residual flux and inrush excluded
+Black-start no-load stability dwell,0.10,s,Engineering assumption,Supervisory sequencing assumption,Not a protection relay timer

@@ -1,0 +1,4 @@
+Target_Utility_Only_Residual_pu,Grid_SCR,Grid_X_R,Thevenin_R_ohm_per_phase,Thevenin_X_ohm_per_phase,Fault_R_ohm_per_phase,Fault_Z_pu_on_3p75MVA_20kV_Base,Classification,Limit
+0.20,10,10,1.061373,10.613730,2.221997,0.0208312,Analytical initialization only,Must be calibrated by PLECS measured PCC voltage with BESS connected
+0.50,10,10,1.061373,10.613730,6.522348,0.0611470,Analytical initialization only,Must be calibrated by PLECS measured PCC voltage with BESS connected
+0.70,10,10,1.061373,10.613730,11.524787,0.1080449,Analytical initialization only,Must be calibrated by PLECS measured PCC voltage with BESS connected

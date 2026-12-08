@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860">
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#edf4ff}.title{font-size:34px;font-weight:700}.sub{font-size:18px;fill:#aebfd8}.head{font-size:21px;font-weight:700}.body{font-size:17px}.small{font-size:15px;fill:#b8c6da}.box{fill:#162b43;stroke:#395676;stroke-width:2}.missing{fill:#202b39;stroke:#d18749;stroke-width:2;stroke-dasharray:9 7}.green{stroke:#42c99a;stroke-width:4;fill:none}.orange{stroke:#e49a55;stroke-width:3;fill:none;stroke-dasharray:10 8}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42c99a"/></marker><marker id="arrO" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#e49a55"/></marker></defs>
+<rect width="1500" height="860" fill="#0c1726"/><text x="60" y="66" class="title">Phase 3.2 — what is implemented today</text><text x="60" y="102" class="sub">A PLECS Blockset wiring and solver smoke test. Dashed modules are not implemented.</text>
+<rect x="60" y="145" width="650" height="620" rx="18" fill="#102236" stroke="#42c99a" stroke-width="3"/><text x="92" y="190" class="head">Implemented boundary · embedded PLECS schematic</text>
+<rect x="98" y="240" width="205" height="102" rx="14" class="box"/><text x="128" y="281" class="head">3-phase source</text><text x="128" y="315" class="body">50 Hz · phase peak</text>
+<rect x="388" y="240" width="248" height="102" rx="14" class="box"/><text x="416" y="281" class="head">One phase branch</text><text x="416" y="315" class="body">ammeter + 0.16 Ω R</text>
+<path d="M303 290H380" class="green" marker-end="url(#arr)"/><text x="323" y="269" class="small">electrical</text>
+<rect x="388" y="405" width="248" height="100" rx="14" class="box"/><text x="420" y="447" class="head">Native PLECS Scope</text><text x="420" y="479" class="body">current waveform</text>
+<path d="M512 342V397" class="green" marker-end="url(#arr)"/><text x="529" y="378" class="small">meter signal</text>
+<rect x="98" y="555" width="538" height="150" rx="14" class="box"/><text x="128" y="599" class="head">Observed execution</text><text x="128" y="634" class="body">PLECS Scope: qualitative 50 Hz current trace</text><text x="128" y="667" class="body">Simulink wrapper: 0.06 s; Diagnostic Viewer 0 errors</text><text x="128" y="692" class="small">No numeric Scope export; no top-level Simulink PLECS signal ports</text>
+<rect x="790" y="145" width="650" height="620" rx="18" fill="#171f2a" stroke="#d18749" stroke-width="3"/><text x="822" y="190" class="head">Not yet implemented · campus system</text>
+<rect x="830" y="230" width="255" height="100" rx="14" class="missing"/><text x="858" y="271" class="head">Utility / transformer</text><text x="858" y="303" class="body">feeders + breakers</text>
+<rect x="1140" y="230" width="255" height="100" rx="14" class="missing"/><text x="1186" y="271" class="head">GFM BESS</text><text x="1181" y="303" class="body">battery + DC link</text>
+<rect x="830" y="400" width="255" height="100" rx="14" class="missing"/><text x="881" y="441" class="head">UPS conversion</text><text x="854" y="473" class="body">rectifier + storage + inverter</text>
+<rect x="1140" y="400" width="255" height="100" rx="14" class="missing"/><text x="1180" y="441" class="head">Campus loads</text><text x="1162" y="473" class="body">critical IT + cooling + other</text>
+<path d="M1085 280H1132" class="orange" marker-end="url(#arrO)"/><path d="M1268 332V390" class="orange" marker-end="url(#arrO)"/><path d="M1085 450H1132" class="orange" marker-end="url(#arrO)"/>
+<rect x="830" y="555" width="565" height="150" rx="14" class="missing"/><text x="862" y="599" class="head">Required before campus claims</text><text x="862" y="634" class="body">Balanced network, shared bases, dynamic loads, protection</text><text x="862" y="667" class="body">fault/recovery studies, logged data and energy checks</text><text x="862" y="692" class="small">Dashed arrows are a target architecture, not simulated connections</text>
+<text x="62" y="815" class="small">Illustration is a topology-status diagram; it does not represent a validated campus power-flow schematic.</text>
+</svg>

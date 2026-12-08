@@ -1,0 +1,28 @@
+[
+  {
+    "file": "C:\\Users\\Isaac ofuje oguns\\Documents\\Codex\\2026-11-27\\ca\\AI_Data_Centre_GFM_BESS_Phase3_v0.4\\10_Phase3_Models\\PLECS_UPS\\float_neutral_lc22uF_rd0p5_currentlimit125pu\\Phase3_PLECS_Online_UPS_Averaged.slx",
+    "variant": "Averaged",
+    "sample_s": 2.5e-05,
+    "initial_soc": 0.8,
+    "default_fault_mode": 1,
+    "topology": "averaged unity-PF rectifier + averaged battery DC/DC + averaged three-phase inverter",
+    "output_filter_L_H_per_phase": 0.00025,
+    "output_filter_C_F_per_phase": 2.2e-05,
+    "output_filter_damping_R_ohm_per_phase": 0.5,
+    "channels": 30,
+    "scope_count": 13
+  },
+  {
+    "file": "C:\\Users\\Isaac ofuje oguns\\Documents\\Codex\\2026-11-27\\ca\\AI_Data_Centre_GFM_BESS_Phase3_v0.4\\10_Phase3_Models\\PLECS_UPS\\float_neutral_lc22uF_rd0p5_currentlimit125pu\\Phase3_PLECS_Online_UPS_Switching.slx",
+    "variant": "Switching",
+    "sample_s": 2.5e-06,
+    "initial_soc": 0.8,
+    "default_fault_mode": 1,
+    "topology": "averaged unity-PF rectifier + averaged battery DC/DC + six-MOSFET inverter",
+    "output_filter_L_H_per_phase": 0.00025,
+    "output_filter_C_F_per_phase": 2.2e-05,
+    "output_filter_damping_R_ohm_per_phase": 0.5,
+    "channels": 30,
+    "scope_count": 13
+  }
+]
