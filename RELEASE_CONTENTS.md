@@ -14,7 +14,9 @@ The source tree in this synchronization candidate contains 236 tracked files: th
 
 The public pre-release `v0.1.0-candidate` includes the earlier 227-file ZIP `GitHub_Upload_AI-Data-Centre-GFM-BESS-UPS-Simulation_2026-12-08_v5.zip` (32.1 MB; SHA-256 `8bccaaf3386f370e154386f605387623f86073419ea786fc50a751aa2eafe769`). That archive predates the nine-file v0.3 appendix and is preserved as an earlier candidate asset. Its embedded `RELEASE_CONTENTS.md` describes the earlier staging state.
 
-This synchronization packages the expanded 236-file source tree as `GitHub_Upload_AI-Data-Centre-GFM-BESS-UPS-Simulation_2026-12-08_v7.zip`, with a matching `.sha256` sidecar. The v7 archive is intended as an additional candidate asset; it does not replace or delete v5. It includes the nine Phase 3.2 v0.3 design-appendix files, which remain explicitly non-integrated and unvalidated as a campus simulation. The updated repository tree is the authoritative current source listing.
+The v7 archive packages the expanded 236-file source tree and remains preserved as an additive candidate asset; it does not replace or delete v5. It includes the nine Phase 3.2 v0.3 design-appendix files, which remain explicitly non-integrated and unvalidated as a campus simulation.
+
+The current 236-file source tree also includes the LinkedIn copy correction committed as `db021e9`. The correction distinguishes the assumed 20 mF, 750 V UPS DC link from the separate assumed 60 mF, 1,250 V BESS DC link, and clarifies the retained campus failures and validation boundaries. A corresponding current-tree archive is named `GitHub_Upload_AI-Data-Centre-GFM-BESS-UPS-Simulation_2026-12-08_v8.zip`, with a `.sha256` sidecar. It is an additional candidate bundle; v5 and v7 remain unchanged. The updated repository tree is the authoritative source listing.
 
 The compact package excludes the 2,237,860,703-byte Phase 3.1 archive and some large raw checkpoints. The original archive SHA-256 is `863D437EA3A4D95C6B5C67FCBE90E30E4F0DC682CFEE59DFFCE129628CB44911`. Do not replace or split that preserved archive without a separately documented release and a recombination-hash check.
 
