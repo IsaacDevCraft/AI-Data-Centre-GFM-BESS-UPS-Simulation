@@ -1,0 +1,324 @@
+// Phase 3 representative online-UPS module controller.
+// Averaged unity-PF rectifier and battery DC/DC; selectable averaged or
+// carrier-based two-level inverter. Parameters and limits are assumptions.
+@@Declarations
+#include <math.h>
+
+enum { SOC, POL, TRIP, GRID_OPEN, UV_TIMER, DC_READY, PRECHARGE_TIMER,
+       STARTUP_TIMER, INT_VD, INT_VQ, INT_VDC,
+       DUTY_A, DUTY_B, DUTY_C, GRID_VPU, PLOAD_FILT, I_BAT, V_BAT,
+       P_RECT_DC, I_RECT_DC, I_BAT_DC, P_BAT_TERM, P_GRID_AC, VDC_HOLD,
+       I_INV_DC, I_INV_MEAS,
+       DBG_VDC_FEEDBACK, DBG_P_MEASURED, DBG_P_DEMAND, DBG_P_REQUIRED,
+       DBG_P_GRID, DBG_P_BAT_BUS,
+       STATE_COUNT };
+enum { IOUT_A, IOUT_B, IOUT_C, VOUT_A, VOUT_B, VOUT_C,
+       VGRID_A, VGRID_B, VGRID_C, VDC, IINV_BUS, IGRID_A, IGRID_B, IGRID_C };
+enum { G_AH, G_AL, G_BH, G_BL, G_CH, G_CL, AVG_A, AVG_B, AVG_C,
+       RECT_DC_A, BAT_DC_A, GRID_CLOSE, LOAD_CLOSE, GRID_IA, GRID_IB, GRID_IC,
+       GRID_VA, GRID_VB, GRID_VC, BAT_A, SOC_OUT, TRIP_OUT,
+       PLOAD_OUT,
+       INV_DC_A, INV_DC_MEAS_OUT,
+       GPU_CLOSE,
+       OUTPUT_COUNT };
+
+#define FGRID 50.0
+#define FSW 16000.0
+#define WGRID (6.2831853071795864769 * FGRID)
+#define SQRT3 1.7320508075688772935
+#define SQRT2 1.4142135623730950488
+#define SHIFT 2.0943951023931954923
+#define VLL 400.0
+#define VPH (VLL * SQRT2 / SQRT3)
+#define VDC_REF 750.0
+#define C_DC 0.24
+#define L_OUT 20.8333333333333e-6
+#define R_OUT 0.000416666666666667
+#define P_RATED 3.0e6
+#define P_OUT_RATED 2.784375e6
+#define I_RATED_RMS (P_RATED/(SQRT3*VLL))
+#define I_RATED_PEAK (SQRT2*I_RATED_RMS)
+#define I_PHASE_CONTROL_LIMIT (1.25*I_RATED_PEAK)
+#define I_PHASE_TRIP (1.55*I_RATED_PEAK)
+#define R_VIRTUAL_CURRENT_LIMIT 0.416666666666667
+#define I_GRID_MAX_RMS (1.15*I_RATED_RMS)
+#define I_BAT_DIS_MAX 5400.0
+#define I_BAT_CHG_MAX 720.0
+#define I_BAT_TRIP (1.25*I_BAT_DIS_MAX)
+#define I_RECT_DC_MAX 4560.0
+#define I_BAT_DC_MAX 5400.0
+#define P_BAT_DIS_MAX 3.6e6
+#define P_BAT_CHG_MAX 300e3
+#define Q_AH 982.8
+#define R0 0.00166666666666667
+#define R1 0.00025
+#define TAU1 0.1
+#define ETA_RECT 0.985
+#define ETA_BAT_DC 0.98
+#define ETA_INV 0.985
+#define KP_V 0.0333333333333333
+#define KI_V 41.6666666666667
+#define TRACK_V (1.0/(6.2831853071795864769*200.0))
+#define KP_DC 18000.0
+#define KI_DC 360000.0
+#define TRACK_DC 0.010
+#define VDC_MIN 560.0
+#define VDC_MAX 880.0
+#define SOC_MIN 0.20
+#define SOC_MAX 0.90
+#define PWM_BLANK 0.005
+
+static double limit(double x, double lo, double hi)
+{
+    return fmin(hi, fmax(lo, x));
+}
+
+static double ramp(double t, double start, double stop)
+{
+    return limit((t-start)/(stop-start), 0.0, 1.0);
+}
+
+static void bases(double t, double c[3], double s[3])
+{
+    for (int k = 0; k < 3; ++k) {
+        double a = WGRID*t - SHIFT*k;
+        c[k] = cos(a);
+        s[k] = sin(a);
+    }
+}
+
+static double source_pu(double t, double faultMode)
+{
+    return (faultMode > 0.5 && t >= 0.040 && t < 0.055) ? 0.20 : 1.0;
+}
+
+@@StartFcn
+for (int k = 0; k < STATE_COUNT; ++k) DiscState(k) = 0.0;
+DiscState(SOC) = limit(ParamRealData(2,0),SOC_MIN,SOC_MAX);
+DiscState(V_BAT) = 600.0 + 125.0*DiscState(SOC);
+DiscState(GRID_VPU) = 1.0;
+DiscState(VDC_HOLD) = VDC_REF;
+DiscState(DC_READY) = 0.0;
+DiscState(PRECHARGE_TIMER) = 0.0;
+DiscState(STARTUP_TIMER) = 0.0;
+double c[3], s[3];
+bases(0.0,c,s);
+for (int k = 0; k < 3; ++k) DiscState(DUTY_A+k) = 0.5;
+
+@@OutputFcn
+const double t = CurrentTime;
+const double switching = ParamRealData(1,0);
+const int debugChannels = ParamRealData(4,0) > 0.5;
+const double faultMode = ParamRealData(3,0);
+const double gridPu = source_pu(t,faultMode);
+const double vRamp = DiscState(DC_READY)>0.5 ? limit(DiscState(STARTUP_TIMER)/0.006,0.0,1.0) : 0.0;
+double c[3], s[3];
+bases(t,c,s);
+for (int k = 0; k < 3; ++k) Output(GRID_VA+k) = gridPu*VPH*c[k];
+
+const double carrierPhase = t*FSW - floor(t*FSW);
+const double carrier = 1.0 - fabs(2.0*carrierPhase-1.0);
+const double trip = DiscState(TRIP) > 0.5;
+const double dc = fmax(20.0,DiscState(VDC_HOLD));
+const double meanDuty = (DiscState(DUTY_A)+DiscState(DUTY_B)+DiscState(DUTY_C))/3.0;
+for (int k = 0; k < 3; ++k) {
+    const double duty = DiscState(DUTY_A+k);
+    const int high = switching > 0.5 && !trip && DiscState(DC_READY)>0.5 && duty > carrier + PWM_BLANK;
+    const int low = switching > 0.5 && !trip && DiscState(DC_READY)>0.5 && duty < carrier - PWM_BLANK;
+    Output(G_AH+2*k) = high;
+    Output(G_AL+2*k) = low;
+    Output(AVG_A+k) = trip ? 0.0 : (duty-meanDuty)*dc;
+}
+if (debugChannels && switching < 0.5) {
+    Output(G_AH) = DiscState(DBG_VDC_FEEDBACK);
+    Output(G_AL) = DiscState(DBG_P_MEASURED);
+    Output(G_BH) = DiscState(DBG_P_DEMAND);
+    Output(G_BL) = DiscState(DBG_P_REQUIRED);
+    Output(G_CH) = DiscState(DBG_P_GRID);
+    Output(G_CL) = DiscState(DBG_P_BAT_BUS);
+}
+
+Output(RECT_DC_A) = trip ? 0.0 : DiscState(I_RECT_DC);
+Output(BAT_DC_A) = trip ? 0.0 : DiscState(I_BAT_DC);
+Output(GRID_CLOSE) = (!trip && DiscState(GRID_OPEN)<0.5) ? 1.0 : 0.0;
+// Connect base critical load only after inverter startup; add GPU increment at 80 ms.
+Output(LOAD_CLOSE) = t >= 0.010 ? 1.0 : 0.0;
+Output(GPU_CLOSE) = t >= 0.080 ? 1.0 : 0.0;
+const double gridPuNow = fmax(0.0,DiscState(GRID_VPU));
+const double gridIpk = gridPuNow>0.05 ? SQRT2*DiscState(P_GRID_AC)/(SQRT3*VLL*gridPuNow) : 0.0;
+for (int k = 0; k < 3; ++k) Output(GRID_IA+k) = (!trip && DiscState(GRID_OPEN)<0.5) ? gridIpk*c[k] : 0.0;
+Output(BAT_A) = DiscState(I_BAT);
+Output(SOC_OUT) = DiscState(SOC);
+Output(TRIP_OUT) = trip;
+Output(PLOAD_OUT) = ((P_OUT_RATED-0.534375e6)*(t>=0.010) + 0.534375e6*(t>=0.080))*vRamp*vRamp;
+Output(INV_DC_A) = DiscState(TRIP)>0.5 ? 0.0 : DiscState(I_INV_DC);
+Output(INV_DC_MEAS_OUT) = DiscState(I_INV_MEAS);
+
+@@UpdateFcn
+const double t = CurrentTime;
+const double ts = ParamRealData(0,0);
+const double switching = ParamRealData(1,0);
+const double faultMode = ParamRealData(3,0);
+const int debugChannels = ParamRealData(4,0) > 0.5;
+const double iabc[3] = {InputSignal(0,IOUT_A),InputSignal(0,IOUT_B),InputSignal(0,IOUT_C)};
+const double vabc[3] = {InputSignal(0,VOUT_A),InputSignal(0,VOUT_B),InputSignal(0,VOUT_C)};
+const double gabc[3] = {InputSignal(0,VGRID_A),InputSignal(0,VGRID_B),InputSignal(0,VGRID_C)};
+const double vdc = InputSignal(0,VDC);
+const double iGridabc[3] = {InputSignal(0,IGRID_A),InputSignal(0,IGRID_B),InputSignal(0,IGRID_C)};
+DiscState(I_INV_MEAS) = InputSignal(0,IINV_BUS);
+if (DiscState(DC_READY)<0.5) {
+    if (vdc>=700.0) DiscState(PRECHARGE_TIMER)+=ts;
+    else DiscState(PRECHARGE_TIMER)=0.0;
+    if (DiscState(PRECHARGE_TIMER)>=0.001) {
+        DiscState(DC_READY)=1.0;
+        DiscState(STARTUP_TIMER)=0.0;
+    }
+} else {
+    DiscState(STARTUP_TIMER)+=ts;
+}
+const double vRamp = DiscState(DC_READY)>0.5 ? limit(DiscState(STARTUP_TIMER)/0.006,0.0,1.0) : 0.0;
+double c[3], s[3];
+bases(t+0.5*ts,c,s);
+double id=0.0, iq=0.0, vd=0.0, vq=0.0, gd=0.0, gq=0.0, pmeas=0.0, pGridMeasured=0.0;
+for (int k = 0; k < 3; ++k) {
+    id += (2.0/3.0)*iabc[k]*c[k];
+    iq -= (2.0/3.0)*iabc[k]*s[k];
+    vd += (2.0/3.0)*vabc[k]*c[k];
+    vq -= (2.0/3.0)*vabc[k]*s[k];
+    gd += (2.0/3.0)*gabc[k]*c[k];
+    gq -= (2.0/3.0)*gabc[k]*s[k];
+    pmeas += vabc[k]*iabc[k];
+    pGridMeasured += gabc[k]*iGridabc[k];
+}
+
+const double gridPu = limit(hypot(gd,gq)/VPH,0.0,1.20);
+DiscState(GRID_VPU) = gridPu;
+if (DiscState(GRID_OPEN)<0.5 && gridPu<0.90) DiscState(UV_TIMER) += ts;
+else if (DiscState(GRID_OPEN)<0.5) DiscState(UV_TIMER) = 0.0;
+if (DiscState(UV_TIMER)>=0.002) DiscState(GRID_OPEN) = 1.0;
+
+DiscState(SOC) = limit(DiscState(SOC)-ts*DiscState(I_BAT)/(3600.0*Q_AH),SOC_MIN,SOC_MAX);
+DiscState(POL) = exp(-ts/TAU1)*DiscState(POL)
+              + R1*(-expm1(-ts/TAU1))*DiscState(I_BAT);
+const double pFilter = -expm1(-ts/0.003);
+const double pLoadMeasured = fmax(0.0,pmeas-3.0*R_OUT*(iabc[0]*iabc[0]+iabc[1]*iabc[1]+iabc[2]*iabc[2]));
+DiscState(PLOAD_FILT) += pFilter*(pLoadMeasured-DiscState(PLOAD_FILT));
+
+const double pLoadCommand = (t>=0.010 ? 2.25e6 : 0.0) + 0.534375e6*(t>=0.080);
+const double pDemand = fmax(DiscState(PLOAD_FILT),pLoadCommand*vRamp*vRamp);
+const double vErr = VDC_REF-vdc;
+const double pDcRaw = KP_DC*vErr + DiscState(INT_VDC);
+const double pDcUpper = DiscState(DC_READY)>0.5 ? 80e3 : 200e3;
+const double pDcAdjust = limit(pDcRaw,-80e3,pDcUpper);
+const double pRequiredDc = fmax(0.0,pDemand/ETA_INV + pDcAdjust);
+if (debugChannels) {
+    DiscState(DBG_VDC_FEEDBACK) = vdc;
+    DiscState(DBG_P_MEASURED) = pmeas;
+    DiscState(DBG_P_DEMAND) = pDemand;
+    DiscState(DBG_P_REQUIRED) = pRequiredDc;
+}
+DiscState(INT_VDC) += ts*(KI_DC*vErr+(pDcAdjust-pDcRaw)/TRACK_DC);
+
+double pBatTerm = 0.0;
+double pGrid = 0.0;
+double pRectDc = 0.0;
+double irectDc = 0.0;
+const int gridConnected = DiscState(GRID_OPEN)<0.5 && gridPu>0.05;
+if (gridConnected) {
+    const double pGridCeiling = SQRT3*VLL*I_GRID_MAX_RMS*gridPu;
+    // The branch resistors draw actual power from the coupled LV network.
+    // Clamp only the averaged DC conversion path to the UPS ratings.
+    pGrid = fmin(fmax(0.0,pGridMeasured),pGridCeiling);
+    pRectDc = fmin(ETA_RECT*pGrid,I_RECT_DC_MAX*fmax(0.0,vdc));
+    irectDc = pRectDc/fmax(1.0,vdc);
+    if (DiscState(DC_READY)>0.5) {
+        const double pBatteryBus = pRequiredDc-pRectDc;
+        pBatTerm = pBatteryBus>=0.0 ? pBatteryBus/ETA_BAT_DC : pBatteryBus*ETA_BAT_DC;
+    }
+} else {
+    pBatTerm = pRequiredDc/ETA_BAT_DC;
+}
+pBatTerm = limit(pBatTerm,-P_BAT_CHG_MAX,P_BAT_DIS_MAX);
+double pBatteryBusRequest = pBatTerm>=0.0 ? ETA_BAT_DC*pBatTerm : pBatTerm/ETA_BAT_DC;
+pBatteryBusRequest = limit(pBatteryBusRequest,-I_BAT_DC_MAX*fmax(0.0,vdc),I_BAT_DC_MAX*fmax(0.0,vdc));
+pBatTerm = pBatteryBusRequest>=0.0 ? pBatteryBusRequest/ETA_BAT_DC : pBatteryBusRequest*ETA_BAT_DC;
+const double voc = 600.0+125.0*DiscState(SOC);
+double ibat = pBatTerm/fmax(0.80*voc,voc-DiscState(POL));
+ibat = limit(ibat,-I_BAT_CHG_MAX,I_BAT_DIS_MAX);
+double vbat = voc-R0*ibat-DiscState(POL);
+ibat = limit(pBatTerm/fmax(0.80*voc,vbat),-I_BAT_CHG_MAX,I_BAT_DIS_MAX);
+vbat = voc-R0*ibat-DiscState(POL);
+const double pBatteryBusActual = ibat*vbat>=0.0 ? ETA_BAT_DC*ibat*vbat : ibat*vbat/ETA_BAT_DC;
+const double ibatDc = limit(pBatteryBusActual/fmax(1.0,vdc),-I_BAT_DC_MAX,I_BAT_DC_MAX);
+DiscState(I_BAT) = ibat;
+DiscState(V_BAT) = vbat;
+DiscState(P_BAT_TERM) = ibat*vbat;
+DiscState(P_GRID_AC) = pGrid;
+if (debugChannels) {
+    DiscState(DBG_P_GRID) = pGrid;
+    DiscState(DBG_P_BAT_BUS) = pBatteryBusActual;
+}
+DiscState(P_RECT_DC) = pRectDc;
+DiscState(I_RECT_DC) = irectDc;
+DiscState(I_BAT_DC) = ibatDc;
+DiscState(VDC_HOLD) = vdc;
+const double pOutLoss = R_OUT*(iabc[0]*iabc[0]+iabc[1]*iabc[1]+iabc[2]*iabc[2]);
+DiscState(I_INV_DC) = switching > 0.5 ? 0.0 : fmax(0.0,pmeas+pOutLoss)/(ETA_INV*fmax(20.0,vdc));
+
+double iPeak = fmax(fabs(iabc[0]),fmax(fabs(iabc[1]),fabs(iabc[2])));
+if (iPeak>I_PHASE_TRIP || fabs(ibat)>I_BAT_TRIP || (DiscState(DC_READY)>0.5 && vdc<VDC_MIN) || vdc>VDC_MAX ||
+    DiscState(SOC)<=SOC_MIN+1e-9) DiscState(TRIP) = 1.0;
+if (DiscState(TRIP)>0.5) {
+    DiscState(INT_VD)=0.0;
+    DiscState(INT_VQ)=0.0;
+    DiscState(INT_VDC)=0.0;
+    DiscState(I_RECT_DC)=0.0;
+    DiscState(I_BAT_DC)=0.0;
+    DiscState(I_INV_DC)=0.0;
+    DiscState(I_BAT)=0.0;
+    DiscState(P_BAT_TERM)=0.0;
+    DiscState(V_BAT)=600.0+125.0*DiscState(SOC);
+    DiscState(P_GRID_AC)=0.0;
+    return;
+}
+
+const double vrefD = VPH*vRamp;
+const double ed = vrefD-vd;
+const double eq = -vq;
+double rawD = vrefD + R_OUT*id - WGRID*L_OUT*iq + KP_V*ed + DiscState(INT_VD);
+double rawQ = WGRID*L_OUT*id + KP_V*eq + DiscState(INT_VQ);
+const double iMagnitude = hypot(id,iq);
+const int currentLimitActive = iMagnitude>I_PHASE_CONTROL_LIMIT;
+if (currentLimitActive) {
+    // Software current limiting adds a radial virtual impedance above 1.25 pu
+    // peak current. This remains below the separate 1.55 pu hard protection
+    // trip and leaves the trip threshold unchanged.
+    const double currentScale = I_PHASE_CONTROL_LIMIT/fmax(1.0,iMagnitude);
+    const double idLimited = id*currentScale;
+    const double iqLimited = iq*currentScale;
+    rawD = vd + R_OUT*id - WGRID*L_OUT*iq
+         - R_VIRTUAL_CURRENT_LIMIT*(id-idLimited);
+    rawQ = vq + R_OUT*iq + WGRID*L_OUT*id
+         - R_VIRTUAL_CURRENT_LIMIT*(iq-iqLimited);
+}
+const double limitV = 0.95*fmax(20.0,vdc)/SQRT3;
+const double normV = hypot(rawD,rawQ);
+const double scale = fmin(1.0,limitV/fmax(1.0,normV));
+const double vdCmd = rawD*scale;
+const double vqCmd = rawQ*scale;
+if (currentLimitActive) {
+    // Track the limited voltage command for bumpless recovery and avoid PI
+    // windup while the virtual impedance is active.
+    DiscState(INT_VD) = vdCmd-vrefD-R_OUT*id+WGRID*L_OUT*iq-KP_V*ed;
+    DiscState(INT_VQ) = vqCmd-WGRID*L_OUT*id-KP_V*eq;
+} else {
+    DiscState(INT_VD) += ts*(KI_V*ed+(vdCmd-rawD)/TRACK_V);
+    DiscState(INT_VQ) += ts*(KI_V*eq+(vqCmd-rawQ)/TRACK_V);
+}
+double phaseRef[3];
+for (int k = 0; k < 3; ++k) phaseRef[k] = vdCmd*c[k]-vqCmd*s[k];
+const double common = 0.5*(fmax(phaseRef[0],fmax(phaseRef[1],phaseRef[2]))+
+                           fmin(phaseRef[0],fmin(phaseRef[1],phaseRef[2])));
+for (int k = 0; k < 3; ++k) {
+    DiscState(DUTY_A+k)=limit(0.5+(phaseRef[k]-common)/fmax(20.0,vdc),0.02,0.98);
+}

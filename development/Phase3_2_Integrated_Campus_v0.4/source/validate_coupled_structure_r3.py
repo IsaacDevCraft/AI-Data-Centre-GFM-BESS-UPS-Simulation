@@ -1,0 +1,118 @@
+"""Structural checks for the separately versioned Phase 3.2 r2 PLECS models."""
+from __future__ import annotations
+
+import base64
+import json
+import re
+import struct
+import zlib
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MODELS = ROOT / "models"
+META = ROOT / "data" / "integrated_model_build_metadata_r3.json"
+MASK = re.compile(rb'<MaskParameter Name="PLECSData"[^>]*>.*?<Value>([A-Za-z0-9/+=]+)</Value>', re.S)
+EXPECTED = [
+    "Phase32_CampusCoupled_Averaged_Normal_r3.slx",
+    "Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r3.slx",
+]
+
+
+def fail(message: str) -> None:
+    raise SystemExit("FAIL: " + message)
+
+
+def inspect_model(path: Path) -> dict:
+    if not path.is_file():
+        fail(f"missing model: {path.name}")
+    with zipfile.ZipFile(str(path), "r") as archive:
+        root = archive.read("simulink/systems/system_root.xml")
+    match = MASK.search(root)
+    if not match:
+        fail(f"PLECSData mask missing: {path.name}")
+    payload = base64.b64decode(match.group(1))[4:]
+    schematic = zlib.decompress(payload).decode("utf-8")
+    parents = {}
+
+    def find(item):
+        parents.setdefault(item, item)
+        if parents[item] != item:
+            parents[item] = find(parents[item])
+        return parents[item]
+
+    def union(a, b):
+        parents[find(a)] = find(b)
+
+    for block in re.findall(r"    Connection \{(.*?)\n    \}", schematic, re.S):
+        source = re.search(r'SrcComponent\s+"([^"\n]+)"\s*\n\s*SrcTerminal\s+(\d+)', block)
+        if not source:
+            continue
+        src = (source.group(1), int(source.group(2)))
+        for destination in re.finditer(r'DstComponent\s+"([^"\n]+)"\s*\n\s*DstTerminal\s+(\d+)', block):
+            union(src, (destination.group(1), int(destination.group(2))))
+
+    def same_net(a, a_pin, b, b_pin):
+        return (a, a_pin) in parents and (b, b_pin) in parents and find((a, a_pin)) == find((b, b_pin))
+
+    checks = {
+        "r3 identity": path.stem.endswith("_r3"),
+        "14 measured inputs": 'Variable      "NumInputs"\n        Value         "14"' in schematic,
+        "measured rectifier current inputs": all(x in schematic for x in (
+            "InputSignal(0,IGRID_A)", "InputSignal(0,IGRID_B)", "InputSignal(0,IGRID_C)",
+            "pGridMeasured += gabc[k]*iGridabc[k]")),
+        "no ideal AC rectifier current sources": "Average unity-PF rectifier line" not in schematic,
+        "six rectifier branch breakers": all(
+            f"Campus rectifier {kind} input enable {phase}" in schematic
+            for kind in ("base", "GPU") for phase in "ABC"),
+        "six rectifier branch impedances": all(
+            f"Campus rectifier {kind} input impedance {phase}" in schematic
+            for kind in ("base", "GPU") for phase in "ABC"),
+        "phase-A campus LV to UPS rectifier wired through meter and breakers": all((
+            same_net("Campus LV bus phase voltage A", 1, "UPS_Utility impedance R A", 1),
+            same_net("UPS_Utility impedance R A", 2, "UPS_UPS utility breaker A", 1),
+            same_net("UPS_UPS utility breaker A", 2, "UPS_UPS grid phase A current", 1),
+            same_net("UPS_UPS grid phase A current", 2, "UPS_Campus rectifier base input enable A", 1),
+            same_net("UPS_UPS grid phase A current", 2, "UPS_Campus rectifier GPU input enable A", 1),
+            same_net("UPS_Campus rectifier base input enable A", 2, "UPS_Campus rectifier base input impedance A", 1),
+            same_net("UPS_Campus rectifier GPU input enable A", 2, "UPS_Campus rectifier GPU input impedance A", 1),
+        )),
+        "67 scalar output channels": 'Name          "Combined campus and UPS result channels"' in schematic
+            and 'Variable      "Width"\n        Value         "67"' in schematic,
+        "measured current scope": "UPS rectifier input currents" in schematic,
+        "inactive current command scope": "Inactive UPS commanded rectifier currents" in schematic,
+        "BESS state declaration corrected": 'Name          "Module controller and protection"' in schematic
+            and 'Variable      "NumDiscStates"\n        Value         "14"' in schematic,
+    }
+    failed = [name for name, result in checks.items() if not result]
+    if failed:
+        fail(f"{path.name}: " + ", ".join(failed))
+    return {"model": path.name, "checks": checks}
+
+
+def main() -> None:
+    if not META.is_file():
+        fail("r2 metadata missing")
+    metadata = json.loads(META.read_text(encoding="utf-8"))
+    if len(metadata) != 2 or any(record.get("GFM_claim") is not False for record in metadata):
+        fail("metadata count or explicit no-GFM distinction is invalid")
+    records = [inspect_model(MODELS / name) for name in EXPECTED]
+    r2 = ["Phase32_CampusCoupled_Averaged_Normal_r2.slx",
+          "Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r2.slx"]
+    # Regression invariant: r0/r1 artifacts remain present and are not replaced.
+    prior = [
+        "Phase32_CampusCoupled_Averaged_Normal.slx",
+        "Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms.slx",
+        "Phase32_CampusCoupled_Averaged_Normal_r1.slx",
+        "Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1.slx",
+    ]
+    missing = [name for name in prior + r2 if not (MODELS / name).is_file()]
+    if missing:
+        fail("preserved prior model(s) missing: " + ", ".join(missing))
+    print(json.dumps({"status": "PASS_STRUCTURAL_ONLY", "models": records,
+                      "prior_models_preserved": prior + r2,
+                      "note": "Structural checks do not prove PLECS compilation or simulation."}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

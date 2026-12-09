@@ -1,0 +1,81 @@
+{
+  "status": "FAIL_STATIC_LAYOUT_AUDIT",
+  "checks": {
+    "r12 and r13 models exist": true,
+    "r12 and r13 netlists equal after coordinate normalization": true,
+    "r12 result mux is within 50 drawing units of a nonrouting component": true,
+    "r13 result muxes are at least 500 drawing units from nonrouting components": true,
+    "UPS phase-A source and campus LV phase-A meter are on distinct direct-wire nets": false,
+    "UPS phase-A source stays wired to local UPS impedance": false,
+    "67-channel grouped output remains present": true
+  },
+  "r12_bess_result_mux_clearance": {
+    "BESS result group 1 mux": {
+      "position": [
+        2200,
+        250
+      ],
+      "nearest_nonrouting_component": "UPS_Utility impedance R B",
+      "manhattan_center_distance_units": 35
+    },
+    "BESS result group 2 mux": {
+      "position": [
+        2200,
+        600
+      ],
+      "nearest_nonrouting_component": "UPS_Averaged inverter phase A",
+      "manhattan_center_distance_units": 165
+    },
+    "BESS result group 3 mux": {
+      "position": [
+        2200,
+        950
+      ],
+      "nearest_nonrouting_component": "UPS_Averaged inverter phase C",
+      "manhattan_center_distance_units": 225
+    },
+    "BESS result group 4 mux": {
+      "position": [
+        2200,
+        1300
+      ],
+      "nearest_nonrouting_component": "UPS_UPS supervisor, PWM and battery states",
+      "manhattan_center_distance_units": 225
+    }
+  },
+  "r13_bess_result_mux_clearance": {
+    "BESS result group 1 mux": {
+      "position": [
+        3800,
+        250
+      ],
+      "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+      "manhattan_center_distance_units": 1105
+    },
+    "BESS result group 2 mux": {
+      "position": [
+        3800,
+        600
+      ],
+      "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+      "manhattan_center_distance_units": 785
+    },
+    "BESS result group 3 mux": {
+      "position": [
+        3800,
+        950
+      ],
+      "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+      "manhattan_center_distance_units": 570
+    },
+    "BESS result group 4 mux": {
+      "position": [
+        3800,
+        1300
+      ],
+      "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+      "manhattan_center_distance_units": 920
+    }
+  },
+  "limits": "Center-distance heuristic and direct-wire checks only. They do not prove PLECS terminal clearance or successful compilation/simulation."
+}

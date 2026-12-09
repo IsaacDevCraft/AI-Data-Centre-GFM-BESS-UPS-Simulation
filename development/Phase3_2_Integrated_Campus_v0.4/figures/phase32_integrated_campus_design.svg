@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#243b53"/></marker>
+    <marker id="power" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#087e8b"/></marker>
+    <style>
+      .bg{fill:#f4f7fb}.title{font:700 34px 'Segoe UI',Arial,sans-serif;fill:#102a43}.sub{font:400 18px 'Segoe UI',Arial,sans-serif;fill:#486581}
+      .label{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#102a43}.body{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#334e68}.small{font:400 13px 'Segoe UI',Arial,sans-serif;fill:#486581}
+      .utility{fill:#eaf1f8;stroke:#486581;stroke-width:2}.powerblock{fill:#e4f4f5;stroke:#087e8b;stroke-width:2}.storage{fill:#edf6ed;stroke:#438257;stroke-width:2}
+      .load{fill:#fff4e6;stroke:#d97706;stroke-width:2}.bus{stroke:#243b53;stroke-width:6;stroke-linecap:round}.wire{stroke:#243b53;stroke-width:4;fill:none;marker-end:url(#arrow)}
+      .energy{stroke:#087e8b;stroke-width:4;fill:none;marker-end:url(#power)}.dashed{stroke:#9fb3c8;stroke-width:2;stroke-dasharray:8 7;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <text class="title" x="64" y="64">Phase 3.2 | Integrated campus-equivalent electrical boundary</text>
+  <text class="sub" x="64" y="98">50 Hz, 20 kV PCC, 0.4 kV campus LV, averaged GFM BESS and online UPS — design view, not yet simulated</text>
+  <rect x="1140" y="38" width="396" height="64" rx="14" fill="#fff1f0" stroke="#c2410c" stroke-width="2"/>
+  <text class="label" x="1160" y="64" fill="#9a3412">1/16 power-scaled equivalent</text>
+  <text class="small" x="1160" y="87">Per-unit voltage and impedance bases retained</text>
+
+  <!-- Utility and PCC -->
+  <rect class="utility" x="55" y="220" width="208" height="112" rx="14"/>
+  <text class="label" x="78" y="256">Utility source</text>
+  <text class="body" x="78" y="284">20 kV LL RMS · 50 Hz</text>
+  <text class="small" x="78" y="309">SCR 10 nominal / 2 weak grid</text>
+  <rect class="utility" x="310" y="220" width="220" height="112" rx="14"/>
+  <text class="label" x="331" y="256">Thevenin feeder</text>
+  <text class="body" x="331" y="284">R + jωL · X/R = 10</text>
+  <text class="small" x="331" y="309">Finite-impedance 3φ fault branch</text>
+  <path class="wire" d="M263 276 H304"/>
+  <path class="wire" d="M530 276 H606"/>
+  <circle cx="620" cy="276" r="13" fill="#102a43"/>
+  <text class="label" x="570" y="211">20 kV PCC</text>
+  <path d="M620 289 V356" stroke="#243b53" stroke-width="3"/>
+  <rect class="utility" x="496" y="356" width="248" height="96" rx="14"/>
+  <text class="label" x="519" y="390">Service transformer</text>
+  <text class="body" x="519" y="419">20 kV / 0.4 kV · 4 MVA slice</text>
+  <path class="wire" d="M620 452 V500"/>
+  <line class="bus" x1="290" y1="500" x2="944" y2="500"/>
+  <text class="label" x="517" y="485">400 V campus LV bus</text>
+
+  <!-- BESS branch -->
+  <path class="energy" d="M620 276 V150 H858"/>
+  <rect class="powerblock" x="858" y="108" width="260" height="100" rx="14"/>
+  <text class="label" x="881" y="146">GFM BESS · averaged</text>
+  <text class="body" x="881" y="174">3.75 MVA PCS · 3.125 MW battery</text>
+  <text class="small" x="881" y="195">P–f / Q–V droop · current limit · protection</text>
+  <rect class="storage" x="1172" y="108" width="242" height="100" rx="14"/>
+  <text class="label" x="1195" y="146">Battery + DC link</text>
+  <text class="body" x="1195" y="174">6.25 MWh · 1,250 V · 60 mF</text>
+  <text class="small" x="1195" y="195">SOC 0.20–0.90 study guard</text>
+  <path class="energy" d="M1118 158 H1165"/>
+  <text class="small" x="846" y="235">660 V / 20 kV coupling transformer; 65 µH module reactor</text>
+
+  <!-- Non-critical load -->
+  <path class="wire" d="M890 500 V575"/>
+  <rect class="load" x="746" y="575" width="288" height="110" rx="14"/>
+  <text class="label" x="769" y="612">Noncritical campus load</text>
+  <text class="body" x="769" y="640">0.340625 MW per slice</text>
+  <text class="small" x="769" y="664">Synthetic 0.98 PF lagging equivalent</text>
+
+  <!-- UPS rectifier and DC bus -->
+  <path class="energy" d="M466 500 V575"/>
+  <rect class="powerblock" x="342" y="575" width="250" height="110" rx="14"/>
+  <text class="label" x="364" y="612">UPS rectifier</text>
+  <text class="body" x="364" y="640">3 MVA module equivalent</text>
+  <text class="small" x="364" y="664">Measured input current loads campus LV</text>
+  <path class="energy" d="M342 630 H260"/>
+  <rect class="storage" x="52" y="575" width="208" height="110" rx="14"/>
+  <text class="label" x="73" y="612">UPS DC bus</text>
+  <text class="body" x="73" y="640">750 V · 0.24 F</text>
+  <text class="small" x="73" y="664">Assumption scaled from bench</text>
+  <rect class="storage" x="52" y="730" width="208" height="100" rx="14"/>
+  <text class="label" x="73" y="767">UPS battery</text>
+  <text class="body" x="73" y="795">0.6875 MWh · SOC model</text>
+  <path class="energy" d="M156 685 V722"/>
+
+  <!-- UPS inverter output and critical load -->
+  <path class="energy" d="M260 630 V708 H1066 V630 H1080"/>
+  <rect class="powerblock" x="1088" y="575" width="230" height="110" rx="14"/>
+  <text class="label" x="1111" y="612">UPS inverter + L filter</text>
+  <text class="body" x="1111" y="640">400 V · averaged 3φ bridge</text>
+  <text class="small" x="1111" y="664">Battery-backed output regulation</text>
+  <path class="energy" d="M1318 630 H1372"/>
+  <rect class="load" x="1372" y="575" width="180" height="110" rx="14"/>
+  <text class="label" x="1393" y="612">Critical IT</text>
+  <text class="body" x="1393" y="640">2.784 MW / slice</text>
+  <text class="small" x="1393" y="664">Synthetic GPU + essential load</text>
+
+  <!-- Measurement boundary -->
+  <rect x="292" y="736" width="662" height="94" rx="12" fill="#ffffff" stroke="#9fb3c8" stroke-width="2"/>
+  <text class="label" x="314" y="769">Measurement points</text>
+  <text class="body" x="314" y="796">20 kV PCC • 400 V campus LV • rectifier input • UPS output • DC-link and battery ports</text>
+  <text class="small" x="314" y="817">Campus voltage recovery and critical-load continuity are evaluated separately.</text>
+
+  <rect class="dashed" x="990" y="736" width="562" height="94" rx="12"/>
+  <text class="label" x="1013" y="769">Separate switching benchmark</text>
+  <text class="body" x="1013" y="796">250 kVA UPS bench remains separate; it is not scaled switching proof</text>
+  <text class="small" x="1013" y="817">The 3 MVA campus UPS is an averaged equivalent until vendor data exist.</text>
+</svg>

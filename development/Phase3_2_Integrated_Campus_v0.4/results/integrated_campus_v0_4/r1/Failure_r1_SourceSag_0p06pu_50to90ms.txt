@@ -1,0 +1,95 @@
+Error using run_coupled_campaign (line 52)
+Error in '<a href="matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit','error')">Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit</a>': Failed to evaluate mask initialization commands.
+Caused by:
+    Error using Simulink.Simulation.internal.DesktopSimHelper
+    
+    <a href="matlab:plecs('diag',56)">Click here to open the PLECS diagnostics viewer.</a>
+    
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/65 uH coupling L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line A'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Transformer leakage L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line A'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/65 uH coupling L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line B'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Transformer leakage L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line B'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/65 uH coupling L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line C'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Transformer leakage L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line C'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus transformer leakage L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line A'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus transformer leakage L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line B'
+    State/source dependence in components
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus transformer leakage L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line C'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/65 uH coupling L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line A'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Transformer leakage L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line A'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/65 uH coupling L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line B'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Transformer leakage L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line B'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/65 uH coupling L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line C'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Transformer leakage L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Utility Thevenin L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L C'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line C'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus transformer leakage L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L A'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average unity-PF rectifier line A'
+    Inconsistent source
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus transformer leakage L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/Campus cooling and auxiliary load L B'
+    - 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit/UPS_Average
+    
+    Error in Simulink.Simulation.internal.DesktopSimHelper.sim
+    
+    Error in Simulink.SimulationInput/sim
+    
+    Error in run_coupled_campaign (line 52)
+            simOut = sim(simIn);
+            ^^^^^^^^^^^^^^^^^^^^

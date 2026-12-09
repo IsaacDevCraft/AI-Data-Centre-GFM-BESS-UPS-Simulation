@@ -1,0 +1,16 @@
+Error using run_coupled_campaign_r3 (line 53)
+Error evaluating <a href="matlab:Simulink.internal.OpenCallbackParamsDialog(['Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit'],'StartFcn');">'StartFcn'</a> callback of PlecsCircuit block (mask) '<a href="matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit','error')">Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit</a>'.
+Callback string is 'plecs('sl', 208);'
+Caused by:
+    Error using Simulink.Simulation.internal.DesktopSimHelper
+    Unconnected terminals overlapped by other elements were found in the following schematics:
+    Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit
+    
+    
+    Error in Simulink.Simulation.internal.DesktopSimHelper.sim
+    
+    Error in Simulink.SimulationInput/sim
+    
+    Error in run_coupled_campaign_r3 (line 53)
+            simOut = sim(simIn);
+            ^^^^^^^^^^^^^^^^^^^^

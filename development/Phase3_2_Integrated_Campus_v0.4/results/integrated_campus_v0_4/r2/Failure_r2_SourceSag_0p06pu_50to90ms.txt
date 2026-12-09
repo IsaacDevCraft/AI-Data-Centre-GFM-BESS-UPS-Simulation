@@ -1,0 +1,6 @@
+Error using run_coupled_campaign_r2 (line 53)
+Error occurred in 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r2/Electrical module circuit'.
+<a href="matlab:plecs('diag',60)">Click here to open the PLECS diagnostics viewer.</a>
+
+At t=0: In 'Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r2/Electrical module circuit/Module controller and protection': Error in line 1 of start function code:
+Discrete state index 13 out of range [0..12]

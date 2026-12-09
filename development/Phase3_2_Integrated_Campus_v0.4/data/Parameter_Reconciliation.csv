@@ -1,0 +1,35 @@
+Parameter,Full_Campus_Value,Slice_Value,Unit,Classification,Source_or_Derivation,Boundary
+Campus active load,50,3.125,MW,Engineering assumption,European_Parameter_Register.csv,synthetic facility peak; one-sixteenth power equivalent
+Campus apparent base,60,3.75,MVA,Preserved design basis,Phase2 v0.3.1 parameter register,one-sixteenth equivalent
+BESS active power limit,50,3.125,MW,Preserved design basis,Phase2 v0.3.1 parameter register,hard battery terminal-power ceiling
+BESS PCS rating,60,3.75,MVA,Preserved design basis,16 x 3.75 MVA,one representative module
+BESS stored energy,100,6.25,MWh,Preserved design basis,16 x 6.25 MWh,not a measured battery specification
+BESS DC-link voltage,1250,1250,V,Source-informed assumption,Phase2 PLECS module design,representative module
+BESS DC-link capacitance,0.96,0.06,F,Derived,16 x 60 mF,representative module
+Utility nominal voltage,20,20,kV LL RMS,Engineering assumption,European_Parameter_Register.csv,campus PCC
+System frequency,50,50,Hz,Source-backed nominal,European_Parameter_Register.csv,European system
+Nominal grid SCR,10,10,pu,Engineering assumption,European_Parameter_Register.csv,Thevenin equivalent at campus PCC
+Weak-grid SCR,2,2,pu,Engineering sensitivity,European_Parameter_Register.csv,separate case
+Grid X/R,10,10,ratio,Engineering assumption,European_Parameter_Register.csv,positive sequence
+Thevenin R at SCR 10,1.061373,1.061373,ohm/phase,Calculated,Zbase=20kV^2/3.75MVA; SCR=10; X/R=10,20 kV PCC
+Thevenin L at SCR 10,0.033793,0.033793,H/phase,Calculated,X=10R; L=X/(2*pi*50),20 kV PCC
+Service transformer aggregate,64,4,MVA,Assumption plus proportional scaling,4 x 16 MVA then divided by 16,20 kV/0.4 kV equivalent
+Service transformer R,0.006,0.006,pu,Engineering assumption,European_Parameter_Register.csv,positive-sequence equivalent
+Service transformer X,0.05625,0.05625,pu,Calculated,0.06 x 60/64 then consistent 1/16 base,positive-sequence equivalent
+UPS nominal capacity,48,3,MVA,Engineering assumption,Phase3_UPS_GFM_Parameter_Audit.csv; 16 x 3 MVA,UPS aggregate; not the 250 kVA bench
+UPS N-1 capacity,45,2.8125,MVA,Calculated,48 MVA less one 3 MVA module; divided by 16,available capacity assumption
+UPS N-1 active power,44.55,2.784375,MW,Calculated,45 MVA x 0.99 PF; divided by 16,active power limit
+UPS battery energy,11,0.6875,MWh,Engineering assumption,Phase3_UPS_GFM_Parameter_Audit.csv; divided by 16,not a warranty value
+UPS DC-link voltage,NA,750,V,Transferred assumption,standalone 250 kVA UPS bench,not published for the 48 MVA aggregate design
+UPS DC-link capacitance,NA,0.24,F,Calculated scaling,20 mF x (3 MVA/250 kVA),preserve DC stored-energy/power ratio; assumed equivalent
+UPS battery capacity,NA,916.6667,Ah,Calculated,0.6875 MWh / 750 V,nominal energy convention
+UPS battery R0,NA,0.0016667,ohm,Calculated scaling,20 mOhm / 12 from 250 kVA bench,not measured cells
+UPS battery R1,NA,0.0002500,ohm,Calculated scaling,3 mOhm / 12 from 250 kVA bench,not measured cells
+UPS polarization time constant,NA,0.10,s,Transferred assumption,250 kVA bench,not a 3 MVA product specification
+UPS output filter L,NA,20.8333,uH/phase,Calculated scaling,250 uH / 12,per-unit reactance preserved
+UPS output filter R,NA,0.0004167,ohm/phase,Calculated scaling,5 mOhm / 12,per-unit resistance preserved
+UPS rectifier efficiency,0.985,0.985,pu,Engineering assumption,Phase3_UPS_GFM_Parameter_Audit.csv,no vendor map
+UPS inverter efficiency,0.985,0.985,pu,Engineering assumption,Phase3_UPS_GFM_Parameter_Audit.csv,no vendor map
+UPS battery charge efficiency,0.98,0.98,pu,Engineering assumption,Phase3_UPS_GFM_Parameter_Audit.csv,no battery test
+UPS battery discharge efficiency,0.98,0.98,pu,Engineering assumption,Phase3_UPS_GFM_Parameter_Audit.csv,no battery test
+UPS charge power limit,NA,0.300,MW,Transferred assumption,25 kW x (3 MVA/250 kVA),separate from N-1 discharge-power calculation

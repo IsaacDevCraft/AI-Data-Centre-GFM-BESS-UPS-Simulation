@@ -1,0 +1,7 @@
+MATLAB R2024b
+PLECS path: C:\Users\Isaac ofuje oguns\Documents\Plexim\PLECS Blockset 5.0 (64 bit)\plecslib.slx
+PLECS checkout: 1
+FAIL_EXECUTION Normal | Error evaluating <a href="matlab:Simulink.internal.OpenCallbackParamsDialog(['Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit'],'StartFcn');">'StartFcn'</a> callback of PlecsCircuit block (mask) '<a href="matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit','error')">Phase32_CampusCoupled_Averaged_Normal_r3/Electrical module circuit</a>'. 
+Callback string is 'plecs('sl', 208);'
+FAIL_EXECUTION SourceSag_0p06pu_50to90ms | Error evaluating <a href="matlab:Simulink.internal.OpenCallbackParamsDialog(['Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r3/Electrical module circuit'],'StartFcn');">'StartFcn'</a> callback of PlecsCircuit block (mask) '<a href="matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r3/Electrical module circuit','error')">Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r3/Electrical module circuit</a>'. 
+Callback string is 'plecs('sl', 208);'

@@ -1,0 +1,5 @@
+MATLAB R2024b
+PLECS path: C:\Users\Isaac ofuje oguns\Documents\Plexim\PLECS Blockset 5.0 (64 bit)\plecslib.slx
+PLECS checkout: 1
+FAIL_EXECUTION Normal | Error in '<a href="matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_Normal_r1/Electrical module circuit','error')">Phase32_CampusCoupled_Averaged_Normal_r1/Electrical module circuit</a>': Failed to evaluate mask initialization commands.
+FAIL_EXECUTION SourceSag_0p06pu_50to90ms | Error in '<a href="matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit','error')">Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r1/Electrical module circuit</a>': Failed to evaluate mask initialization commands.

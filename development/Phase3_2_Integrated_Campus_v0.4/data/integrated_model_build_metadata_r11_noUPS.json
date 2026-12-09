@@ -1,0 +1,50 @@
+[
+  {
+    "model": "C:\\Users\\Isaac ofuje oguns\\Documents\\Codex\\2026-11-27\\ca\\GitHub_Publication_Staging_2026-12-08\\AI-Data-Centre-GFM-BESS-UPS-Simulation\\development\\Phase3_2_Integrated_Campus_v0.4\\models\\Phase32_CampusCoupled_NoUPS_Normal_r11.slx",
+    "scenario": 1,
+    "duration_s": 0.15,
+    "PLECS_update_s": 2.5e-05,
+    "BESS_controller_sample_s": 2.5e-05,
+    "channels": 37,
+    "UPS_included_in_schematic": false,
+    "topology": "20 kV utility + Thevenin impedance + Phase 2 grid-following BESS module + 20/0.4 kV service transformer + LV load; UPS intentionally omitted for startup isolation",
+    "BESS_controller_class": "grid-following Phase 2 module current control",
+    "GFM_claim": false,
+    "parameters": {
+      "frequency_Hz": 50.0,
+      "campus_slice_active_MW": 3.125,
+      "ups_n_minus_1_output_MW": 2.784375,
+      "noncritical_load_MW": 0.340625,
+      "noncritical_load_pf_lagging": 0.98,
+      "noncritical_load_R_ohm_per_phase_wye": 0.46972477064220186,
+      "noncritical_load_L_H_per_phase_wye": 0.007363292844244644,
+      "grid_SCR": 10.0,
+      "grid_X_over_R": 10.0,
+      "utility_Thevenin_R_ohm_per_phase": 1.0613730028906552,
+      "utility_Thevenin_L_H_per_phase": 0.03378455197486726,
+      "service_transformer_rating_MVA_assumption": 4.0,
+      "service_transformer_R_pu": 0.006,
+      "service_transformer_X_pu": 0.05625,
+      "service_transformer_R_ohm_LV_per_phase": 0.000256,
+      "service_transformer_L_H_LV_per_phase": 7.639437268410975e-06
+    },
+    "diagnostic_purpose": "Determine whether the integrated UPS circuit group is necessary for the PLECS startup overlap error; not an UPS or critical-load simulation.",
+    "BESS_state_allocation_correction": "Phase 2 C-script STATE_COUNT is 14 while the copied PLECS CScript declared 13 discrete states. r3 changes only NumDiscStates to 14 so the existing UV_TIMER state is allocated; all control equations and physical parameters remain unchanged.",
+    "orphaned_BESS_output_fanouts_pruned": [
+      "Signal receive 0 1",
+      "Signal receive 1 1",
+      "Signal receive 10 1",
+      "Signal receive 11 1",
+      "Signal receive 12 1",
+      "Signal receive 2 1",
+      "Signal receive 3 1",
+      "Signal receive 4 3",
+      "Signal receive 5 1",
+      "Signal receive 6 1",
+      "Signal receive 7 1",
+      "Signal receive 8 1",
+      "Signal receive 9 1"
+    ],
+    "utility_sag": null
+  }
+]

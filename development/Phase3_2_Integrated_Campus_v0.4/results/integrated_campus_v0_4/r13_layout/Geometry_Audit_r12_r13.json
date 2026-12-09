@@ -1,0 +1,6 @@
+{
+  "status": "SUPERSEDED_BY_GEOMETRY_AUDIT_R12_R15",
+  "correction_note": "The earlier r12-r13 report incorrectly treated a missing UPS source-to-series-resistor path as evidence of separate source and campus nets. The original is retained in the superseded subfolder; see the corrected r12-r15 report.",
+  "corrected_report": "Geometry_Audit_r12_r15.json",
+  "superseded_snapshot": "superseded/orig_r12r13.json"
+}

@@ -1,0 +1,201 @@
+{
+  "author": "Isaac Oguns",
+  "scope": "Serialized PLECS netlist and schematic-layout checks only; no compilation or time-domain validation.",
+  "status": "STATIC_AUDIT_COMPLETE_NATIVE_SIMULATION_PENDING",
+  "checks": {
+    "r12_to_r15_models_exist": true,
+    "r12_r13_are_coordinate_only_variants": true,
+    "r12_r13_ups_source_to_series_resistor_path_is_missing": true,
+    "r14_ups_source_to_series_resistor_is_wired": true,
+    "r14_series_resistor_to_breaker_is_wired": true,
+    "r14_breaker_to_input_meter_is_wired": true,
+    "r14_ups_source_is_separate_from_campus_lv_bus": true,
+    "r15_has_no_independent_ups_400v_source": true,
+    "r15_ups_rectifier_input_is_on_campus_lv_bus": true,
+    "r15_transformer_secondary_is_connected_to_campus_leakage": true,
+    "r15_transformer_leakage_feeds_campus_lv_feeder": true,
+    "r15_ups_branch_shares_campus_feeder_measurement_node": true
+  },
+  "all_static_checks_pass": true,
+  "confirmed_findings": {
+    "r12_r13": "The UPS phase-A source terminal 1 and series-resistor terminal 1 are not on a common serialized net. The r12/r13 node-renaming map collapsed source and post-breaker nodes; the source-to-impedance path is absent. This is a confirmed static defect in those diagnostic candidates.",
+    "r14": "The separate-source diagnostic restores the phase-A source -> series resistor -> utility breaker -> grid-current-meter path. It remains electrically separate from campus LV and is not campus continuity evidence.",
+    "r15": "The independent UPS source is absent and the UPS input impedance branch shares the campus LV bus/feeder node downstream of the service transformer. Static connectivity supports an integrated topology candidate, not operational validation.",
+    "r6_r10": "Their repeated StartFcn overlap errors remain without an identified exact offending terminal. The r12/r13 mapping defect does not establish their root cause."
+  },
+  "r12_r13_bess_mux_clearance": {
+    "r12": {
+      "BESS result group 1 mux": {
+        "position": [
+          2200,
+          250
+        ],
+        "nearest_nonrouting_component": "UPS_Utility impedance R B",
+        "manhattan_center_distance_units": 35
+      },
+      "BESS result group 2 mux": {
+        "position": [
+          2200,
+          600
+        ],
+        "nearest_nonrouting_component": "UPS_Averaged inverter phase A",
+        "manhattan_center_distance_units": 165
+      },
+      "BESS result group 3 mux": {
+        "position": [
+          2200,
+          950
+        ],
+        "nearest_nonrouting_component": "UPS_Averaged inverter phase C",
+        "manhattan_center_distance_units": 225
+      },
+      "BESS result group 4 mux": {
+        "position": [
+          2200,
+          1300
+        ],
+        "nearest_nonrouting_component": "UPS_UPS supervisor, PWM and battery states",
+        "manhattan_center_distance_units": 225
+      }
+    },
+    "r13": {
+      "BESS result group 1 mux": {
+        "position": [
+          3800,
+          250
+        ],
+        "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+        "manhattan_center_distance_units": 1105
+      },
+      "BESS result group 2 mux": {
+        "position": [
+          3800,
+          600
+        ],
+        "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+        "manhattan_center_distance_units": 785
+      },
+      "BESS result group 3 mux": {
+        "position": [
+          3800,
+          950
+        ],
+        "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+        "manhattan_center_distance_units": 570
+      },
+      "BESS result group 4 mux": {
+        "position": [
+          3800,
+          1300
+        ],
+        "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+        "manhattan_center_distance_units": 920
+      }
+    }
+  },
+  "r14_r15_bess_mux_clearance": {
+    "r14": {
+      "BESS result group 1 mux": {
+        "position": [
+          3800,
+          250
+        ],
+        "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+        "manhattan_center_distance_units": 1105
+      },
+      "BESS result group 2 mux": {
+        "position": [
+          3800,
+          600
+        ],
+        "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+        "manhattan_center_distance_units": 785
+      },
+      "BESS result group 3 mux": {
+        "position": [
+          3800,
+          950
+        ],
+        "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+        "manhattan_center_distance_units": 570
+      },
+      "BESS result group 4 mux": {
+        "position": [
+          3800,
+          1300
+        ],
+        "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+        "manhattan_center_distance_units": 920
+      }
+    },
+    "r15": {
+      "BESS result group 1 mux": {
+        "position": [
+          3800,
+          250
+        ],
+        "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+        "manhattan_center_distance_units": 1105
+      },
+      "BESS result group 2 mux": {
+        "position": [
+          3800,
+          600
+        ],
+        "nearest_nonrouting_component": "UPS_Critical IT and auxiliary base L A",
+        "manhattan_center_distance_units": 785
+      },
+      "BESS result group 3 mux": {
+        "position": [
+          3800,
+          950
+        ],
+        "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+        "manhattan_center_distance_units": 570
+      },
+      "BESS result group 4 mux": {
+        "position": [
+          3800,
+          1300
+        ],
+        "nearest_nonrouting_component": "UPS_Output neutral DC reference",
+        "manhattan_center_distance_units": 920
+      }
+    }
+  },
+  "execution_evidence": {
+    "r14_separateUPS": {
+      "result_directory_exists": true,
+      "files_present": [
+        "results\\integrated_campus_v0_4\\r14_separateUPS\\Checkpoint.mat",
+        "results\\integrated_campus_v0_4\\r14_separateUPS\\Execution_Log.txt"
+      ],
+      "execution_log_status_lines": [
+        "Status: FAIL_START_OR_SIM"
+      ],
+      "raw_time_trace_present": false,
+      "native_time_domain_run_verified": false
+    },
+    "r15": {
+      "result_directory_exists": true,
+      "files_present": [
+        "results\\integrated_campus_v0_4\\r15\\Campaign_Results.mat",
+        "results\\integrated_campus_v0_4\\r15\\Checkpoint.mat",
+        "results\\integrated_campus_v0_4\\r15\\Execution_Log.txt",
+        "results\\integrated_campus_v0_4\\r15\\Failure_r15_Normal.txt",
+        "results\\integrated_campus_v0_4\\r15\\Failure_r15_SourceSag_0p06pu_50to90ms.txt"
+      ],
+      "execution_log_status_lines": [
+        "FAIL_EXECUTION Normal | Error evaluating <a href=\"matlab:Simulink.internal.OpenCallbackParamsDialog(['Phase32_CampusCoupled_Averaged_Normal_r15/Electrical module circuit'],'StartFcn');\">'StartFcn'</a> callback of PlecsCircuit block (mask) '<a href=\"matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_Normal_r15/Electrical module circuit','error')\">Phase32_CampusCoupled_Averaged_Normal_r15/Electrical module circuit</a>'. ",
+        "FAIL_EXECUTION SourceSag_0p06pu_50to90ms | Error evaluating <a href=\"matlab:Simulink.internal.OpenCallbackParamsDialog(['Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r15/Electrical module circuit'],'StartFcn');\">'StartFcn'</a> callback of PlecsCircuit block (mask) '<a href=\"matlab:open_and_hilite_hyperlink ('Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r15/Electrical module circuit','error')\">Phase32_CampusCoupled_Averaged_SourceSag_0p06pu_50to90ms_r15/Electrical module circuit</a>'. "
+      ],
+      "raw_time_trace_present": false,
+      "native_time_domain_run_verified": false
+    }
+  },
+  "limitations": [
+    "Center-to-center layout distances are heuristic, not PLECS terminal-clearance measurements.",
+    "Static net membership does not prove PLECS StartFcn success, numerical stability, or correct time-domain behavior.",
+    "r14 standalone UPS and r15 campus-coupled models require native MATLAB R2024b/PLECS Blockset runs before any performance claim."
+  ]
+}
